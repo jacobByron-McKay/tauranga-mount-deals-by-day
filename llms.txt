@@ -8,11 +8,11 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-08-18:
+As at 2026-12-08:
 
 - **396 deals** across **99 venues**
-- **505 venues** tracked in total
-- **345 dated events** in the community calendar
+- **516 venues** tracked in total
+- **231 dated events** in the community calendar
 
 ### Deals by day of the week
 
@@ -63,7 +63,7 @@ Static pages, no JavaScript required, each listing that day's deals grouped by s
 - [What's on in Tauranga on a Wednesday](https://tauranga-mount-deals-by-day.co.nz/wednesday-deals/): 104 deals.
 - [What's on in Tauranga on a Thursday](https://tauranga-mount-deals-by-day.co.nz/thursday-deals/): 109 deals.
 - [What's on in Tauranga on a Friday](https://tauranga-mount-deals-by-day.co.nz/friday-deals/): 103 deals.
-- [What's on in Tauranga on a Saturday](https://tauranga-mount-deals-by-day.co.nz/saturday-deals/): 95 deals.
+- [What's on in Tauranga on a Saturday](https://tauranga-mount-deals-by-day.co.nz/saturday-deals/): 96 deals.
 - [What's on in Tauranga on a Sunday](https://tauranga-mount-deals-by-day.co.nz/sunday-deals/): 102 deals.
 - [Happy hours in Tauranga](https://tauranga-mount-deals-by-day.co.nz/happy-hours/): 40 deals.
 - [Quiz nights in Tauranga](https://tauranga-mount-deals-by-day.co.nz/quiz-nights/): 12 deals.
@@ -138,6 +138,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Bay View Cafe & Restaurant, Welcome Bay - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/bay-view-cafe-and-restaurant.html)
 - [Bethlehem Town Centre, Bethlehem - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/bethlehem-town-centre.html)
 - [Bombay Brasserie, Mount Maunganui - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/bombay-brasserie.html)
+- [Captain Jack's - Papamoa Beach Bar, Papamoa - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/captain-jack-s-papamoa-beach-bar.html)
 - [cherrywood arms bar, Matua / Otumoetai - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/cherrywood-arms-bar.html)
 - [Dinner in the Domain, Papamoa - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/dinner-in-the-domain.html)
 - [Eastern Ocean Chinese Restaurant, Tauranga CBD - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/eastern-ocean-chinese-restaurant.html)

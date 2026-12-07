@@ -424,7 +424,7 @@
 
 <!-- Info banner -->
 <div class="text-xs text-center py-1.5 px-4" style="background:#fbe9dc;border-bottom:1px solid #f0c9a0;color:#7a3a0a;">
-  396 deals and 345 events across 182 venues &middot; Mount Maunganui, Papamoa, Tauranga CBD, Greerton, Bethlehem, Otumoetai, Pyes Pa, Te Puke &amp; Omokoroa &middot; Updated August 2026
+  396 deals and 231 events across 147 venues &middot; Mount Maunganui, Papamoa, Tauranga CBD, Greerton, Bethlehem, Otumoetai, Pyes Pa, Te Puke &amp; Omokoroa &middot; Updated December 2026
 </div>
 
 <!-- Header -->
@@ -1336,7 +1336,13 @@ function renderClubRugby() {
 // ---------- UTILS ----------
 function formatTime(t) {
   if (!t) return "";
-  const [h, m] = t.split(":").map(Number);
+  // Accepts "17:00" and the looser values that slipped into the data ("5pm", "5.30pm", "5:30 pm").
+  const tm = String(t).trim().toLowerCase().match(/^(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)?/);
+  if (!tm) return String(t);
+  let h = Number(tm[1]);
+  const m = tm[2] ? Number(tm[2]) : 0;
+  if (tm[3] === "pm" && h < 12) h += 12;
+  if (tm[3] === "am" && h === 12) h = 0;
   const period = h >= 12 ? "pm" : "am";
   const h12 = h % 12 === 0 ? 12 : h % 12;
   return m === 0 ? `${h12}${period}` : `${h12}:${String(m).padStart(2,"0")}${period}`;
@@ -2401,6 +2407,7 @@ loadData().then(() => {
 // visitor opens the panel, and re-lights whenever a newer id appears. tag: "New" | "Added" | "Update".
 (function(){
   var SITE_UPDATES = [
+    { id:"2026-12-08-summer-events", date:"2026-12-08", tag:"Update", text:"Summer is loaded. 160 events added from now to the end of February, including the New Year's Eve celebrations in each part of town, cricket at Bay Oval, Kingston Calling, the Tauranga City Air Show and the markets. Finished events have been cleared out, and a fault that showed some deal times wrongly is fixed." },
     { id:"2026-08-16-showfilter", date:"2026-08-16", tag:"New", text:"Asked for on the Facebook post, so here it is. There is now a Show row at the top of the filters. Tap Events only to see just the events and activities on a day, or Food only and Drinks only to skip straight to the eating and drinking. Thanks Hannah." },
     { id:"2026-08-14-hide", date:"2026-08-14", tag:"Added", text:"Added on a local tip. Hide Thirst and Hunger in the Mount is now on the board with a special for every day it opens, Wednesday to Sunday, including $20 lamb ribs, $3 oysters, $8 tacos and the bottomless lunch. Keep the tips coming and we will keep adding them." },
     { id:"2026-08-14-refresh", date:"2026-08-14", tag:"New", text:"Every suburb rescanned. We went back through all twelve areas venue by venue and the board has more than doubled, from 150 deals to 381, including happy hours, quiz nights and weekly specials at places that were not listed before." },
