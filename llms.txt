@@ -8,43 +8,43 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-08:
+As at 2026-12-10:
 
-- **396 deals** across **99 venues**
-- **516 venues** tracked in total
+- **389 deals** across **97 venues**
+- **515 venues** tracked in total
 - **231 dated events** in the community calendar
 
 ### Deals by day of the week
 
-- **Monday**: 37 deals
-- **Tuesday**: 49 deals
-- **Wednesday**: 53 deals
+- **Monday**: 35 deals
+- **Tuesday**: 48 deals
+- **Wednesday**: 50 deals
 - **Thursday**: 58 deals
 - **Friday**: 52 deals
-- **Saturday**: 45 deals
-- **Sunday**: 51 deals
-- **Every day** (runs all week): 51 deals
+- **Saturday**: 46 deals
+- **Sunday**: 50 deals
+- **Every day** (runs all week): 50 deals
 
 ### Deals by category
 
-- **Food deals**: 165
-- **Drink deals**: 85
-- **Entertainment, live music and gigs**: 57
-- **Happy hours**: 40
-- **General discounts**: 33
-- **Quiz nights and activities**: 16
+- **Food deals**: 160
+- **Drink deals**: 95
+- **Entertainment, live music and gigs**: 54
+- **Happy hours**: 42
+- **General discounts**: 28
+- **Quiz nights and activities**: 10
 
 ### Deals by suburb
 
-- **Mount Maunganui**: 110 deals
-- **Tauranga CBD**: 82 deals
-- **Papamoa**: 56 deals
-- **Omokoroa**: 33 deals
+- **Mount Maunganui**: 117 deals
+- **Tauranga CBD**: 84 deals
+- **Papamoa**: 42 deals
+- **Omokoroa**: 36 deals
 - **Greerton**: 25 deals
 - **Pyes Pa / Tauriko**: 24 deals
-- **Te Puke**: 19 deals
 - **Matua / Otumoetai**: 17 deals
-- **Bethlehem**: 13 deals
+- **Te Puke**: 17 deals
+- **Bethlehem**: 10 deals
 - **Welcome Bay**: 9 deals
 - **Arataki**: 7 deals
 - **Omanu**: 1 deals
@@ -58,15 +58,15 @@ As at 2026-12-08:
 
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
-- [What's on in Tauranga on a Monday](https://tauranga-mount-deals-by-day.co.nz/monday-deals/): 88 deals.
-- [What's on in Tauranga on a Tuesday](https://tauranga-mount-deals-by-day.co.nz/tuesday-deals/): 100 deals.
-- [What's on in Tauranga on a Wednesday](https://tauranga-mount-deals-by-day.co.nz/wednesday-deals/): 104 deals.
-- [What's on in Tauranga on a Thursday](https://tauranga-mount-deals-by-day.co.nz/thursday-deals/): 109 deals.
-- [What's on in Tauranga on a Friday](https://tauranga-mount-deals-by-day.co.nz/friday-deals/): 103 deals.
+- [What's on in Tauranga on a Monday](https://tauranga-mount-deals-by-day.co.nz/monday-deals/): 85 deals.
+- [What's on in Tauranga on a Tuesday](https://tauranga-mount-deals-by-day.co.nz/tuesday-deals/): 98 deals.
+- [What's on in Tauranga on a Wednesday](https://tauranga-mount-deals-by-day.co.nz/wednesday-deals/): 100 deals.
+- [What's on in Tauranga on a Thursday](https://tauranga-mount-deals-by-day.co.nz/thursday-deals/): 108 deals.
+- [What's on in Tauranga on a Friday](https://tauranga-mount-deals-by-day.co.nz/friday-deals/): 102 deals.
 - [What's on in Tauranga on a Saturday](https://tauranga-mount-deals-by-day.co.nz/saturday-deals/): 96 deals.
-- [What's on in Tauranga on a Sunday](https://tauranga-mount-deals-by-day.co.nz/sunday-deals/): 102 deals.
-- [Happy hours in Tauranga](https://tauranga-mount-deals-by-day.co.nz/happy-hours/): 40 deals.
-- [Quiz nights in Tauranga](https://tauranga-mount-deals-by-day.co.nz/quiz-nights/): 12 deals.
+- [What's on in Tauranga on a Sunday](https://tauranga-mount-deals-by-day.co.nz/sunday-deals/): 100 deals.
+- [Happy hours in Tauranga](https://tauranga-mount-deals-by-day.co.nz/happy-hours/): 42 deals.
+- [Quiz nights in Tauranga](https://tauranga-mount-deals-by-day.co.nz/quiz-nights/): 11 deals.
 - [All days and categories](https://tauranga-mount-deals-by-day.co.nz/deals-index.html)
 - [Hub sitemap](https://tauranga-mount-deals-by-day.co.nz/sitemap-hubs.xml)
 
@@ -74,18 +74,17 @@ Static pages, no JavaScript required, each listing that day's deals grouped by s
 
 Each venue with deals has its own static HTML page listing that venue's deals with days, times, prices and the source they were verified from, plus its address, phone, Google rating and links. These pages are plain server-rendered HTML and carry schema.org structured data, so they are readable without JavaScript.
 
+- [Hide Thirst And Hunger, Mount Maunganui - 22 deals](https://tauranga-mount-deals-by-day.co.nz/venue/hide-thirst-and-hunger.html)
 - [Social Club - Tauranga, Greerton - 17 deals](https://tauranga-mount-deals-by-day.co.nz/venue/social-club-tauranga.html)
-- [Astrolabe Brewbar, Mount Maunganui - 16 deals](https://tauranga-mount-deals-by-day.co.nz/venue/astrolabe-brewbar.html)
-- [Hide Thirst And Hunger, Mount Maunganui - 15 deals](https://tauranga-mount-deals-by-day.co.nz/venue/hide-thirst-and-hunger.html)
-- [Papa Mo's, Papamoa - 15 deals](https://tauranga-mount-deals-by-day.co.nz/venue/papa-mo-s.html)
-- [Village Green Bar & Kitchen, Omokoroa - 15 deals](https://tauranga-mount-deals-by-day.co.nz/venue/village-green-bar-and-kitchen.html)
-- [Latitude 37, Mount Maunganui - 14 deals](https://tauranga-mount-deals-by-day.co.nz/venue/latitude-37.html)
+- [Village Green Bar & Kitchen, Omokoroa - 16 deals](https://tauranga-mount-deals-by-day.co.nz/venue/village-green-bar-and-kitchen.html)
+- [Rosie's Red-Hot Cantina - Mount Maunganui, Mount Maunganui - 14 deals](https://tauranga-mount-deals-by-day.co.nz/venue/rosie-s-red-hot-cantina-mount-maunganui.html)
+- [The Rising Tide, Mount Maunganui - 14 deals](https://tauranga-mount-deals-by-day.co.nz/venue/the-rising-tide.html)
+- [Latitude 37, Mount Maunganui - 13 deals](https://tauranga-mount-deals-by-day.co.nz/venue/latitude-37.html)
 - [Picnicka Bar & Grill, Tauranga CBD - 13 deals](https://tauranga-mount-deals-by-day.co.nz/venue/picnicka-bar-and-grill.html)
-- [Rosie's Red-Hot Cantina - Mount Maunganui, Mount Maunganui - 13 deals](https://tauranga-mount-deals-by-day.co.nz/venue/rosie-s-red-hot-cantina-mount-maunganui.html)
-- [The Rising Tide, Mount Maunganui - 13 deals](https://tauranga-mount-deals-by-day.co.nz/venue/the-rising-tide.html)
 - [Cornerstone Bar & Eatery Tauranga, Tauranga CBD - 11 deals](https://tauranga-mount-deals-by-day.co.nz/venue/cornerstone-bar-and-eatery-tauranga.html)
 - [Good Local Pyes Pa, Pyes Pa / Tauriko - 11 deals](https://tauranga-mount-deals-by-day.co.nz/venue/good-local-pyes-pa.html)
-- [Goode Brothers Bethlehem, Bethlehem - 10 deals](https://tauranga-mount-deals-by-day.co.nz/venue/goode-brothers-bethlehem.html)
+- [Astrolabe Brewbar, Mount Maunganui - 10 deals](https://tauranga-mount-deals-by-day.co.nz/venue/astrolabe-brewbar.html)
+- [Goode Brothers Bethlehem, Bethlehem - 9 deals](https://tauranga-mount-deals-by-day.co.nz/venue/goode-brothers-bethlehem.html)
 - [The Barrio Brothers Tauranga, Tauranga CBD - 9 deals](https://tauranga-mount-deals-by-day.co.nz/venue/the-barrio-brothers-tauranga.html)
 - [Rain Bar & Kitchen, Papamoa - 8 deals](https://tauranga-mount-deals-by-day.co.nz/venue/rain-bar-and-kitchen.html)
 - [Rusty's Bar & Restaurant, Tauranga CBD - 8 deals](https://tauranga-mount-deals-by-day.co.nz/venue/rusty-s-bar-and-restaurant.html)
@@ -96,33 +95,33 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Club Mount Maunganui, Mount Maunganui - 6 deals](https://tauranga-mount-deals-by-day.co.nz/venue/club-mount-maunganui.html)
 - [House Of Spice (FreshChoice) Indian Restaurant, Omokoroa - 6 deals](https://tauranga-mount-deals-by-day.co.nz/venue/house-of-spice-freshchoice-indian-restaurant.html)
 - [Mount Mellick, Mount Maunganui - 6 deals](https://tauranga-mount-deals-by-day.co.nz/venue/mount-mellick.html)
+- [Omokoroa Boat Club Inc, Omokoroa - 6 deals](https://tauranga-mount-deals-by-day.co.nz/venue/omokoroa-boat-club-inc.html)
+- [Sailor - Galley And Rum Bar, Mount Maunganui - 6 deals](https://tauranga-mount-deals-by-day.co.nz/venue/sailor-galley-and-rum-bar.html)
 - [Sugo, Tauranga CBD - 6 deals](https://tauranga-mount-deals-by-day.co.nz/venue/sugo.html)
 - [Alma Eatery, Omokoroa - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/alma-eatery.html)
 - [Jellicoe St Bar & Eatery, Te Puke - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/jellicoe-st-bar-and-eatery.html)
 - [Manhattan Bar + Eatery, Tauranga CBD - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/manhattan-bar-eatery.html)
 - [Mithaiwala, Greerton - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/mithaiwala.html)
 - [Saltwater - Restaurant, Mount Maunganui - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/saltwater-restaurant.html)
-- [Te Puke Library, Te Puke - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/te-puke-library.html)
 - [The Pizza Library Co., Mount Maunganui - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/the-pizza-library-co.html)
 - [World's End Bar & Restaurant, Tauranga CBD - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/world-s-end-bar-and-restaurant.html)
 - [BEACH BAR, Papamoa - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/beach-bar.html)
 - [Coco's Trattoria, Arataki - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/coco-s-trattoria.html)
+- [Florence Bistro, Tauranga CBD - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/florence-bistro.html)
+- [Great Spice Papamoa East, Papamoa - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/great-spice-papamoa-east.html)
 - [Luxe Cinemas Tauranga, Tauranga CBD - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/luxe-cinemas-tauranga.html)
 - [Mumbai Masala, Papamoa - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/mumbai-masala.html)
-- [Omokoroa Boat Club Inc, Omokoroa - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/omokoroa-boat-club-inc.html)
 - [Pizza Bros Te Puke, Te Puke - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/pizza-bros-te-puke.html)
 - [Welcome Bay Tavern, Welcome Bay - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/welcome-bay-tavern.html)
 - [CBK Craft Bar & Kitchen Tauranga, Tauranga CBD - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/cbk-craft-bar-and-kitchen-tauranga.html)
-- [Great Spice Papamoa East, Papamoa - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/great-spice-papamoa-east.html)
 - [Kitchen Republic Cafe, Matua / Otumoetai - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/kitchen-republic-cafe.html)
 - [Luxe Cinemas Papamoa, Papamoa - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/luxe-cinemas-papamoa.html)
+- [Te Puke Library, Te Puke - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/te-puke-library.html)
 - [Thai2Go Restaurant and Takeaways, Mount Maunganui - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/thai2go-restaurant-and-takeaways.html)
 - [The Spice Delight Restaurant Omokoroa, Omokoroa - 3 deals](https://tauranga-mount-deals-by-day.co.nz/venue/the-spice-delight-restaurant-omokoroa.html)
-- [Bethlehem Community Hall, Bethlehem - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/bethlehem-community-hall.html)
 - [Brew Co, Mount Maunganui - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/brew-co.html)
 - [Event Cinemas Tauranga Crossing, Pyes Pa / Tauriko - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/event-cinemas-tauranga-crossing.html)
 - [Fika Cafe & Bar, Matua / Otumoetai - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/fika-cafe-and-bar.html)
-- [Florence Bistro, Tauranga CBD - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/florence-bistro.html)
 - [Kwangchow Restaurant, Mount Maunganui - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/kwangchow-restaurant.html)
 - [Pablo Papamoa, Papamoa - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/pablo-papamoa.html)
 - [RE Burger Tauranga, Greerton - 2 deals](https://tauranga-mount-deals-by-day.co.nz/venue/re-burger-tauranga.html)
@@ -154,7 +153,6 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [Pearl Kitchen, Papamoa - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/pearl-kitchen.html)
 - [Poppies Restaurant and Catering, Te Puke - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/poppies-restaurant-and-catering.html)
 - [Rock'n Wok, Tauranga CBD - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/rock-n-wok.html)
-- [Sailor - Galley And Rum Bar, Mount Maunganui - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/sailor-galley-and-rum-bar.html)
 - [Solera, Mount Maunganui - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/solera.html)
 - [Surf Road, Omanu - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/surf-road.html)
 - [Sweet Treats, Matua / Otumoetai - 1 deal](https://tauranga-mount-deals-by-day.co.nz/venue/sweet-treats.html)
