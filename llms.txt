@@ -8,26 +8,26 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-10:
+As at 2026-12-11:
 
-- **389 deals** across **97 venues**
-- **515 venues** tracked in total
-- **231 dated events** in the community calendar
+- **393 deals** across **98 venues**
+- **514 venues** tracked in total
+- **232 dated events** in the community calendar
 
 ### Deals by day of the week
 
 - **Monday**: 35 deals
-- **Tuesday**: 48 deals
-- **Wednesday**: 50 deals
-- **Thursday**: 58 deals
-- **Friday**: 52 deals
+- **Tuesday**: 49 deals
+- **Wednesday**: 51 deals
+- **Thursday**: 59 deals
+- **Friday**: 53 deals
 - **Saturday**: 46 deals
 - **Sunday**: 50 deals
 - **Every day** (runs all week): 50 deals
 
 ### Deals by category
 
-- **Food deals**: 160
+- **Food deals**: 164
 - **Drink deals**: 95
 - **Entertainment, live music and gigs**: 54
 - **Happy hours**: 42
@@ -37,7 +37,7 @@ As at 2026-12-10:
 ### Deals by suburb
 
 - **Mount Maunganui**: 117 deals
-- **Tauranga CBD**: 84 deals
+- **Tauranga CBD**: 88 deals
 - **Papamoa**: 42 deals
 - **Omokoroa**: 36 deals
 - **Greerton**: 25 deals
@@ -59,10 +59,10 @@ As at 2026-12-10:
 Static pages, no JavaScript required, each listing that day's deals grouped by suburb with times, prices and a link to the venue page.
 
 - [What's on in Tauranga on a Monday](https://tauranga-mount-deals-by-day.co.nz/monday-deals/): 85 deals.
-- [What's on in Tauranga on a Tuesday](https://tauranga-mount-deals-by-day.co.nz/tuesday-deals/): 98 deals.
-- [What's on in Tauranga on a Wednesday](https://tauranga-mount-deals-by-day.co.nz/wednesday-deals/): 100 deals.
-- [What's on in Tauranga on a Thursday](https://tauranga-mount-deals-by-day.co.nz/thursday-deals/): 108 deals.
-- [What's on in Tauranga on a Friday](https://tauranga-mount-deals-by-day.co.nz/friday-deals/): 102 deals.
+- [What's on in Tauranga on a Tuesday](https://tauranga-mount-deals-by-day.co.nz/tuesday-deals/): 99 deals.
+- [What's on in Tauranga on a Wednesday](https://tauranga-mount-deals-by-day.co.nz/wednesday-deals/): 101 deals.
+- [What's on in Tauranga on a Thursday](https://tauranga-mount-deals-by-day.co.nz/thursday-deals/): 109 deals.
+- [What's on in Tauranga on a Friday](https://tauranga-mount-deals-by-day.co.nz/friday-deals/): 103 deals.
 - [What's on in Tauranga on a Saturday](https://tauranga-mount-deals-by-day.co.nz/saturday-deals/): 96 deals.
 - [What's on in Tauranga on a Sunday](https://tauranga-mount-deals-by-day.co.nz/sunday-deals/): 100 deals.
 - [Happy hours in Tauranga](https://tauranga-mount-deals-by-day.co.nz/happy-hours/): 42 deals.
@@ -106,6 +106,7 @@ Each venue with deals has its own static HTML page listing that venue's deals wi
 - [The Pizza Library Co., Mount Maunganui - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/the-pizza-library-co.html)
 - [World's End Bar & Restaurant, Tauranga CBD - 5 deals](https://tauranga-mount-deals-by-day.co.nz/venue/world-s-end-bar-and-restaurant.html)
 - [BEACH BAR, Papamoa - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/beach-bar.html)
+- [Chicken Fryday, Tauranga CBD - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/chicken-fryday.html)
 - [Coco's Trattoria, Arataki - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/coco-s-trattoria.html)
 - [Florence Bistro, Tauranga CBD - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/florence-bistro.html)
 - [Great Spice Papamoa East, Papamoa - 4 deals](https://tauranga-mount-deals-by-day.co.nz/venue/great-spice-papamoa-east.html)

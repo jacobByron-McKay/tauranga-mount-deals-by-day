@@ -4550,5 +4550,24 @@
     "runs_to": "2027-02-05",
     "month_day": null,
     "type": "weekly"
+  },
+  {
+    "venue": "Omokoroa Bowling Club",
+    "suburb": "Omokoroa",
+    "address": "Hamurana Rd, Omokoroa 3114",
+    "date": "2026-12-15",
+    "title": "Twilight Bowls final night",
+    "desc": "Twilight bowls with brews and a BBQ, teams of 4, bowls supplied, casual dress and flat shoes, all ages welcome. Last night of the Tuesday series that began on 17 November.",
+    "start": "17:30",
+    "end": null,
+    "category": "entertainment",
+    "annual": false,
+    "source_url": "https://www.sporty.co.nz/omokoroabowls/twilight-bowls",
+    "source_quote": "TWILIGHT BOWLS OMOKOROA BOWLS BREWS & BBQ ... EVERY TUESDAY FROM NOV 17th - Dec 15th ... Starts 5.30PM",
+    "verified_date": "2026-12-11",
+    "confidence": "high",
+    "day": null,
+    "month_day": null,
+    "type": null
   }
 ]
