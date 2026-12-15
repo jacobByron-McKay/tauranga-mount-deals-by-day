@@ -298,12 +298,13 @@
     "address": "75 Elizabeth St, Tauranga",
     "category_hint": "restaurant",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Damda-100092530879292/",
+    "instagram": "https://www.instagram.com/dam_da2023/",
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Dam+Da+75+Elizabeth+St+Tauranga",
-    "notes": "Scanned 2026-07-18: Korean restaurant. No website/FB/IG could be located in search. No deal found."
+    "notes": "Scanned 2026-07-18: Korean restaurant. No website/FB/IG could be located in search. No deal found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. No own website. Facebook and Instagram exist and need a read. Bing snippet of its Facebook page (undated) is a soybean stew post, no deal. Uber Eats page would not render a menu.",
+    "phone": "07 571 0970"
   },
   {
     "venue": "Abrakebabra Tauranga",
@@ -325,11 +326,11 @@
     "category_hint": "cafe",
     "website": null,
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/gooddaykitchen/",
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Good+Day+Kitchen+83+Devonport+Rd+Tauranga",
-    "notes": "Scanned 2026-07-18: day cafe, no FB/IG page located. No deal found."
+    "notes": "Scanned 2026-07-18: day cafe, no FB/IG page located. No deal found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading (Maps hours Mon-Fri 9:30-3, closed Sat/Sun; Priority One March 2026 calls it a new cafe). No own website. Instagram only, needs a read. Maps hours mean any deal would be weekday daytime."
   },
   {
     "venue": "Florence Bistro",
@@ -597,11 +598,12 @@
     "category_hint": "restaurant",
     "website": null,
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/phovina_tauranga/",
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Pho+Vina+15+Wharf+St+Tauranga",
-    "notes": "Scanned 2026-07-18: Vietnamese restaurant, no direct FB/IG page located. No deal found."
+    "notes": "Scanned 2026-07-18: Vietnamese restaurant, no direct FB/IG page located. No deal found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. No own website; the directory link on Maps and Bing is dead. Instagram exists and needs a read. No Facebook page of its own found. Uber Eats promos are the app's, not the venue's, so not even a lead.",
+    "phone": "07 579 4443"
   },
   {
     "venue": "The Barrio Brothers Tauranga",
@@ -905,12 +907,13 @@
     "address": "436 Maunganui Rd, Mount Maunganui",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Mixture-Mount-Maunganui-61581259817312/",
+    "instagram": "https://www.instagram.com/mixture.mount/",
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mixture+Eatery+Mount+Maunganui",
-    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found."
+    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading. Social only (IG @mixture.mount, FB page). Needs a social read; Tamahere sister cafe has its own FB. Search snippets show no deal wording.",
+    "phone": "+64 27 294 4431"
   },
   {
     "venue": "French Soul Cafe",
@@ -1100,13 +1103,15 @@
     "suburb": "Mount Maunganui",
     "address": "217 Maunganui Rd, Mount Maunganui",
     "category_hint": "bar",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://www.stargroup.nz/venues/master-kong-the-mount",
+    "facebook": "https://www.facebook.com/masterkong.nz/",
+    "instagram": "https://www.instagram.com/masterkong.nz",
     "is_chain": false,
     "google_rating": 3.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Madame+Sunset+Mount+Maunganui",
-    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found."
+    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found. Checked 2026-12-15: reported closed, see evidence. Replaced by Master Kong (Star Group, Asian street food and cocktails) at the same address. Bing says Permanently closed; Maps still shows old listing. Master Kong is a new venue to add: Kong Club every Saturday 2pm $49pp",
+    "phone": "07 807 9254",
+    "status": "closed"
   },
   {
     "venue": "Alpino Mount Maunganui",
@@ -1197,13 +1202,14 @@
     "suburb": "Mount Maunganui",
     "address": "169 Maunganui Rd, Mount Maunganui",
     "category_hint": "restaurant",
-    "website": null,
-    "facebook": null,
+    "website": "https://sabal.booknorder.co.nz",
+    "facebook": "https://www.facebook.com/sabalMtMaunganui/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sabal+Mount+Maunganui",
-    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found."
+    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found. Checked 2026-12-15: reported closed, see evidence. Permanently closed per Maps and Bing. Health-food salad and poke bowl cafe, gluten free. Facebook page sabalMtMaunganui still exists but was not opened.",
+    "status": "closed"
   },
   {
     "venue": "The Barrio Brothers | Mexican",
@@ -1369,7 +1375,8 @@
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yuki+Sushi+Mount+Maunganui",
-    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found."
+    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. No confirmed website, Facebook or Instagram. A candidate Facebook page exists (URL in evidence) but nothing ties it to Mount Maunganui, so it is not recorded as the venue's. Small takeaway sushi shop, daytime hours only;",
+    "phone": "07 574 3501"
   },
   {
     "venue": "Japanese Chicken Bar NIWATORI",
@@ -1395,7 +1402,8 @@
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Yoku+Sushi+Mt+Maunganui",
-    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found."
+    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. No website, Facebook or Instagram that can be tied to this venue. Daytime takeaway sushi shop. Unconfirmed candidate Instagram: instagram.com/yokusushicafe (unknown location).",
+    "phone": "07 575 8635"
   },
   {
     "venue": "Mount Sushi",
@@ -1408,7 +1416,8 @@
     "is_chain": false,
     "google_rating": 4.1,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Mount+Sushi+Mount+Maunganui",
-    "notes": "Scanned 2026-07-18: no deals or events found."
+    "notes": "Scanned 2026-07-18: no deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. No own website or social found. Sushi takeaway shop with delivery-app ordering only; standard menu prices are not deals.",
+    "phone": "07 574 8291"
   },
   {
     "venue": "Smart India Restaurant and Bar Mount",
@@ -1527,12 +1536,13 @@
     "address": "42 Hewletts Rd, Mount Maunganui",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Morries-Lunchbar-100063958957180/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Morries+Lunch+Bar+Mount+Maunganui",
-    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found."
+    "notes": "Scanned 2026-07-18: no dedicated online channel found - no deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading (third-party reel 19 Nov 2026). No own website; Facebook only. Uber Eats promotions held as a lead only.",
+    "phone": "+64 7 575 5120"
   },
   {
     "venue": "Blondie Diner",
@@ -1579,12 +1589,13 @@
     "address": "21 Newton St, Mount Maunganui",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/bakedonnewton/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=BAKED+Mount+Maunganui",
-    "notes": "Discovered via Maps 2026-07-18; light single-channel check only, no deal signal found - full 3-channel scan not completed this session, flag for recheck."
+    "notes": "Discovered via Maps 2026-07-18; light single-channel check only, no deal signal found - full 3-channel scan not completed this session, flag for recheck. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, weekday-only bakery (Mon-Fri 6am-2pm). Facebook only, needs a read. No Instagram found.",
+    "phone": "+64 7 575 0646"
   },
   {
     "venue": "Mount Maunganui Bakery",
@@ -1978,13 +1989,14 @@
     "suburb": "Papamoa",
     "address": "520 Gloucester Road, Papamoa",
     "category_hint": "restaurant",
-    "website": null,
-    "facebook": null,
+    "website": "https://thaistarrestaurant.co.nz",
+    "facebook": "https://www.facebook.com/p/Thai-Star-Papamoa-61578000872798/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Thai+Star+Papamoa+520+Gloucester+Rd",
-    "notes": "Scanned 2026-07-18: Very small social footprint, no dedicated channels found via search. No deals confirmed."
+    "notes": "Scanned 2026-07-18: Very small social footprint, no dedicated channels found via search. No deals confirmed. Checked 2026-12-15: website read, no weekly deals or events listed. Own branch site thaistarpapamoa.co.nz is geo-blocked from this IP (Cloudflare 1009), so a later read from an NZ connection is needed to settle that site. Group site and ordering page show no deals. Facebook page exists a",
+    "phone": "07 218 0806"
   },
   {
     "venue": "Mekong River Vietnamese Cuisine",
@@ -2340,7 +2352,8 @@
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Papamoa+Domain+Takeaways+554+Papamoa+Beach+Rd",
-    "notes": "Scanned 2026-07-18: No dedicated social channels found. No deals confirmed."
+    "notes": "Scanned 2026-07-18: No dedicated social channels found. No deals confirmed. Checked 2026-12-15: no website, Facebook or Instagram found. Trading, no own channels, no ordering site found. Phone or visit only.",
+    "phone": "+64 7 542 5168"
   },
   {
     "venue": "Papamoa Takeaways",
@@ -2353,7 +2366,8 @@
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Papamoa+Takeaways+1066+Papamoa+Beach+Rd",
-    "notes": "Scanned 2026-07-18: No dedicated social channels found. No deals confirmed."
+    "notes": "Scanned 2026-07-18: No dedicated social channels found. No deals confirmed. Checked 2026-12-15: no website, Facebook or Instagram found. Trading, no own website, Facebook or Instagram found, no ordering site found. Phone or visit only. Not the same business as Papamoa Domain Takeaways (554 Papamoa Beach Road).",
+    "phone": "+64 7 542 0349"
   },
   {
     "venue": "Coastland Takeaways",
@@ -2366,7 +2380,8 @@
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Coastland+Takeaways+1076+Papamoa+Beach+Rd",
-    "notes": "Scanned 2026-07-18: No dedicated social channels found. No deals confirmed."
+    "notes": "Scanned 2026-07-18: No dedicated social channels found. No deals confirmed. Checked 2026-12-15: no website, Facebook or Instagram found. Trading, no own channels or ordering site. Maps card also names 'Pap House Restaurant & Bar Papamoa' at the same address (a separate business in the same building, not evidence of closure). Phone or visit only.",
+    "phone": "+64 7 542 0023"
   },
   {
     "venue": "Aunty's Sea Fresh Fish & Chips",
@@ -2662,12 +2677,13 @@
     "address": "65 Maleme St, Greerton, Tauranga 3112",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/hungers.end/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/place/Hungers+End+Lunch+Bar",
-    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram presence found for this venue (Google Maps listing only, 1 review). No deals or events found."
+    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram presence found for this venue (Google Maps listing only, 1 review). No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Weak signal: only 2 Google reviews and no Maps hours, so trading status is unconfirmed (not evidence of closure). Facebook URL may be dead or private. Phone 07 541 2187 or visit only.",
+    "phone": "+64 7 541 2187"
   },
   {
     "venue": "Greerton Takeaways",
@@ -2744,13 +2760,14 @@
     "suburb": "Greerton",
     "address": "12 Maleme St, Greerton, Tauranga 3112",
     "category_hint": "takeaway",
-    "website": null,
+    "website": "https://saltandpepper.nz/",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.0,
     "google_maps_url": "https://www.google.com/maps/place/Maleme+St+Lunch+Box",
-    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram presence found (Google Maps listing only, 4 reviews). No deals or events found."
+    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram presence found (Google Maps listing only, 4 reviews). No deals or events found. Checked 2026-12-15: website read, no weekly deals or events listed. Trading, rebranded: now Salt & Pepper Lunch Bar (same address and phone). The batch name Maleme St Lunch Box is the old Google name. Own site read, no deal. No confirmed Facebook or Instagram found.",
+    "phone": "+64 22 126 7440"
   },
   {
     "venue": "Crunch N'Bites",
@@ -2867,13 +2884,14 @@
     "suburb": "Bethlehem",
     "address": "141 Bethlehem Road, Bethlehem, Tauranga",
     "category_hint": "cafe",
-    "website": null,
+    "website": "https://www.arvida.co.nz/retirement-villages/bay-of-plenty/bethlehem-shores",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/search/Shores+Cafe+141+Bethlehem+Road+Bethlehem+Tauranga",
-    "notes": "Scanned 2026-07-19: unclaimed Google Business listing (no phone/website on file). No Facebook or Instagram page found via search - only mention found was a Lions Club Tauranga Harbour meeting-venue listing confirming the address. No deals or events found; no social channels exist to scan further."
+    "notes": "Scanned 2026-07-19: unclaimed Google Business listing (no phone/website on file). No Facebook or Instagram page found via search - only mention found was a Lions Club Tauranga Harbour meeting-venue listing confirming the address. No deals or events found; no social channels exist to scan further. Checked 2026-12-15: website read, no weekly deals or events listed. Trading, open 7 days 8:30-2:30. Maps name 'Shores Cafe' = 'Shores Kitchen Cafe' on the operator page; website is the Arvida village page, not a cafe site. Batch address 141 Bethlehem Road is the village address. Menu 'Al",
+    "phone": "027 290 1818"
   },
   {
     "venue": "232 Cakery Bethlehem",
@@ -2899,7 +2917,8 @@
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/Bayview+Roast+Fish+and+Chips+19+Bethlehem+Rd+Tauranga",
-    "notes": "Scanned 2026-07-19: no dedicated website found. Facebook/Instagram search surfaced only customer TikTok/FB mentions of the chicken burger, no official page with specials content found. No deals or events found."
+    "notes": "Scanned 2026-07-19: no dedicated website found. Facebook/Instagram search surfaced only customer TikTok/FB mentions of the chicken burger, no official page with specials content found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading daily 11am-8:30pm. No own website, Facebook or Instagram found; ordering is via TuckerFox, Uber Eats and DoorDash. Menu packs and combos are standard, not deals.",
+    "phone": "+64 7 579 3826"
   },
   {
     "venue": "Turkish To Go",
@@ -2997,13 +3016,14 @@
     "suburb": "Matua / Otumoetai",
     "address": "Ground Floor/252 Otumoetai Road, Otumoetai, Tauranga 3110",
     "category_hint": "cafe",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://atriumcafe.co.nz/",
+    "facebook": "https://www.facebook.com/theatriumtga/",
+    "instagram": "https://www.instagram.com/theatriumtga/",
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+Atrium+Cafe+%26+Conference+Centre+252+Otumoetai+Road+Tauranga",
-    "notes": "Scanned 2026-07-19: primarily a daytime cafe/conference-hire venue. Search surfaced only third-party hosted events (a BNI breakfast group, a Waipuna Hospice fundraiser dinner at $30-35/ticket) - these are other organisations' ticketed events held at the venue, not the venue's own deal or event, so not recorded. No website or social pages confirmed. No deals or events found."
+    "notes": "Scanned 2026-07-19: primarily a daytime cafe/conference-hire venue. Search surfaced only third-party hosted events (a BNI breakfast group, a Waipuna Hospice fundraiser dinner at $30-35/ticket) - these are other organisations' ticketed events held at the venue, not the venue's own deal or event, so not recorded. No website or social pages confirmed. No deals or events found. Checked 2026-12-15: website read, no weekly deals or events listed. Trading weekdays only. Own site has no deal or recurring event; conference and venue hire only. Facebook is active (menu updates), low-priority social read.",
+    "phone": "07 576 5391"
   },
   {
     "venue": "Kunul Cafe (Bureta)",
@@ -3011,12 +3031,13 @@
     "address": "80 Bureta Road, Otumoetai, Tauranga 3110",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/p/Kunul-espresso-bar-100077354416836/",
+    "instagram": "https://www.instagram.com/kunul_cafe.bureta/",
     "is_chain": false,
     "google_rating": 4.9,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kunul+Cafe+80+Bureta+Road+Otumoetai+Tauranga",
-    "notes": "Scanned 2026-07-19: breakfast/brunch cafe. No website found; guessed Facebook handle (kunulcafe) returned an unavailable page; no Instagram located. No deals or events found."
+    "notes": "Scanned 2026-07-19: breakfast/brunch cafe. No website found; guessed Facebook handle (kunulcafe) returned an unavailable page; no Instagram located. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading (post dated 5 Jul 2026, Maps 4.9). Social only; Facebook page is named 'Kunul espresso bar'. Needs a social read.",
+    "phone": "+64 27 250 7347"
   },
   {
     "venue": "Kitchen Republic Cafe",
@@ -3124,13 +3145,14 @@
     "suburb": "Matua / Otumoetai",
     "address": "126 Grange Road, Otumoetai, Tauranga 3110",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://grangeroast.weebly.com",
+    "facebook": "https://www.facebook.com/people/Grange-Roast",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Grange+Roast+126+Grange+Road+Otumoetai+Tauranga",
-    "notes": "Scanned 2026-07-19: fried chicken takeaway. A search AI-summary mentioned a possible '$15 lunch box special' but this could not be verified on the venue's own Facebook (guessed handle grangeroastnz returned an unavailable page) or any other owned channel, so per the no-low-confidence rule it was not recorded. No deals or events found (flag for a future recheck once the correct FB/IG handle is found)."
+    "notes": "Scanned 2026-07-19: fried chicken takeaway. A search AI-summary mentioned a possible '$15 lunch box special' but this could not be verified on the venue's own Facebook (guessed handle grangeroastnz returned an unavailable page) or any other owned channel, so per the no-low-confidence rule it was not recorded. No deals or events found (flag for a future recheck once the correct FB/IG handle is found). Checked 2026-12-15: website read, no weekly deals or events listed. Trading (Bing card open Tue to Sun 4pm to 10pm, closed Monday; Restaurant Guru Oct 2026 reviews). Bing shows Facebook at facebook.com/people/Grange-Roast. Phone check worth doing on the Lunch Box Special: current price,",
+    "phone": "07 570 0110"
   },
   {
     "venue": "SIP N DIP Otumoetai",
@@ -3195,12 +3217,13 @@
     "address": "122 Grange Road, Otumoetai, Tauranga 3110",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/empirebakerytauranga/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.7,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Empire+Bakery+122+Grange+Road+Otumoetai+Tauranga",
-    "notes": "Scanned 2026-07-19: artisan bakery, no recurring deal found on any located channel. No deals or events found."
+    "notes": "Scanned 2026-07-19: artisan bakery, no recurring deal found on any located channel. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading. Maps website empirebakery.net is dead (NXDOMAIN), so Facebook only. Needs a social read. Maps hours list Monday 7am-5pm and Sunday closed.",
+    "phone": "+64 7 925 9970"
   },
   {
     "venue": "Cherrywood Cafe (Bakery & Bread Shop)",
@@ -3213,7 +3236,7 @@
     "is_chain": false,
     "google_rating": 4.1,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cherrywood+Cafe+Bakery+%26+Bread+Shop+49+Cherrywood+Drive+Otumoetai+Tauranga",
-    "notes": "Scanned 2026-07-19: bakery/bread shop, no confirmed website or social handle found. No deals or events found."
+    "notes": "Scanned 2026-07-19: bakery/bread shop, no confirmed website or social handle found. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading. No own website, Facebook or Instagram found. Directory bakery.nz gives the address as 7 Cherrywood Drive while Maps and the batch say 49; Maps card is 49 Cherrywood Drive. Pie award history is 2012-2017 only. Ph"
   },
   {
     "venue": "CherryTree Espresso Bar",
@@ -3221,12 +3244,13 @@
     "address": "34 Cherrywood Drive, Otumoetai, Tauranga 3110",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/profile.php/?id=100093157530609",
+    "instagram": "https://www.instagram.com/cherrytree.34/",
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=CherryTree+Espresso+Bar+34+Cherrywood+Drive+Otumoetai+Tauranga",
-    "notes": "Found via a web search cross-check (Cherrywood shopping strip listing), not the original Google Maps category sweep - confirmed as a genuine Otumoetai venue. Scanned 2026-07-19: cafe partnered with the Foodprint food-rescue app for end-of-day discounted food, but no fixed day/time/price found on an owned channel. No deals or events found."
+    "notes": "Found via a web search cross-check (Cherrywood shopping strip listing), not the original Google Maps category sweep - confirmed as a genuine Otumoetai venue. Scanned 2026-07-19: cafe partnered with the Foodprint food-rescue app for end-of-day discounted food, but no fixed day/time/price found on an owned channel. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading as at 22 Oct 2026 (IG post). No own website. Social only; a Facebook post mentions a short holiday break, so check summer opening dates when reading it.",
+    "phone": "+64 22 588 3279"
   },
   {
     "venue": "Matua Kitchen",
@@ -3252,7 +3276,8 @@
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Xi+Wu+Takeaway+Bureta+Road+Otumoetai+Tauranga",
-    "notes": "Scanned 2026-07-19: very small takeaway (4 Google reviews), no website or social presence located. No deals or events found."
+    "notes": "Scanned 2026-07-19: very small takeaway (4 Google reviews), no website or social presence located. No deals or events found. Checked 2026-12-15: not a walk-in food or drink venue. Treat as a duplicate or old trading name of Master Fish 'N' Chicken, 24 Bureta Road. Batch address 'Bureta Road' has no number. No own website, Facebook or Instagram found (Facebook hits were unrelated: a Hot woks takeaw",
+    "phone": "07 576 9401"
   },
   {
     "venue": "The Matua Bar",
@@ -3497,13 +3522,14 @@
     "suburb": "Pyes Pa / Tauriko",
     "address": "2 Taurikura Dr, Tauriko, Tauranga 3110",
     "category_hint": "restaurant",
-    "website": null,
+    "website": "https://www.ippinramenandbowltauranga.com",
     "facebook": null,
-    "instagram": null,
+    "instagram": "https://www.instagram.com/ippin_ramen_bowl/",
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/IPPIN+RAMEN+BOWL+2+Taurikura+Dr+Tauriko",
-    "notes": "Scanned 2026-07-19: no dedicated venue website, Facebook or Instagram page was clearly located (only third-party listing/directory sites and the Tauranga Crossing mall store page found). No deals or events found."
+    "notes": "Scanned 2026-07-19: no dedicated venue website, Facebook or Instagram page was clearly located (only third-party listing/directory sites and the Tauranga Crossing mall store page found). No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Website expired, so social only. Batch address (2 Taurikura Dr, Tauranga Crossing) is right per Maps and the mall page; Bing panel's 661 State Highway 29 looks outdated. Uber Eats shows a platform promotion, see leads. I",
+    "phone": "0210 876 4744"
   },
   {
     "venue": "Hollywood Bakery Espresso",
@@ -3581,7 +3607,8 @@
     "is_chain": false,
     "google_rating": 3.8,
     "google_maps_url": "https://www.google.com/maps/search/Happy+Valley+2+Taurikura+Dr+Tauriko",
-    "notes": "Scanned 2026-07-19: no dedicated website, Facebook or Instagram page clearly located (only third-party review/directory sites and the Tauranga Crossing mall store page found). No deals or events found."
+    "notes": "Scanned 2026-07-19: no dedicated website, Facebook or Instagram page clearly located (only third-party review/directory sites and the Tauranga Crossing mall store page found). No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Chinese pick-and-mix takeaway in Tauranga Crossing, open daily 9am to 7pm. Batch has it under Pyes Pa / Tauriko, which matches (Tauriko). Also listed on Uber Eats and DoorDash as 'Happy Valley Oriental Kitchen'; Uber Eat",
+    "phone": "07 220 9787"
   },
   {
     "venue": "Neck of the Woods Beer / Food Co",
@@ -3652,7 +3679,8 @@
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/place/The+Bakery+Cafe/@-37.7258865,176.1913,17z",
-    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram page found via search. No deals or events found."
+    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram page found via search. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading, no own channels. Listed in some directories as Welcome Bay Bakery. Phone or visit only.",
+    "phone": "+64 7 544 3136"
   },
   {
     "venue": "Bay Masala",
@@ -3695,7 +3723,8 @@
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/Welcome+Bay+Sushi+252+Welcome+Bay+Rd+Tauranga",
-    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram page found via search. No deals or events found."
+    "notes": "Scanned 2026-07-19: no website, Facebook, or Instagram page found via search. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. No website, Facebook or Instagram of its own found. Small daytime sushi takeaway sharing 252 Welcome Bay Rd with Welcome Bay Takeaways (fish and chips, a possible separate venue to check: open 3:30pm-9pm Tue/Mon, 11:30am",
+    "phone": "07 544 6655"
   },
   {
     "venue": "Welcome Bay Takeaways",
@@ -3721,7 +3750,8 @@
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/place/Omanu+Takeaways/@-37.6595211,176.2146095,17z/data=!3m1!4b1!4m6!3m5!1s0x6d6dded595e5eda7:0x1db1422734ead530!8m2!3d-37.6595211!4d176.2146095",
-    "notes": "Scanned 2026-07-19: same address building as SURF ROAD (93 Oceanbeach Road), part of the small Omanu shops strip at Surf Road/Oceanbeach Road; venue name itself references Omanu. Google Maps shows a visitor update stating 'It has been demolished, 2 years ago' but this is contradicted by multiple positive reviews from the last 1-4 months describing an active fish-and-chips/takeaway shop with dine-in seating, so treated as currently operating - flag for manual recheck. No website found. No Facebook page found via search (only third-party directory listings - Cybo, Tripadvisor, MapQuest, near-place.com). No Instagram found. No deals or events found; no social channels could be scanned as none exist."
+    "notes": "Scanned 2026-07-19: same address building as SURF ROAD (93 Oceanbeach Road), part of the small Omanu shops strip at Surf Road/Oceanbeach Road; venue name itself references Omanu. Google Maps shows a visitor update stating 'It has been demolished, 2 years ago' but this is contradicted by multiple positive reviews from the last 1-4 months describing an active fish-and-chips/takeaway shop with dine-in seating, so treated as currently operating - flag for manual recheck. No website found. No Facebook page found via search (only third-party directory listings - Cybo, Tripadvisor, MapQuest, near-place.com). No Instagram found. No deals or events found; no social channels could be scanned as none exist. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, 93 Oceanbeach Road (same building as Surf Road shops), open Tue to Sun, Mon closed; Sat and Sun from 11.30am. The 'demolished 2 years ago' Maps comment is contradicted by Oct 2026 reviews and current hours. Face",
+    "phone": "07 222 1114"
   },
   {
     "venue": "OMANU SURF SHACK",
@@ -3760,7 +3790,7 @@
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/place/Deano%E2%80%99s+Beach+Bar/@-37.6581154,176.2141671,17z/data=!3m1!4b1!4m6!3m5!1s0x6d6ddf001ae5ab6b:0x7938797400e230a1!8m2!3d-37.6581154!4d176.2141671",
-    "notes": "Scanned 2026-07-19: flagged by the Mount Maunganui scan as a possible Omanu venue; address sits between the confirmed Omanu Takeaways (Plus Code 86R7+5R) and Omanu Surf Shack (86R8+F4) clusters (86R7+QM), consistent with genuinely being in Omanu. Google Maps shows only 2 reviews (both from the last 24-48 hours), no phone number, no listed hours, no website, and a 'This place may be closed' / 'Claim this business' prompt - appears to be a very informal, possibly unofficial or newly-listed venue rather than an established commercial bar. No website, Facebook or Instagram presence found via direct search. No deals or events found; recommend a manual recheck given the sparse/ambiguous listing before including in the live site."
+    "notes": "Scanned 2026-07-19: flagged by the Mount Maunganui scan as a possible Omanu venue; address sits between the confirmed Omanu Takeaways (Plus Code 86R7+5R) and Omanu Surf Shack (86R8+F4) clusters (86R7+QM), consistent with genuinely being in Omanu. Google Maps shows only 2 reviews (both from the last 24-48 hours), no phone number, no listed hours, no website, and a 'This place may be closed' / 'Claim this business' prompt - appears to be a very informal, possibly unofficial or newly-listed venue rather than an established commercial bar. No website, Facebook or Instagram presence found via direct search. No deals or events found; recommend a manual recheck given the sparse/ambiguous listing before including in the live site. Checked 2026-12-15: no website, Facebook or Instagram found. No website, Facebook or Instagram of its own found after 2 Bing searches and Maps. Unclaimed Maps listing with 3 reviews (one says Fozys on tap, another says food took over an hour), so it trades in some form. Needs a vi"
   },
   {
     "venue": "Arataki Takeaways",
@@ -3773,7 +3803,8 @@
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/place/Arataki+Takeaways/@-37.6732359,176.235414,17z/data=!3m1!4b1!4m6!3m5!1s0x6d6dd8c817dc72c1:0x18bf0d12077e6f07!8m2!3d-37.6732359!4d176.235414!16s%2Fg%2F1tnpfmk8",
-    "notes": "Scanned 2026-07-19: Fish and chips takeaway. Google Maps lists the address suburb explicitly as Arataki, confirming this is genuinely in-scope for this run (not Mount Maunganui central). No website found (Google Maps shows an unclaimed 'Add website' prompt). No discoverable Facebook or Instagram page for the business. No deals or events found on any available channel."
+    "notes": "Scanned 2026-07-19: Fish and chips takeaway. Google Maps lists the address suburb explicitly as Arataki, confirming this is genuinely in-scope for this run (not Mount Maunganui central). No website found (Google Maps shows an unclaimed 'Add website' prompt). No discoverable Facebook or Instagram page for the business. No deals or events found on any available channel. Checked 2026-12-15: no website, Facebook or Instagram found. Fish and chip shop at 399 Oceanbeach Road, trading, open Tue to Sun 3.30pm to 8pm (8.30pm Fri and Sat), closed Monday. If someone wants to check, the candidate Facebook place page is named in evidence. DoorDash lists the",
+    "phone": "07 575 3552"
   },
   {
     "venue": "Special mention cafe",
@@ -3781,12 +3812,12 @@
     "address": "399 Oceanbeach Road, Arataki, Mount Maunganui 3116",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/obr.co.nz/",
+    "instagram": "https://www.instagram.com/specialmention_atk/",
     "is_chain": false,
     "google_rating": 4.8,
     "google_maps_url": "https://www.google.com/maps/search/Special+mention+cafe+399+Oceanbeach+Rd",
-    "notes": "Scanned 2026-07-19: Cafe opened 2023, shares an address with Arataki Takeaways. Suburb confirmed via a Make Waste History charity Facebook post explicitly welcoming 'Special Mention cafe in Arataki, Tauranga'. No website found. No discoverable dedicated Facebook or Instagram page. No deals or events found."
+    "notes": "Scanned 2026-07-19: Cafe opened 2023, shares an address with Arataki Takeaways. Suburb confirmed via a Make Waste History charity Facebook post explicitly welcoming 'Special Mention cafe in Arataki, Tauranga'. No website found. No discoverable dedicated Facebook or Instagram page. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading (Maps photos from 16 days ago). No own website. Has a Friday night evening service (Maps 5:30-9pm, IG 'Each Friday night' 6 to late, post dated Feb 2025), so a social read is worth doing; sells natural wines and"
   },
   {
     "venue": "Kawakawa at Salt",
@@ -3896,7 +3927,8 @@
     "is_chain": false,
     "google_rating": 3.0,
     "google_maps_url": "https://www.google.com/maps/place/Carve+it+Up/@-37.6749765,176.2236291,17z/data=!3m1!4b1!4m6!3m5!1s0x6d6dd8da89aa864b:0xb20098dc94bd43e3!8m2!3d-37.6749765!4d176.2236291!16s%2Fg%2F11k6czt13_",
-    "notes": "Scanned 2026-07-19: Carvery counter in the Bayfair food court. No website found. No discoverable dedicated Facebook or Instagram page. No deals or events found."
+    "notes": "Scanned 2026-07-19: Carvery counter in the Bayfair food court. No website found. No discoverable dedicated Facebook or Instagram page. No deals or events found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Carvery counter in the Bayfair food court, trading (Maps open Mon to Sun, to 9pm Thu and Fri). Find its Facebook page by searching 'Carve it up bayfair'. Bayfair's own Facebook (facebook.com/bayfairshoppingcentre) also p",
+    "phone": "(07) 574 3506"
   },
   {
     "venue": "Hot Woks",
@@ -3948,7 +3980,8 @@
     "is_chain": false,
     "google_rating": 3.2,
     "google_maps_url": "https://www.google.com/maps/place/Hiroba/@-37.6747798,176.2234498,17z/data=!3m1!4b1!4m6!3m5!1s0x6d6dd8da7d54f5d7:0xc8a2e4fa248a12c0!8m2!3d-37.6747798!4d176.2234498!16s%2Fg%2F11jpn26g9t",
-    "notes": "Scanned 2026-07-19: Japanese restaurant in the Girven Road/Bayfair cluster, surfaced via Google Maps but not listed on Bayfair's own tenant directory (may be a newer or informal tenant). No website found. No discoverable Facebook or Instagram page. No deals or events found."
+    "notes": "Scanned 2026-07-19: Japanese restaurant in the Girven Road/Bayfair cluster, surfaced via Google Maps but not listed on Bayfair's own tenant directory (may be a newer or informal tenant). No website found. No discoverable Facebook or Instagram page. No deals or events found. Checked 2026-12-15: no website, Facebook or Instagram found. Food court stall at Bayfair, so the batch 'Arataki' address (Girven Road) is right; exact spot is Shop 108, 19 Girven Rd. No own channels; Bayfair Shopping Centre's pages post about it. Standard menu only.",
+    "phone": "07 575 0303"
   },
   {
     "venue": "United Cinemas Bayfair",
@@ -4110,12 +4143,13 @@
     "address": "88 Jellicoe Street, Te Puke 3119",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/kebabkitchentepuke",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Kebab+Kitchen+Te+Puke+88+Jellicoe+Street+Te+Puke",
-    "notes": "Scanned 2026-07-19: Missed by initial category sweeps (surfaced via Te Puke Cafe and Kebab's Maps nearby listing). No website, no findable Facebook/Instagram page. No deals found."
+    "notes": "Scanned 2026-07-19: Missed by initial category sweeps (surfaced via Te Puke Cafe and Kebab's Maps nearby listing). No website, no findable Facebook/Instagram page. No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading (Bing hours Mon to Sat, closed Sunday; Restaurant Guru Oct 2026). Address 88 Jellicoe Street, Te Puke, though some directories label it Papamoa Beach. Maps not opened because Bing hours, reviews and an ordering p",
+    "phone": "07 573 5832"
   },
   {
     "venue": "Poppies Restaurant and Catering",
@@ -4138,12 +4172,13 @@
     "address": "26 Jellicoe Street, Te Puke 3119",
     "category_hint": "restaurant",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Te-Puke-Noodle-and-Fish-100057622352054/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Te+Puke+Noodle+Bar+26+Jellicoe+Street+Te+Puke",
-    "notes": "Scanned 2026-07-19: No website or findable Facebook/Instagram page (only third-party ordering aggregators like Uber Eats/TuckerFox). No deals found."
+    "notes": "Scanned 2026-07-19: No website or findable Facebook/Instagram page (only third-party ordering aggregators like Uber Eats/TuckerFox). No deals found. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. No own website, only the TuckerFox ordering site. Facebook exists (two page variants) and needs a read, low priority takeaway. Menu 'Special' packs are standard menu items with no day or time.",
+    "phone": "07 573 5128"
   },
   {
     "venue": "A4 Bakery & Cafe",
@@ -4224,7 +4259,8 @@
     "is_chain": false,
     "google_rating": 4.6,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+Takeaways+Jellicoe+Street+Te+Puke",
-    "notes": "Scanned 2026-07-19: No website or findable Facebook/Instagram page. No deals found."
+    "notes": "Scanned 2026-07-19: No website or findable Facebook/Instagram page. No deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading, open Mon to Sat 3pm to 8pm, closed Sunday. Bing lists 131 Jellicoe Street, Cylex lists 135B; batch has Jellicoe Street only. No deal found.",
+    "phone": "07 573 8186"
   },
   {
     "venue": "Te Puke Food Hut",
@@ -4237,7 +4273,8 @@
     "is_chain": false,
     "google_rating": 4.1,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Te+Puke+Food+Hut+125+Jellicoe+Street+Te+Puke",
-    "notes": "Scanned 2026-07-19: No website or findable Facebook/Instagram page. No deals found."
+    "notes": "Scanned 2026-07-19: No website or findable Facebook/Instagram page. No deals found. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 125 Jellicoe Street, open Tue to Sun 10.30am to 9.30pm, closed Monday. Chinese and fish and chip takeaway. Bing's own AI summary could not name a Facebook page for it either. No deal found.",
+    "phone": "07 573 7597"
   },
   {
     "venue": "Smart India Restaurant (Te Puke)",
@@ -5766,14 +5803,15 @@
     "address": "State Highway 2, Bethlehem, Tauranga 3110",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/BakersOfBethlehem",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/place/Bakers+of+Bethlehem/@-37.6957733,176.1100603,17z",
     "lat": null,
     "lng": null,
-    "notes": "Independent bakery on the SH2 Bethlehem strip, 210 Google reviews, opens 5am. Not a Bethlehem Town Centre tenant - a separate SH2 frontage, which is why earlier passes missed it. No website found on the Maps listing; phone 07 576 9368. Coordinates from the Maps place URL: -37.6957733, 176.1100603. No online channels located, so no deal scan was possible beyond the Maps listing. Discovered 2026-08-14 refresh scan."
+    "notes": "Independent bakery on the SH2 Bethlehem strip, 210 Google reviews, opens 5am. Not a Bethlehem Town Centre tenant - a separate SH2 frontage, which is why earlier passes missed it. No website found on the Maps listing; phone 07 576 9368. Coordinates from the Maps place URL: -37.6957733, 176.1100603. No online channels located, so no deal scan was possible beyond the Maps listing. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Open and trading (the Closed label on Maps is just outside hours). Bing lists the address as 1625 State Highway 2; batch has State Highway 2 only. 2015 Bakels pie award placing only (bakery.nz). Facebook not opened.",
+    "phone": "07 576 9368"
   },
   {
     "venue": "Shell Seeker Takeaways",
@@ -5781,14 +5819,15 @@
     "address": "158 Cambridge Road, Bethlehem, Tauranga 3110",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/pages/shell-seeker-takeaways",
     "instagram": null,
     "is_chain": false,
     "google_rating": 3.9,
     "google_maps_url": "https://www.google.com/maps/place/Shell+Seeker+Takeaways/@-37.7029384,176.129343,17z",
     "lat": null,
     "lng": null,
-    "notes": "Independent takeaway. Google Maps confirms the suburb as Bethlehem. Sits on Cambridge Road, a completely separate street cluster from the 19 Bethlehem Road town centre - the exact PROCESS.md 8b 'read one block and stopped' signature. Coordinates from the Maps place URL: -37.7029384, 176.129343. No website/FB/IG found on the listing. Discovered 2026-08-14 refresh scan."
+    "notes": "Independent takeaway. Google Maps confirms the suburb as Bethlehem. Sits on Cambridge Road, a completely separate street cluster from the 19 Bethlehem Road town centre - the exact PROCESS.md 8b 'read one block and stopped' signature. Coordinates from the Maps place URL: -37.7029384, 176.129343. No website/FB/IG found on the listing. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Fish and chips plus Chinese takeaway, 158 Cambridge Road, Bethlehem, open daily (Mon from 4pm). The Facebook page looks like an old or auto-created page, so it may hold no current posts. Facebook not opened.",
+    "phone": "07 577 0170"
   },
   {
     "venue": "BurgerFuel Bethlehem",
@@ -5924,7 +5963,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=The+GC+Bar+1315+Cameron+Road+Greerton+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Bar, open to 12am. 38 Google reviews. NO online presence found at all - no website, no Facebook page, no Instagram surfaced by targeted searches. Nil deals result is therefore a 'could not check' rather than a confirmed nil. Google labels the address 'Gate Pa'; it sits between venues tagged Greerton. Needs an on-site or phone check. Discovered 2026-08-14 refresh scan."
+    "notes": "Bar, open to 12am. 38 Google reviews. NO online presence found at all - no website, no Facebook page, no Instagram surfaced by targeted searches. Nil deals result is therefore a 'could not check' rather than a confirmed nil. Google labels the address 'Gate Pa'; it sits between venues tagged Greerton. Needs an on-site or phone check. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no website, Facebook or Instagram found. Directory listings class it as a gambling house or slot hall, not a food or drink venue; no online presence of its own. Bing and Maps place the address in Gate Pa (batch says Greerton). Phone check only if ever wanted.",
+    "phone": "07 577 0056"
   },
   {
     "venue": "Oasis Bar And Grill",
@@ -5969,7 +6009,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Suki+Sushi+1317+Cameron+Road+Greerton+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Sushi and donburi takeaway, 136 Google reviews. No website, Facebook or Instagram surfaced. No deals found. Discovered 2026-08-14 refresh scan."
+    "notes": "Sushi and donburi takeaway, 136 Google reviews. No website, Facebook or Instagram surfaced. No deals found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no website, Facebook or Instagram found. Open Mon to Sat, closed Sunday, 1317 Cameron Road (Maps files it as Gate Pa, batch says Greerton). Menu is standard sushi, donburi and bento at $13.50 to $21.50. A 'PICK FOR YOU' section on the ordering page lists lower",
+    "phone": "07 579 9099"
   },
   {
     "venue": "Cafe Essence",
@@ -5977,29 +6018,31 @@
     "address": "1293 Cameron Road, Greerton, Tauranga 3112",
     "category_hint": "cafe",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/cafeessence1293/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cafe+Essence+1293+Cameron+Road+Greerton+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Cafe in Greerton Village, 119 Google reviews, $10-20. Featured on the @greertonvillage Instagram account. No own website/FB/IG found; no deals. Discovered 2026-08-14 refresh scan."
+    "notes": "Cafe in Greerton Village, 119 Google reviews, $10-20. Featured on the @greertonvillage Instagram account. No own website/FB/IG found; no deals. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading. No own website. Facebook only, needs a read. Small cafe, hours weekdays 7-2.",
+    "phone": "+64 7 579 5825"
   },
   {
     "venue": "Blomquists Bakery",
     "suburb": "Greerton",
     "address": "1289 Cameron Road, Greerton, Tauranga 3112",
     "category_hint": "cafe",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://blomquists.co.nz/",
+    "facebook": "https://www.facebook.com/BlomquistsBakery/",
+    "instagram": "https://www.instagram.com/blomquistbakery/",
     "is_chain": false,
     "google_rating": 4.5,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Blomquists+Bakery+1289+Cameron+Road+Greerton+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Bakery/cafe, $1-10 price band, 107 Google reviews. No own channels found; no deals. Discovered 2026-08-14 refresh scan."
+    "notes": "Bakery/cafe, $1-10 price band, 107 Google reviews. No own channels found; no deals. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: website read, no weekly deals or events listed. Trading; closed for Christmas from 25 Dec to 7 Jan per the site banner (home page text says reopen 5 January, so the two disagree). Offers page held as a lead only, see leads. Low-priority social read.",
+    "phone": "07-571-5133"
   },
   {
     "venue": "Prem Bakers",
@@ -6014,22 +6057,24 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Prem+Bakers+1350+Cameron+Road+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Bakery, 5.0 stars from 71 reviews - the highest-rated venue found in the area. No own channels surfaced; no deals found. Discovered 2026-08-14 refresh scan."
+    "notes": "Bakery, 5.0 stars from 71 reviews - the highest-rated venue found in the area. No own channels surfaced; no deals found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: website read, no weekly deals or events listed. Facebook page 'Prem Bakers Tauranga' appears in Bing (snippet mentions 1358 Cameron Road, a different number to the 1350 on file) but Bing showed only https://www.facebook.com with no page path, so the exact URL is not r",
+    "phone": "07 929 6525"
   },
   {
     "venue": "Punjab Express Greerton",
     "suburb": "Greerton",
     "address": "126 Chadwick Road, Greerton, Tauranga 3112",
     "category_hint": "takeaway",
-    "website": null,
-    "facebook": null,
+    "website": "https://www.punjabexpress.nz",
+    "facebook": "https://www.facebook.com/punjabexpressnz",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.4,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Punjab+Express+Greerton+126+Chadwick+Road+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Indian sweets shop on the main Chadwick Rd village strip, 87 Google reviews. Sits between Indian Pavilion (113) and Baker Bob's (135), both already on file - a clear example of the file having read part of the block only. No own channels found; no deals. Discovered 2026-08-14 refresh scan."
+    "notes": "Indian sweets shop on the main Chadwick Rd village strip, 87 Google reviews. Sits between Indian Pavilion (113) and Baker Bob's (135), both already on file - a clear example of the file having read part of the block only. No own channels found; no deals. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: website read, no weekly deals or events listed. Small group (Papakura and two Tauranga stores), so not a massive chain. Own site does not mention the Greerton store at 126 Chadwick Road; it is newer (opened June 2026 per Facebook snippet). Facebook not opened; opening",
+    "phone": "07-571 1613 (the 304 Cameron Road store listed on the site; no Greerton number found)"
   },
   {
     "venue": "Greerton Roast Meals",
@@ -6060,7 +6105,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Top+Golden+Horse+Takeaways+1277+Cameron+Road+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Chinese takeaway, 101 Google reviews. No own channels found; no deals. Discovered 2026-08-14 refresh scan."
+    "notes": "Chinese takeaway, 101 Google reviews. No own channels found; no deals. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no website, Facebook or Instagram found. Open Mon to Sat 11am to 9pm, closed Sunday, 1277 Cameron Road, Maps 4.0 (103). Ordering page https://topgoldenhorse.tuckerfox.co.nz is its only channel. No day-limited price or lunch deal on it.",
+    "phone": "07 571 3268"
   },
   {
     "venue": "Viet Fusion",
@@ -6068,14 +6114,15 @@
     "address": "1308 Cameron Road, Greerton, Tauranga 3112",
     "category_hint": "restaurant",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/p/Viet-Fusion-Greerton-61592035138714/",
     "instagram": null,
     "is_chain": false,
     "google_rating": 5.0,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Viet+Fusion+1308+Cameron+Road+Greerton+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "Vietnamese/Asian, only 1 Google review so likely a recent opening. No own channels found; no deals. Discovered 2026-08-14 refresh scan."
+    "notes": "Vietnamese/Asian, only 1 Google review so likely a recent opening. No own channels found; no deals. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. New (2026) Greerton restaurant with no own website, Facebook only. Needs a Facebook read for an opening offer or specials.",
+    "phone": "027 393 3299"
   },
   {
     "venue": "RSA Tauranga",
@@ -6100,14 +6147,15 @@
     "address": "24 Bureta Road, Otumoetai, Tauranga 3110",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/masterfishnchicken",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Master+Fish+N+Chicken+24+Bureta+Road+Otumoetai+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "261 reviews. Fish and chip / fried chicken takeaway in the Bureta shops. No website or social channel found on the Maps listing or via Google. No deal found. Discovered 2026-08-14 refresh scan."
+    "notes": "261 reviews. Fish and chip / fried chicken takeaway in the Bureta shops. No website or social channel found on the Maps listing or via Google. No deal found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Trading, Maps 4.2 (263), open Tue to Sun, closed Monday. chipshop.co.nz page hours differ from Maps (stale directory). Contact page also lists an older Facebook URL facebook.com/Master-Fish-n-Chicken-1650709525186597. Fa",
+    "phone": "07 576 9401"
   },
   {
     "venue": "Seoulful Chicken",
@@ -6152,7 +6200,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Hot+Woks+Takeaway+267+Otumoetai+Road+Otumoetai+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "133 reviews. Chinese takeaway next door to Cruzaz Bar & Gaming in the Otumoetai Road shops. No website or social channel found. No deal found. Discovered 2026-08-14 refresh scan."
+    "notes": "133 reviews. Chinese takeaway next door to Cruzaz Bar & Gaming in the Otumoetai Road shops. No website or social channel found. No deal found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no website, Facebook or Instagram found. Trading at 267 Otumoetai Road. Tripadvisor snippet describes pre-made buffet style food and sushi but gives no day or price. Maps links a dead domain, so there is no readable own channel.",
+    "phone": "07 576 3386"
   },
   {
     "venue": "Cherrywood Sunshine Fast Food",
@@ -6167,7 +6216,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cherrywood+Sunshine+Fast+Food+47+Cherrywood+Drive+Otumoetai+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "152 reviews. In the Cherrywood shops complex alongside Fika (1/47) and Cafe Istanbul (3/47). No website or social channel found. No deal found. Discovered 2026-08-14 refresh scan."
+    "notes": "152 reviews. In the Cherrywood shops complex alongside Fika (1/47) and Cafe Istanbul (3/47). No website or social channel found. No deal found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no website, Facebook or Instagram found. Open, 47 Cherrywood Drive (Cherrywood Court), Maps 4.4 (154). Ordering page https://cherrywood-sunshine.tuckerfox.co.nz is its only channel. Uber Eats page would not load.",
+    "phone": "07 576 1228"
   },
   {
     "venue": "Cherrywood Fish Supply & Takeaway",
@@ -6182,7 +6232,8 @@
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cherrywood+Fish+Supply+38+Cherrywood+Drive+Otumoetai+Tauranga",
     "lat": null,
     "lng": null,
-    "notes": "197 reviews. Fish and chip shop on Cherrywood Drive, was not on file at all. No website or social channel found. No deal found. Discovered 2026-08-14 refresh scan."
+    "notes": "197 reviews. Fish and chip shop on Cherrywood Drive, was not on file at all. No website or social channel found. No deal found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no website, Facebook or Instagram found. Open and trading, phone 07 576 5400. No own channels; no deal found. Only a Zmenu or Restaurant Guru menu exists, which is third party.",
+    "phone": "07 576 5400"
   },
   {
     "venue": "Otumoetai Golf Club",
@@ -6265,14 +6316,15 @@
     "address": "15 Owens Place, Mount Maunganui 3116",
     "category_hint": "bar-pub",
     "website": null,
-    "facebook": null,
+    "facebook": "https://www.facebook.com/cheerstav",
     "instagram": null,
     "is_chain": false,
     "google_rating": 4.0,
     "google_maps_url": "https://www.google.com/maps/search/Bayfair+Tavern+Mount+Maunganui",
     "lat": null,
     "lng": null,
-    "notes": "79 reviews. Open till 1am. No website listed on Google ('Add website' prompt shown, business unclaimed). Not deal-scanned this pass - would need a Facebook search. Discovered 2026-08-14 refresh scan. [2026-08-14] rebranded: Rebranded to 'Cheers Tavern', same address (15 Owens Place, Mount Maunganui 3116). Confirmed via publocation.co.nz and Facebook (facebook.com/cheerstav - 'Bar a"
+    "notes": "79 reviews. Open till 1am. No website listed on Google ('Add website' prompt shown, business unclaimed). Not deal-scanned this pass - would need a Facebook search. Discovered 2026-08-14 refresh scan. [2026-08-14] rebranded: Rebranded to 'Cheers Tavern', same address (15 Owens Place, Mount Maunganui 3116). Confirmed via publocation.co.nz and Facebook (facebook.com/cheerstav - 'Bar a Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Same venue as Cheers Tavern (rebrand already noted in July). No own website, Facebook only; the only specials snippet is from Dec 2021 so it is a lead, not a deal. Needs a Facebook read, pub so priority 1. Maps and Bing",
+    "phone": "07 575 6005"
   },
   {
     "venue": "TASTE - Asian Fusion",
@@ -6708,14 +6760,15 @@
     "address": "K24/2 Taurikura Drive, Tauriko, Tauranga 3110",
     "category_hint": "takeaway",
     "website": null,
-    "facebook": null,
-    "instagram": null,
+    "facebook": "https://www.facebook.com/people/TeaTalk-Tauranga",
+    "instagram": "https://www.instagram.com/teatalktauranga",
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=TeaTalk+the+Crossing+Taurikura+Drive+Tauriko",
     "lat": null,
     "lng": null,
-    "notes": "Bubble tea store, 13 reviews, owner actively replies to reviews. No deal found. Discovered 2026-08-14 refresh scan."
+    "notes": "Bubble tea store, 13 reviews, owner actively replies to reviews. No deal found. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: no own website, Facebook or Instagram still to be read. Bubble tea in Tauranga Crossing (Observatory). Batch address says Taurikura Drive, Maps has K24/2 Taurikura Drive, same place. Uber Eats page would not load; a Bing AI summary claims Uber Eats discounts (20 to 30 percent",
+    "phone": "07 543 0521"
   },
   {
     "venue": "Patrick's Pies Goldstar Bakery Tauranga",
@@ -7113,15 +7166,16 @@
     "suburb": "Tauranga CBD",
     "address": "159 17th Avenue West, The Historic Village, Tauranga",
     "category_hint": "restaurant",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://loveichiban.co.nz",
+    "facebook": "https://facebook.com/ichiban.caravan",
+    "instagram": "https://instagram.com/ichiban.caravan",
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": null,
     "lat": null,
     "lng": null,
-    "notes": "Japanese donburi and poke bowl eatery inside The Historic Village, discovered the same way as Market & Main. No deal found. Named with a suburb-style suffix in case of collision with any other 'Ichiban' elsewhere in the database. Discovered 2026-08-14 refresh scan."
+    "notes": "Japanese donburi and poke bowl eatery inside The Historic Village, discovered the same way as Market & Main. No deal found. Named with a suburb-style suffix in case of collision with any other 'Ichiban' elsewhere in the database. Discovered 2026-08-14 refresh scan. Checked 2026-12-15: website read, no weekly deals or events listed. Batch row has no address check issue: Historic Village, 159 17th Ave West. Daytime poke and donburi cafe plus catering truck; website has no deals. Facebook and Instagram exist for a read (low priority).",
+    "phone": "027 371 6608"
   },
   {
     "venue": "Med Lounge and Garden",
@@ -7385,43 +7439,45 @@
     "suburb": "Papamoa",
     "address": "561 Papamoa Beach Road, Papamoa 3118",
     "category_hint": "beach",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://papamoalifeguards.co.nz",
+    "facebook": "https://www.facebook.com/papamoasurflifesavingclub",
+    "instagram": "https://www.instagram.com/papamoaslsc/",
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": null,
-    "notes": "Coordinates are Papamoa Surf Life Saving Club on Papamoa Beach Road.",
+    "notes": "Coordinates are Papamoa Surf Life Saving Club on Papamoa Beach Road. Checked 2026-12-15: not a walk-in food or drink venue. Not a place to walk into for food or drink: a beach and a surf life saving club with private venue hire only. Club calendar (Dec 2026): Junior Surf Sunday sessions, Race Night #1 Fri 4 Dec 4:30pm, Papamoa Carnival Sun 13",
     "lat": -37.6966108,
-    "lng": 176.2863476
+    "lng": 176.2863476,
+    "phone": "07 542 2122"
   },
   {
     "venue": "Tay Street Beach",
     "suburb": "Mount Maunganui",
     "address": "Marine Parade, Mount Maunganui 3116",
     "category_hint": "beach",
-    "website": null,
-    "facebook": null,
-    "instagram": null,
+    "website": "https://www.taystreetkitchen.co.nz",
+    "facebook": "https://www.facebook.com/taystreetkitchen/",
+    "instagram": "https://www.instagram.com/taystreetkitchen/",
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": null,
-    "notes": "Coordinates are the Tay Street Beach cafe on Marine Parade, approximate for the beach.",
+    "notes": "Coordinates are the Tay Street Beach cafe on Marine Parade, approximate for the beach. Checked 2026-12-15: website read, no weekly deals or events listed. Batch name 'Tay Street Beach' is the cafe Tay Street Beach Kitchen (the batch note already says the coordinates are the cafe). Own website has no deals. Maps shows Friday open to 8pm while the site says every day to 2pm,",
     "lat": -37.6471563,
-    "lng": 176.1985465
+    "lng": 176.1985465,
+    "phone": "07 572 0691"
   },
   {
     "venue": "Downtown Tauranga Santa's Grotto",
     "suburb": "Tauranga CBD",
     "address": "100 Grey Street, Tauranga 3110",
     "category_hint": "activity",
-    "website": null,
+    "website": "https://www.downtowntauranga.co.nz/events/downtown-tauranga-s-santa-s-grotto",
     "facebook": null,
     "instagram": null,
     "is_chain": false,
     "google_rating": null,
     "google_maps_url": null,
-    "notes": "Event venue added 2026-12-07 so events pin on the map.",
+    "notes": "Event venue added 2026-12-07 so events pin on the map. Checked 2026-12-15: not a walk-in food or drink venue. Seasonal free Christmas event, activity not food or drink, so not a walk-in food or drink venue. Nine remaining dates (15 to 24 Dec, none on 21 Dec) are recorded under events_found, sourced from the organiser's own page.",
     "lat": -37.6868804,
     "lng": 176.1681834
   },
