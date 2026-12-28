@@ -8,11 +8,41 @@ The site deliberately lists small independent local businesses. Deals from very 
 
 ## What is on the site right now
 
-As at 2026-12-15:
+As at 2026-12-29:
 
 - **393 deals** across **98 venues**
-- **512 venues** tracked in total
-- **232 dated events** in the community calendar
+- **515 venues** tracked in total
+- **245 dated events** in the community calendar
+
+### New Year's Eve 2026 and New Year's Day 2027
+
+Full list with times, prices, venues and sources: [New Year's Eve 2026](https://tauranga-mount-deals-by-day.co.nz/new-years-eve/). Static page, no JavaScript needed.
+
+- **NYE Kong Club**, Master Kong The Mount, Mount Maunganui (Thu 31 Dec from 12:00)
+- **Astrolabe NYE Late Night Party**, Astrolabe Brewbar, Mount Maunganui (Thu 31 Dec from 16:00; free till 8pm, then a door charge)
+- **New Year's Eve live music at the club**, Mount Ocean Sports Club, Mount Maunganui (Thu 31 Dec from 16:00)
+- **Dinner in the Domain**, Dinner in the Domain, Papamoa (Thu 31 Dec from 17:00; free entry)
+- **New Year's Eve Accessible and Low Sensory Celebration - Matua**, Fergusson Park, Matua / Otumoetai (Thu 31 Dec from 17:00; free)
+- **Famous Last Words**, Mercury Baypark, Mount Maunganui (Thu 31 Dec from 18:00)
+- **New Year's Eve Community Celebration - Greerton**, Tauranga Racecourse, Greerton (Thu 31 Dec from 18:00; free)
+- **New Year's Eve Community Celebration - Matua**, Fergusson Park, Matua / Otumoetai (Thu 31 Dec from 18:00; free)
+- **New Year's Eve Community Celebration - Mount Maunganui**, Blake Park, Mount Maunganui (Thu 31 Dec from 18:00; free)
+- **New Year's Eve Community Celebration - Papamoa**, Gordon Spratt Reserve, Papamoa (Thu 31 Dec from 18:00; free)
+- **New Year's Eve Community Celebration - Tauranga City Centre**, Tauranga Waterfront (The Strand), Tauranga CBD (Thu 31 Dec from 18:00; free)
+- **New Year's Eve at Latitude 37**, Latitude 37, Mount Maunganui (Thu 31 Dec from 18:00)
+- **Tauranga Summer Carnival**, Memorial Park, Tauranga CBD (Thu 31 Dec from 18:00; free entry, rides extra)
+- **New Year's Eve live music: Ground Zero**, Jack Dusty's Ale House, Matua / Otumoetai (Thu 31 Dec from 20:00)
+- **Summer Thieves NYE**, Totara Street, Mount Maunganui (Thu 31 Dec from 20:00; $45)
+- **New Year's Eve with Lady Jane and the Dukes**, Te Puke Citizens RSA, Te Puke (Thu 31 Dec from 20:30; free entry)
+- **ABBA New Years Eve Party**, The Rising Tide, Mount Maunganui (Thu 31 Dec from 21:00; $40)
+- **New Year's Eve with Keel The Refit**, The Phoenix, Tauranga CBD (Thu 31 Dec from 21:00)
+- **NYE at the Welcome Bay Tav**, Welcome Bay Tavern, Welcome Bay (Thu 31 Dec)
+- **New Year's Eve at Astrolabe**, Astrolabe Brewbar, Mount Maunganui (Thu 31 Dec)
+- **Light Up 2027: New Year's Eve Dinner and Cruise**, Trinity Wharf Hotel, Tauranga CBD (Thu 31 Dec from 18:30; $165; sold out)
+- **Eats 'n' Beats Summer Festival**, Coronation Park, Mount Maunganui (Fri 1 Jan from 10:00; free entry)
+- **Dinner in the Mount**, Maunganui Road Reserve, Mount Maunganui (Fri 1 Jan from 17:00; free entry)
+- **New Year's Day Night Market**, Tauranga Racecourse, Greerton (Fri 1 Jan from 17:00)
+- **Tauranga Summer Carnival**, Memorial Park, Tauranga CBD (Fri 1 Jan from 18:00; free entry, rides extra)
 
 ### Deals by day of the week
 
