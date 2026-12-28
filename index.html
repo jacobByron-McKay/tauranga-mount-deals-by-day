@@ -290,7 +290,7 @@
   .map-popup-event { color:#c2410c; }
   .map-popup-btn { display:inline-block; margin-top:7px; font-size:12px; font-weight:600; color:#fff; background:var(--accent); border-radius:7px; padding:5px 9px; text-decoration:none; cursor:pointer; }
   .map-popup-add-one { display:block; margin:4px 0 2px; font-size:11px; font-weight:700; color:var(--accent);
-                       background:var(--accent-soft); border:1px solid #bcddf0; border-radius:6px; padding:3px 8px; cursor:pointer; }
+                       background:var(--accent-soft); border:1px solid var(--panel-edge); border-radius:6px; padding:3px 8px; cursor:pointer; }
   .map-popup-add-one.added { background:#dcfce7; border-color:#86efac; color:#15803d; }
   .map-popup-more { border-top:1px solid var(--border); margin-top:7px; padding-top:5px; }
   .map-more-toggle { display:flex; align-items:center; justify-content:space-between; gap:6px; width:100%;
@@ -306,7 +306,7 @@
   .map-pin-event { width:22px; height:22px; border-radius:50%; background:#ea580c; color:#fff; border:2px solid #fff;
                    box-shadow:0 1px 4px rgba(0,0,0,.4); font-size:11px; line-height:18px; text-align:center; }
   /* Submit-a-deal: photo upload + correction autocomplete */
-  .sd-photo-add { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:13px; font-weight:600; color:var(--accent); background:var(--accent-soft); border:1px solid #bcddf0; border-radius:8px; padding:7px 11px; cursor:pointer; }
+  .sd-photo-add { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:13px; font-weight:600; color:var(--accent); background:var(--accent-soft); border:1px solid var(--panel-edge); border-radius:8px; padding:7px 11px; cursor:pointer; }
   .sd-photo-add:hover { filter:brightness(0.98); }
   .sd-photo-input { position:absolute; left:-9999px; width:1px; height:1px; opacity:0; }
   .sd-photo-preview { display:none; align-items:center; gap:10px; margin-top:8px; }
@@ -419,24 +419,264 @@
   .wd-plan-clear:hover { color:#dc2626; }
   @media (max-width:480px){ .wd-plan-panel { width:100%; max-width:100%; } }
 </style>
+<script>
+/* Weekly look rotation. SEQ is the order, one look per week; week 0 began Mon 28 Dec 2026, NZ time.
+   Look 4 takes over from Friday to Sunday of every 4th week.
+   Add ?look=N to the address to preview a look. */
+(function(){try{
+  var SEQ=[1,2,3];
+  var q=/[?&]look=(\d+)(?:&|$)/.exec(location.search),look;
+  if(q&&+q[1]>=1&&+q[1]<=4){look=+q[1];}
+  else{
+    var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Pacific/Auckland',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-');
+    var day=Math.floor((Date.UTC(+p[0],+p[1]-1,+p[2])-Date.UTC(2026,11,28))/864e5),week=Math.floor(day/7);
+    look=SEQ[((week%SEQ.length)+SEQ.length)%SEQ.length];
+    if(((week%4)+4)%4===3&&day-week*7>=4)look=4;
+  }
+  document.documentElement.setAttribute('data-look',look);
+}catch(e){}})();
+</script>
+
+<style id="tga-theme">
+  /* ===== Tauranga weekly looks: 1 Mauao Sunrise, 2 Main Beach Surf, 3 Kiwifruit Country, 4 Port Lights. :root is look 1, the no-JS fallback ===== */
+  :root {
+    --ink: #2a2019;
+    --ink-muted: #655649;
+    --paper: #fff9f2;
+    --card: #ffffff;
+    --accent: #a8470b;
+    --accent-soft: #fbe9dc;
+    --border: #ecdfd0;
+    --card-edge: #d6c3ad;
+    --today: #fff1cc;
+    --today-border: #f2b93b;
+    --today-ink: #4f3700;
+    --panel: #e7f4f3;
+    --panel-edge: #b3d8d6;
+    --panel2: #fff2e4;
+    --panel2-edge: #f0cfae;
+    --banner-bg: #1f4f55;
+    --banner-ink: #eaf6f5;
+    --banner-edge: #1f4f55;
+    --header-ink: #2a2019;
+    --header-muted: #59402d;
+    --header-edge: #3f9296;
+    --hbtn-bg: #a8470b;
+    --hbtn-ink: #ffffff;
+    --hghost-bg: #ffffff;
+    --hghost-ink: #9c4109;
+    --hghost-edge: #a8470b;
+    --chip-on: #2a2019;
+    --chip-on-ink: #ffffff;
+    --bar-bg: rgba(255,249,242,0.95);
+    --card-radius: 12px;
+    --food-bg: #ffecd0;
+    --food-fg: #7a4a05;
+    --drinks-bg: #def1f1;
+    --drinks-fg: #135a5e;
+    --hh-bg: #fde4e0;
+    --hh-fg: #962a1c;
+    --header-bg: linear-gradient(180deg,#fff6ea 0%,#ffdcbd 100%);
+    --icon-shape: polygon(0 100%, 20% 38%, 38% 8%, 64% 8%, 82% 40%, 100% 100%);
+    --header-fill: #3f9296;
+  }
+  html[data-look="2"] {
+    --ink: #0f2f3a;
+    --ink-muted: #48626b;
+    --paper: #f2fafa;
+    --accent: #0b6b76;
+    --accent-soft: #dcf2f3;
+    --border: #d3e6e8;
+    --card-edge: #b2cfd3;
+    --today: #fff0e4;
+    --today-border: #ad480c;
+    --today-ink: #ffffff;
+    --panel: #e6f6f6;
+    --panel-edge: #afdcde;
+    --panel2: #fff6e6;
+    --panel2-edge: #efd9a8;
+    --banner-bg: #0f3d49;
+    --banner-ink: #e4f6f7;
+    --banner-edge: #0f3d49;
+    --header-ink: #0f2f3a;
+    --header-muted: #2c4a55;
+    --header-edge: #49b3ba;
+    --hbtn-bg: #0b6b76;
+    --hghost-ink: #0a626c;
+    --hghost-edge: #0b6b76;
+    --chip-on: #0f2f3a;
+    --bar-bg: rgba(242,250,250,0.95);
+    --card-radius: 14px;
+    --food-bg: #ffedd2;
+    --drinks-bg: #dcf2f3;
+    --drinks-fg: #0a5560;
+    --hh-bg: #fde6dd;
+    --hh-fg: #93340f;
+    --header-bg: radial-gradient(circle at 92% -35%, rgba(255,214,102,.8) 0, rgba(255,214,102,0) 42%), linear-gradient(180deg,#eefafa 0%,#bfe9ea 100%);
+    --icon-shape: polygon(0 100%, 12% 55%, 45% 12%, 100% 0, 78% 45%, 80% 100%);
+    --header-fill: #49b3ba;
+  }
+  html[data-look="3"] {
+    --ink: #232d1b;
+    --ink-muted: #56604b;
+    --paper: #fbfaf0;
+    --accent: #3a6a1e;
+    --accent-soft: #e8f2da;
+    --border: #e2e3cf;
+    --card-edge: #c6c9ac;
+    --today: #fff4c7;
+    --today-border: #e8b91e;
+    --today-ink: #463500;
+    --panel: #eef5e3;
+    --panel-edge: #c3d9a5;
+    --panel2: #fff7dc;
+    --panel2-edge: #ebd896;
+    --banner-bg: #2d4a1b;
+    --banner-ink: #f2f6e4;
+    --banner-edge: #2d4a1b;
+    --header-ink: #232d1b;
+    --header-muted: #48533c;
+    --header-edge: #8dbb4f;
+    --hbtn-bg: #3a6a1e;
+    --hghost-ink: #35611b;
+    --hghost-edge: #3a6a1e;
+    --chip-on: #232d1b;
+    --bar-bg: rgba(251,250,240,0.95);
+    --card-radius: 10px;
+    --food-bg: #fff0c9;
+    --food-fg: #6e4a00;
+    --drinks-bg: #e3f0e0;
+    --drinks-fg: #1f5a2c;
+    --hh-bg: #fbe3da;
+    --hh-fg: #933415;
+    --header-bg: linear-gradient(180deg,#fffef4 0%,#f0f4d2 100%);
+    --icon-shape: circle(50%);
+    --header-fill: #fffef4;
+  }
+  html[data-look="4"] {
+    --ink: #131c2e;
+    --ink-muted: #55607a;
+    --paper: #f5f6f9;
+    --accent: #15527c;
+    --accent-soft: #e1eef7;
+    --border: #dde2ec;
+    --card-edge: #bcc5d6;
+    --today: #fff3d1;
+    --today-ink: #4d3700;
+    --panel: #edf1f8;
+    --panel-edge: #c5cee3;
+    --panel2: #fff5e8;
+    --panel2-edge: #efd3b0;
+    --banner-bg: #0b1220;
+    --banner-ink: #ffd58a;
+    --banner-edge: #0b1220;
+    --header-ink: #ffffff;
+    --header-muted: #c7d0e2;
+    --header-edge: #0b1220;
+    --hbtn-bg: #ffc766;
+    --hbtn-ink: #131c2e;
+    --hghost-bg: #1a2743;
+    --hghost-ink: #ffffff;
+    --hghost-edge: #8fa0c2;
+    --chip-on: #131c2e;
+    --bar-bg: rgba(245,246,249,0.95);
+    --card-radius: 10px;
+    --food-bg: #fff0cf;
+    --food-fg: #6f4a00;
+    --drinks-bg: #e1eef7;
+    --drinks-fg: #124a70;
+    --hh-bg: #fbe5db;
+    --hh-fg: #93340f;
+    --header-bg: linear-gradient(180deg,#0f1930 0%,#22335a 100%);
+    --icon-shape: inset(14% 0 14% 0 round 1px);
+    --header-fill: #0f1930;
+  }
+
+  html { background:var(--paper); }
+
+  .tga-banner { background:var(--banner-bg); color:var(--banner-ink); border-bottom:1px solid var(--banner-edge); }
+
+  .tga-header { position:relative; overflow:hidden; background-image:var(--header-bg); background-color:var(--header-fill);
+                border-color:var(--header-edge); color:var(--header-ink); }
+  .tga-header .tga-inner { position:relative; z-index:1; padding-bottom:2.75rem; }
+  .tga-sub { color:var(--header-muted); }
+  .tga-btn { cursor:pointer; white-space:nowrap; }
+  .tga-btn-primary { background:var(--hbtn-bg); color:var(--hbtn-ink); border-color:var(--hbtn-bg); }
+  .tga-btn-ghost   { background:var(--hghost-bg); color:var(--hghost-ink); border-color:var(--hghost-edge); }
+  .tga-btn:hover { filter:brightness(1.06); }
+  .tga-btn:focus-visible, .filter-chip:focus-visible, .region-chip:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  #contactEmail { background:var(--card); border:1px solid var(--border); border-radius:999px; padding:2px 10px; }
+
+  #filterBar { background:var(--bar-bg); }
+  #scrollNav { background:var(--bar-bg); }
+  .filter-chip { background:var(--card); color:var(--ink); }
+  .filter-chip.active { background:var(--chip-on); color:var(--chip-on-ink); border-color:var(--chip-on) !important; }
+  .region-chip { background:var(--card); color:var(--ink); }
+  .region-chip.active { background:var(--accent); color:#fff; }
+  .wn-badge { background:var(--accent); }
+  .wn-tag-new { background:var(--hh-bg); color:var(--hh-fg); }
+
+  .deal-card { border-radius:var(--card-radius); }
+  .cat-food      { background:var(--food-bg);   color:var(--food-fg); }
+  .cat-drinks    { background:var(--drinks-bg); color:var(--drinks-fg); }
+  .cat-happyhour { background:var(--hh-bg);     color:var(--hh-fg); }
+  .vp-chip { background:var(--accent-soft); color:var(--accent); }
+  /* Two small status colours that sat under 4.5:1 on white */
+  .vp-unverified, span[style*="#d97706"] { color:#b45309 !important; }
+  .wd-plan-add.added, .wd-plan-add-detail.added { color:#15803d; }
+
+  /* Small themed marker beside each day heading */
+  .day-section h2::before { content:""; display:inline-block; width:.62em; height:.62em; margin-right:.5em;
+                            background:var(--accent); clip-path:var(--icon-shape); }
+  .day-section.today { border-left-width:4px; border-radius:var(--card-radius); }
+
+  /* Motifs. Looks 1, 2 and 4 use a strip along the header's bottom edge, look 3 a corner piece. */
+  .tga-strip { position:absolute; right:0; bottom:0; width:3600px; height:80px; pointer-events:none;
+               transform:scale(.8); transform-origin:right bottom; }
+  .tga-kiwi { position:absolute; width:200px; height:127px; right:-30px; bottom:-48px; pointer-events:none; }
+  @media (max-width:639px) {
+    .tga-strip { transform:scale(.65); }
+    .tga-header .tga-inner { padding-top:.75rem; padding-bottom:2.4rem; }
+  }
+  @media (min-width:640px) { .tga-kiwi { width:230px; height:146px; right:-34px; bottom:-84px; } }
+  @media (min-width:1300px) { .tga-kiwi { width:300px; height:191px; right:auto; left:calc(50% + 30rem); bottom:-78px; } }
+  /* One motif per look: all four are in the header, only the active one shows */
+  .akl-m2, .akl-m3, .akl-m4 { display:none; }
+  html[data-look="2"] .akl-m1 { display:none; }
+  html[data-look="2"] .akl-m2 { display:block; }
+  html[data-look="3"] .akl-m1 { display:none; }
+  html[data-look="3"] .akl-m3 { display:block; }
+  html[data-look="4"] .akl-m1 { display:none; }
+  html[data-look="4"] .akl-m4 { display:block; }
+
+  /* Look-specific rules */
+  html[data-look="3"] .tga-header .tga-inner { padding-top:.75rem; padding-bottom:1.7rem; }
+  @media (min-width:640px) { html[data-look="3"] .tga-header .tga-inner { padding-top:1.25rem; padding-bottom:1.5rem; } }
+  html[data-look="3"] .tga-header.border-b { border-bottom-width:3px; }
+  html[data-look="4"] .tga-header h1 { letter-spacing:-0.02em; font-weight:700; }
+</style>
 </head>
 <body>
 
 <!-- Info banner -->
-<div class="text-xs text-center py-1.5 px-4" style="background:#fbe9dc;border-bottom:1px solid #f0c9a0;color:#7a3a0a;">
+<div class="tga-banner text-xs text-center py-1.5 px-4">
   399 deals and 232 events across 148 venues &middot; Mount Maunganui, Papamoa, Tauranga CBD, Greerton, Bethlehem, Otumoetai, Pyes Pa, Te Puke &amp; Omokoroa &middot; Updated December 2026
 </div>
 
 <!-- Header -->
-<header class="border-b" style="border-color:var(--border);background:var(--card);">
-  <div class="max-w-4xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
+<header class="tga-header border-b">
+  <svg class="akl-m1 tga-strip" viewBox="0 0 1600 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false"><path d="M1297.9 59.5 L1292.1 58.0 M1302.0 51.0 L1297.2 47.3 M1309.1 44.6 L1306.0 39.4 M1318.1 41.3 L1317.2 35.4 M1327.6 41.6 L1329.0 35.8 " stroke="#f6a51a" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="1322" cy="66" r="20" fill="#f6a51a"/><circle cx="1322" cy="66" r="14" fill="#ffc94d"/><path d="M760 66 C900 62 1040 61 1160 62 C1230 62 1280 64 1330 66 Z" fill="#c9b08a"/><path d="M1300 66 C1332 64 1354 56 1374 43 C1392 31 1406 17 1428 12 Q1452 7 1474 12 C1496 18 1510 33 1526 46 C1542 58 1560 64 1594 66 Z" fill="#34513f"/><path d="M-2000 64 q30.0 -3 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V80 H-2000 Z" fill="#7cc0c0"/><path d="M-2000 71 q23.0 -3 46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 V80 H-2000 Z" fill="#3f9296"/></svg>
+  <svg class="akl-m2 tga-strip" viewBox="0 0 1600 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false"><path d="M-2000 58 q35.0 -4 70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0 V80 H-2000 Z" fill="#9ddcdd"/><path d="M1280 80 C1350 78 1408 66 1446 44 C1470 29 1494 18 1520 18 C1546 18 1564 32 1566 50 C1560 40 1548 33 1534 33 C1514 33 1502 48 1506 62 C1510 74 1528 80 1548 80 Z" fill="#1c8f9a"/><path d="M1404 66 C1436 58 1462 44 1486 34 M1420 73 C1450 67 1474 56 1492 46" stroke="#5fc3c9" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M1446 44 C1470 29 1494 18 1520 18 C1546 18 1564 32 1566 50" stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none"/><g fill="#ffffff"><circle cx="1572" cy="58" r="2.6"/><circle cx="1580" cy="65" r="2"/><circle cx="1563" cy="63" r="1.8"/><circle cx="1586" cy="56" r="1.4"/></g><path d="M-2000 66 q25.0 -4 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 V80 H-2000 Z" fill="#49b3ba"/><path d="M-2000 73 q20.0 -3 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V80 H-2000 Z" fill="#ffffff" opacity=".85"/></svg>
+  <svg class="akl-m3 tga-kiwi" viewBox="0 0 330 210" aria-hidden="true" focusable="false"><g transform="translate(92 150) scale(0.62)"><circle r="96" fill="#b9954f"/><circle r="90" fill="#eebb2a"/><circle r="72" fill="#f6cf4f"/><path d="M27.9 1.7 L79.8 5.6 M26.0 9.0 L74.2 30.0 M21.4 15.4 L61.3 51.4 M14.8 20.4 L42.4 67.8 M6.8 23.3 L19.4 77.6 M-2.0 23.9 L-5.6 79.8 M-10.5 22.3 L-30.0 74.2 M-18.0 18.4 L-51.4 61.3 M-23.7 12.7 L-67.8 42.4 M-27.2 5.8 L-77.6 19.4 M-27.9 -1.7 L-79.8 -5.6 M-26.0 -9.0 L-74.2 -30.0 M-21.4 -15.4 L-61.3 -51.4 M-14.8 -20.4 L-42.4 -67.8 M-6.8 -23.3 L-19.4 -77.6 M2.0 -23.9 L5.6 -79.8 M10.5 -22.3 L30.0 -74.2 M18.0 -18.4 L51.4 -61.3 M23.7 -12.7 L67.8 -42.4 M27.2 -5.8 L77.6 -19.4 " stroke="#fbe59a" stroke-width="2.4" stroke-linecap="round"/><path d="M36.1 7.4 L41.9 8.8 M31.7 17.0 L36.9 20.1 M24.3 24.9 L28.2 29.4 M14.5 30.4 L16.8 35.9 M3.2 32.9 L3.7 38.9 M-8.3 32.2 L-9.7 38.0 M-19.1 28.3 L-22.1 33.4 M-27.9 21.6 L-32.5 25.6 M-34.1 12.9 L-39.6 15.2 M-36.9 2.9 L-42.8 3.4 M-36.1 -7.4 L-41.9 -8.8 M-31.7 -17.0 L-36.9 -20.1 M-24.3 -24.9 L-28.2 -29.4 M-14.5 -30.4 L-16.8 -35.9 M-3.2 -32.9 L-3.7 -38.9 M8.3 -32.2 L9.7 -38.0 M19.1 -28.3 L22.1 -33.4 M27.9 -21.6 L32.5 -25.6 M34.1 -12.9 L39.6 -15.2 M36.9 -2.9 L42.8 -3.4 " stroke="#5b3d12" stroke-width="4" stroke-linecap="round"/><ellipse rx="23" ry="19" fill="#fff6d2"/></g><g transform="translate(224 110) scale(1)"><circle r="96" fill="#7d5c2e"/><circle r="90" fill="#6fae35"/><circle r="72" fill="#8cc84b"/><path d="M27.9 1.7 L79.8 5.6 M26.0 9.0 L74.2 30.0 M21.4 15.4 L61.3 51.4 M14.8 20.4 L42.4 67.8 M6.8 23.3 L19.4 77.6 M-2.0 23.9 L-5.6 79.8 M-10.5 22.3 L-30.0 74.2 M-18.0 18.4 L-51.4 61.3 M-23.7 12.7 L-67.8 42.4 M-27.2 5.8 L-77.6 19.4 M-27.9 -1.7 L-79.8 -5.6 M-26.0 -9.0 L-74.2 -30.0 M-21.4 -15.4 L-61.3 -51.4 M-14.8 -20.4 L-42.4 -67.8 M-6.8 -23.3 L-19.4 -77.6 M2.0 -23.9 L5.6 -79.8 M10.5 -22.3 L30.0 -74.2 M18.0 -18.4 L51.4 -61.3 M23.7 -12.7 L67.8 -42.4 M27.2 -5.8 L77.6 -19.4 " stroke="#c4e68c" stroke-width="2.4" stroke-linecap="round"/><path d="M36.1 7.4 L41.9 8.8 M31.7 17.0 L36.9 20.1 M24.3 24.9 L28.2 29.4 M14.5 30.4 L16.8 35.9 M3.2 32.9 L3.7 38.9 M-8.3 32.2 L-9.7 38.0 M-19.1 28.3 L-22.1 33.4 M-27.9 21.6 L-32.5 25.6 M-34.1 12.9 L-39.6 15.2 M-36.9 2.9 L-42.8 3.4 M-36.1 -7.4 L-41.9 -8.8 M-31.7 -17.0 L-36.9 -20.1 M-24.3 -24.9 L-28.2 -29.4 M-14.5 -30.4 L-16.8 -35.9 M-3.2 -32.9 L-3.7 -38.9 M8.3 -32.2 L9.7 -38.0 M19.1 -28.3 L22.1 -33.4 M27.9 -21.6 L32.5 -25.6 M34.1 -12.9 L39.6 -15.2 M36.9 -2.9 L42.8 -3.4 " stroke="#22280f" stroke-width="4" stroke-linecap="round"/><ellipse rx="23" ry="19" fill="#f3f2cc"/></g></svg>
+  <svg class="akl-m4 tga-strip" viewBox="0 0 1600 80" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false"><g fill="none" stroke="#ffc766" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M-2000 70 H1600" opacity=".45"/><path d="M420 70 V58 H470 V70 M480 70 V52 H520 L528 58 V70 M700 70 V60 H724 V70 M724 64 H748 V70 M900 70 V56 H950 V70 M960 70 V62 H990 V70 M1080 70 V60 H1104 V52 H1128 V70 " opacity=".55"/><path d="M1506 70 V30 M1482 70 V30 M1506 52 H1482 M1506 70 L1482 52 M1522 30 H1432 M1494 30 V12 L1432 30 M1494 12 L1522 30 M1464 30 V44 M1470 44 H1458 V50 H1470 Z M1446 70 V30 M1422 70 V30 M1446 52 H1422 M1446 70 L1422 52 M1462 30 H1372 M1434 30 V12 L1372 30 M1434 12 L1462 30 M1404 30 V44 M1410 44 H1398 V50 H1410 Z " opacity=".9"/><path d="M1252 70 L1244 59 H1398 L1388 70 M1264 59 V52 H1286 V59 M1286 59 V46 H1308 V59 M1308 59 V52 H1330 V59 M1330 59 V46 H1352 V59 M1362 59 V44 H1378 V59 M1370 44 V39 " opacity=".8"/><path d="M1500 70 C1516 67 1528 58 1538 46 C1546 37 1554 30 1564 29 Q1576 28 1584 36 C1590 43 1594 52 1599 58" opacity=".6"/></g><g fill="#ffc766"><circle cx="1494" cy="12" r="1.5"/><circle cx="1434" cy="12" r="1.5"/><circle cx="1370" cy="37" r="1.3"/></g></svg>
+  <div class="tga-inner max-w-4xl mx-auto px-4 py-5 flex items-start justify-between gap-4">
     <div>
       <h1 class="text-2xl font-semibold tracking-tight">Tauranga &amp; Mount Deals by Day</h1>
-      <p class="text-sm mt-0.5" style="color:var(--ink-muted);">Mount Maunganui, Papamoa &amp; Tauranga's recurring specials and events, all in one place.</p>
+      <p class="text-sm mt-0.5 tga-sub">Mount Maunganui, Papamoa &amp; Tauranga's recurring specials and events, all in one place.</p>
       <!-- This is a LIVE count of what the current filters are showing, not the catalogue total,
            so it will not match the banner above (takeaway deals are hidden by default). The word
            "showing" is load-bearing — without it the two numbers read as contradicting each other. -->
-      <p class="text-xs mt-1" style="color:var(--ink-muted);"><span id="dealCount">—</span> <span id="dealCountLabel">deals</span> showing &middot; updated weekly</p>
+      <p class="text-xs mt-1 tga-sub"><span id="dealCount">—</span> <span id="dealCountLabel">deals</span> showing &middot; updated weekly</p>
     </div>
     <!-- These buttons used to sit in a shrink-0 block that could not wrap, so on a phone the
          header forced the whole page wider than the screen. The page was then horizontally
@@ -444,9 +684,9 @@
          Wrapping instead of overflowing is the fix; nothing else on the page overflows.
          Same fix as welly-deals-by-day/index.html. -->
     <div class="pt-1 flex flex-wrap justify-end items-start gap-2">
-      <button id="mapViewBtn" class="text-xs font-medium px-3 py-1 rounded-full border" style="color:#fff;border-color:var(--accent);background:var(--accent);cursor:pointer;">&#128506; Map</button>
-      <button id="submitDealBtn" class="text-xs font-medium px-3 py-1 rounded-full border" style="color:var(--accent);border-color:var(--accent);background:var(--card);cursor:pointer;">＋ Submit a deal</button>
-      <button id="contactBtn" class="text-xs underline self-center" style="color:var(--accent);background:none;border:none;cursor:pointer;">Contact</button>
+      <button id="mapViewBtn" class="text-xs font-medium px-3 py-1 rounded-full border tga-btn tga-btn-primary">&#128506; Map</button>
+      <button id="submitDealBtn" class="text-xs font-medium px-3 py-1 rounded-full border tga-btn tga-btn-ghost">＋ Submit a deal</button>
+      <button id="contactBtn" class="text-xs font-medium px-3 py-1 rounded-full border tga-btn tga-btn-ghost">Contact</button>
       <div id="contactEmail" style="display:none;" class="text-xs mt-1" style="color:var(--ink-muted);">
         <a href="mailto:local.deals.by.day@gmail.com" style="color:var(--accent);">local.deals.by.day@gmail.com</a>
       </div>
@@ -460,7 +700,7 @@
 <div id="whatsNewBar" class="max-w-4xl mx-auto px-4 pt-4">
   <button id="whatsNewToggle" type="button" aria-expanded="false"
           class="w-full flex items-center justify-between gap-3 rounded-lg border px-4 py-2.5"
-          style="border-color:#bcddf0;background:#eef6fb;color:var(--ink);cursor:pointer;">
+          style="border-color:var(--panel-edge);background:var(--panel);color:var(--ink);cursor:pointer;">
     <span class="flex items-center gap-2 text-sm font-semibold">
       <span aria-hidden="true">&#128226;</span> What's new
       <span id="whatsNewBadge" class="wn-badge" style="display:none;">NEW</span>
@@ -487,7 +727,7 @@
 </div>
 
 <!-- Sticky filter bar -->
-<div class="sticky top-0 z-20 border-b backdrop-blur" id="filterBar" style="border-color:var(--border);background:rgba(246,249,251,0.95);">
+<div class="sticky top-0 z-20 border-b backdrop-blur" id="filterBar" style="border-color:var(--border);">
   <div class="max-w-4xl mx-auto px-4 py-3 space-y-2">
 
     <!-- Search bar -->
@@ -511,7 +751,7 @@
     <div id="filterPanel" class="space-y-2">
 
     <!-- Suburb selector — primary entry point (prominent, always visible) -->
-    <div class="rounded-lg border px-3 py-2.5" style="border-color:#bcddf0;background:#eef6fb;">
+    <div class="rounded-lg border px-3 py-2.5" style="border-color:var(--panel-edge);background:var(--panel);">
       <div class="flex items-center justify-between gap-2 mb-2">
         <span class="text-sm font-bold flex items-center gap-1.5" style="color:var(--ink);">
           <span>&#128205;</span> Select your suburb/s
@@ -544,7 +784,7 @@
          day without scrolling past every food deal. Deliberately sits ABOVE "More filters" so it is
          one tap away on mobile, rather than buried in the Category row (which only ever filtered
          deals, never events). -->
-    <div class="rounded-lg border px-3 py-2.5" style="border-color:#f0cdb4;background:#fdf3ec;">
+    <div class="rounded-lg border px-3 py-2.5" style="border-color:var(--panel2-edge);background:var(--panel2);">
       <div class="flex items-center gap-2 flex-wrap">
         <span class="text-sm font-bold flex items-center gap-1.5 shrink-0" style="color:var(--ink);">
           <span>&#128065;</span> Show
@@ -1086,7 +1326,7 @@ function render() {
         <div class="flex items-baseline gap-3 px-4 pt-4 pb-2">
           <h2 class="text-lg font-semibold">${day}</h2>
           ${isToday ? `<span class="text-xs font-semibold uppercase tracking-wider px-2 py-0.5 rounded"
-                            style="background:var(--today-border);color:#6b4e00;">Today</span>` : ""}
+                            style="background:var(--today-border);color:var(--today-ink);">Today</span>` : ""}
           <span class="text-xs ml-auto" style="color:var(--ink-muted);">
             ${totalItems} ${viewMode === "events" ? "event" : "deal"}${totalItems === 1 ? "" : "s"}
           </span>
@@ -2619,6 +2859,8 @@ loadData().then(() => {
   var MORE_PAGE_SIZE = 3;
   function todayISOStr(){
     var n = new Date();
+    // New Year's Eve parties run into the morning, so they stay listed until noon on 1 January.
+    if (n.getMonth() === 0 && n.getDate() === 1 && n.getHours() < 12) n = new Date(n.getFullYear() - 1, 11, 31);
     return n.getFullYear() + '-' + String(n.getMonth()+1).padStart(2,'0') + '-' + String(n.getDate()).padStart(2,'0');
   }
   function upcomingEventsForVenue(name){
