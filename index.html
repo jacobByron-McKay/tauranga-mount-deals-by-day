@@ -1491,6 +1491,7 @@ window.WDX = window.WDX || (function(){
            so it will not match the banner above (takeaway deals are hidden by default). The word
            "showing" is load-bearing — without it the two numbers read as contradicting each other. -->
       <p class="text-xs mt-1 tga-sub"><span id="dealCount">—</span> <span id="dealCountLabel">deals</span> showing &middot; updated weekly</p>
+      <p id="linkNote" hidden class="text-xs mt-1.5 link-note tga-sub">Showing <strong data-link-names></strong><br><button type="button" class="px-3 py-1.5 rounded-full border font-medium" style="margin-top:4px;background:var(--card);color:var(--ink);border-color:var(--border);">Show every suburb</button></p>
     </div>
     <!-- These buttons used to sit in a shrink-0 block that could not wrap, so on a phone the
          header forced the whole page wider than the screen. The page was then horizontally
@@ -1822,7 +1823,40 @@ const SUBURB_ORDER    = SUBURB_REGIONS.flatMap(r => r.suburbs);   // grouping or
 // the Tauranga region is compact enough to browse whole, so every suburb is on by default rather
 // than just the default region — DEFAULT_REGION is kept only as the fallback ordering hint.
 const DEFAULT_SUBURBS = SUBURB_ORDER;
-const selectedSuburbs = new Set(DEFAULT_SUBURBS);   // narrowed to suburbs-with-data after load
+// A link can open the page on chosen suburbs: /?suburb=papamoa, or several with commas. Case, macrons,
+// dashes and spaces do not matter. Unknown names are skipped, and a link with none opens the normal page.
+function suburbsFromLink() {
+  let raw = "";
+  try {
+    const q = new URLSearchParams(location.search);
+    raw = q.getAll("suburb").join(",");
+  } catch (e) { return []; }
+  if (!raw) return [];
+  const key = s => String(s).normalize("NFD").toLowerCase().replace(/\bmount\b/g, "mt").replace(/[^a-z0-9]/g, "");
+  const known = new Map();
+  SUBURB_ORDER.forEach(s => { known.set(key(s), s); known.set(key(suburbLabel(s)), s); });
+  const out = [];
+  raw.split(",").forEach(p => { const s = known.get(key(p)); if (s && !out.includes(s)) out.push(s); });
+  return out;
+}
+const LINK_SUBURBS    = suburbsFromLink();
+const selectedSuburbs = new Set(LINK_SUBURBS.length ? LINK_SUBURBS : DEFAULT_SUBURBS);   // narrowed to suburbs-with-data after load
+// Say so when a link has narrowed the page, with one tap back to everything.
+if (LINK_SUBURBS.length) {
+  const note = document.getElementById("linkNote");
+  const names = LINK_SUBURBS.map(suburbLabel);
+  note.querySelector("[data-link-names]").textContent = names.length > 1 ? names.slice(0, -1).join(", ") + " and " + names[names.length - 1] : names[0];
+  note.hidden = false;
+  note.querySelector("button").addEventListener("click", () => {
+    computePresentSuburbs().forEach(s => selectedSuburbs.add(s));
+    note.hidden = true;
+    updateSelectorUI();
+    render();
+  });
+  document.addEventListener("click", e => {
+    if (e.target.closest("[data-region], [data-suburb], #allWgtnBtn, #clearSuburbsBtn")) note.hidden = true;
+  });
+}
 
 // Which suburbs actually have deal/event data right now (drives which chips render).
 function computePresentSuburbs() {
