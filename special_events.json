@@ -466,28 +466,6 @@
     "recurrence": "weekly"
   },
   {
-    "venue": "The Barrel Room",
-    "suburb": "Tauranga CBD",
-    "address": "26 Wharf Street, Tauranga 3110",
-    "date": null,
-    "day": "Friday",
-    "title": "Wharf Street Winter Sessions: Free Live Music Fridays",
-    "desc": "Free live music every Friday for 8 weeks over winter (24 Jul-early Sep 2026), hosted by The Barrel Room and Downtown Tauranga.",
-    "start": "18:00",
-    "end": null,
-    "category": "entertainment",
-    "annual": false,
-    "source_url": "https://www.facebook.com/events/1556543755853255",
-    "source_quote": "Wharf Street Sessions are back, offering Tauranga top-quality, free and live music for 8 weeks over the winter and to keep your Fridays vibing!",
-    "verified_date": "2026-07-24",
-    "confidence": "high",
-    "runs_from": "2026-07-24",
-    "days": [
-      "Friday"
-    ],
-    "recurrence": "weekly"
-  },
-  {
     "venue": "Tauranga Farmers Market",
     "suburb": "Tauranga CBD",
     "address": "Tauranga Primary School, Cameron Road, Tauranga",
@@ -909,7 +887,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "SIM Race Club – Season 2 is here!",
-    "desc": "Formula 1, V8 Supercars, GT cars and more Season leaderboard and championship points Live races against our mates at The Cave Taupō Unlock exclusive discounts, invites to special events, member-only offers, and more throughout the season. Every week features a brand-new car and track combination, so no two race nights are ever the same. Check out our website for the full Season 2 schedule or... Price: $60.00 - $60.00.",
+    "desc": "Formula 1, V8 Supercars, GT cars and more. Season leaderboard and championship points. Live races against our mates at The Cave Taupō. Unlock exclusive discounts, invites to special events, member-only offers, and more throughout the season. Every week features a brand-new car and track combination, so no two race nights are ever the same. See their website for the full Season 2 schedule. Price: $60.00.",
     "start": "6:00pm",
     "end": "8:00pm",
     "category": "activity",
@@ -4447,7 +4425,7 @@
     "address": "159 17th Avenue West, The Historic Village, Tauranga",
     "date": null,
     "title": "118 Annual Group Show",
-    "desc": "Ninth year of the 118 group art show at the Historic Village, original art for Christmas gifts. Free entry. Not every day in the range is a listed opening day, so check the listing.",
+    "desc": "Ninth year of the 118 group art show at the Historic Village, original art for Christmas gifts. Free entry. Not every day in the range is an opening day, so check before you go.",
     "start": "10:00",
     "end": "15:00",
     "category": "activity",
