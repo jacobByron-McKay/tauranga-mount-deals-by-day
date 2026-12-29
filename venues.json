@@ -199,10 +199,11 @@
     "is_chain": false,
     "google_rating": 4.2,
     "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Cornerstone+Bar+Eatery+107+The+Strand+Tauranga",
-    "notes": "Scanned 2026-07-18: own website What's On page + FB confirm a Tuesday poker/BBQ rib night and a Friday burger-and-a-beer special.",
+    "notes": "Scanned 2026-07-18: own website What's On page + FB confirm a Tuesday poker/BBQ rib night and a Friday burger-and-a-beer special. Closed for good, final night 31 October 2026 (own Facebook post 18 Oct 2026).",
     "lat": -37.6838124,
     "lng": 176.1698444,
-    "geocode_source": "OSM Nominatim (validated), 2026-08-07"
+    "geocode_source": "OSM Nominatim (validated), 2026-08-07",
+    "status": "closed"
   },
   {
     "venue": "Miss Gee's Bar & Restaurant",
@@ -610,7 +611,7 @@
     "suburb": "Tauranga CBD",
     "address": "107 Grey St, Tauranga",
     "category_hint": "restaurant",
-    "website": "https://www.dinefind.co.nz/listing/barrio-brothers-tauranga",
+    "website": "https://barriobrothers.co.nz/",
     "facebook": "https://www.facebook.com/thebarriobrotherstauranga/",
     "instagram": "https://www.instagram.com/barriobrostga/",
     "is_chain": false,
@@ -4423,7 +4424,9 @@
     "is_chain": false,
     "google_rating": 4.3,
     "google_maps_url": "https://www.google.com/maps/search/The+Rising+Tide+Omokoroa+168+Omokoroa+Rd",
-    "notes": "Scanned 2026-07-19: small local group (Mount Brewing Co taproom + Johney's Dumpling House), two sites - Mt Maunganui and Omokoroa. The website's Daily Deals page explicitly separates the two locations by tab: Mt Maunganui has published day-by-day deals (out of scope, different suburb), but the Omokoroa tab on the same page is currently EMPTY - no deals published for this location. Facebook/Instagram accounts are shared across both venues; sampled content (World Cup live screenings) referenced 'the brewery' i.e. Mt Maunganui specifically. No Omokoroa-specific deals or events found."
+    "notes": "Scanned 2026-07-19: small local group (Mount Brewing Co taproom + Johney's Dumpling House), two sites - Mt Maunganui and Omokoroa. The website's Daily Deals page explicitly separates the two locations by tab: Mt Maunganui has published day-by-day deals (out of scope, different suburb), but the Omokoroa tab on the same page is currently EMPTY - no deals published for this location. Facebook/Instagram accounts are shared across both venues; sampled content (World Cup live screenings) referenced 'the brewery' i.e. Mt Maunganui specifically. No Omokoroa-specific deals or events found.",
+    "lat": -37.642159,
+    "lng": 176.038311
   },
   {
     "venue": "The Boathouse Cafe and Restaurant",

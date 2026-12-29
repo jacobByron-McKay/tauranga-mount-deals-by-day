@@ -26,14 +26,14 @@
     "date": null,
     "month_day": null,
     "type": "weekly",
-    "title": "$20 Lunch",
-    "desc": "$22 lunch menu (new summer menu), 11am-3pm. Closed Mondays; opens 12pm Tuesday and Wednesday.",
+    "title": "$22 Lunch",
+    "desc": "$22 lunch menu, 11am to 3pm.",
     "start": "11:00",
     "end": "15:00",
     "category": "food",
     "source_url": "https://www.manhattan.co.nz/",
     "source_quote": "**New Summer Menu** $22 Lunch 11am - 3pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -51,7 +51,7 @@
     "category": "entertainment",
     "source_url": "https://www.manhattan.co.nz/",
     "source_quote": "Live Music Fridays 6pm to 8pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -69,7 +69,7 @@
     "category": "happyhour",
     "source_url": "https://www.manhattan.co.nz/",
     "source_quote": "Happy Hour Mon-Sun, 4-6pm $2 off house drinks",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -81,13 +81,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Ladies Happy Hour",
-    "desc": "Discounted cocktails for ladies, Fri 7-8pm.",
-    "start": "19:00",
-    "end": "20:00",
+    "desc": "$10 cocktails for ladies, Friday 8-9pm.",
+    "start": "20:00",
+    "end": "21:00",
     "category": "happyhour",
     "source_url": "https://www.manhattan.co.nz/",
-    "source_quote": "Ladies Happy Hour Fri, 7pm - 8pm discounted cocktails",
-    "verified_date": "2026-12-07",
+    "source_quote": "Ladies Happy Hour Fri, 8pm - 9pm $10 Cocktails",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -105,7 +105,7 @@
     "category": "food",
     "source_url": "https://www.sugosugo.co.nz/",
     "source_quote": "MONDAY PIZZA NIGHT DOUGH MONDAYS RIGHT! EVERY MONDAY OUR HAND-STRETCHED PIZZAS ARE JUST $20, BEST ENJOYED WITH A 500ML CARAFE OF ITALIAN VINO FOR ONLY $30.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -123,7 +123,7 @@
     "category": "drinks",
     "source_url": "https://www.sugosugo.co.nz/",
     "source_quote": "WEDNESDAY WINE DOWN WEDNESDAY BUY ANY BOTTLE FROM OUR WINE LIST AND BRING ONE OF YOUR OWN, CORKAGE-FREE. ... DINING GUESTS ONLY.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -141,7 +141,7 @@
     "category": "food",
     "source_url": "https://www.sugosugo.co.nz/",
     "source_quote": "THURSDAY STEAK NIGHT THE MIDWEEK MAIN EVENT. JUICY STEAKS FROM ONLY $28. EVERY STEAK SERVED WITH FRENCH FRIES, ROCKET SALAD AND COMPOUND BUTTER.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -159,7 +159,7 @@
     "category": "happyhour",
     "source_url": "https://www.sugosugo.co.nz/",
     "source_quote": "FRIDAY APERITIVO HOUR ... JOIN US EVERY FRIDAY FROM 3PM TILL 5:30PM FOR SPRITZES, SNACKS AND THE BEST SEAT IN THE CBD.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -177,7 +177,7 @@
     "category": "food",
     "source_url": "https://www.sugosugo.co.nz/",
     "source_quote": "SAUCY SUGO'S BOTTOMLESS BRUNCH EVERY SATURDAY FROM 12PM $69 FOR A 2-HOUR PACKAGE 2-COURSE BRUNCH MENU 2 HOURS OF BOTTOMLESS BEVERAGES",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -195,7 +195,7 @@
     "category": "food",
     "source_url": "https://www.sugosugo.co.nz/",
     "source_quote": "EVERY DAY SUGO'S EARLY DINERS CLUB BEAT THE RUSH AND DINE EARLY. BE SEATED BETWEEN 4:30 & 6:00PM FOR TWO COURSES $45. THE FULL EARLY DINERS MENU, EVERY DAY OF THE WEEK.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -207,7 +207,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The Hop House's own Events + Promotions page now carries a 'DAILY DEALS' block that enumerates Wednesd]",
+    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -225,7 +225,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The Hop House's own Events + Promotions page now carries a 'DAILY DEALS' block that enumerates Wednesd]",
+    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -243,7 +243,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The Hop House's own Events + Promotions page now carries a 'DAILY DEALS' block that enumerates Wednesd]",
+    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -261,7 +261,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The Hop House's own Events + Promotions page now carries a 'DAILY DEALS' block that enumerates Wednesd]",
+    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -279,7 +279,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The Hop House's own Events + Promotions page now carries a 'DAILY DEALS' block that enumerates Wednesd]",
+    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -297,7 +297,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The Hop House's own Events + Promotions page now carries a 'DAILY DEALS' block that enumerates Wednesd]",
+    "desc": "Bottled beers/ciders $7.50, tap beers from $10, wines & spirits $10.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -305,60 +305,6 @@
     "source_quote": "Tauranga's BEST Happy Hour from 4pm - 6pm at The Hop House in Wharf St. Bottled beers And ciders $7.50, tap beers from $10!! $10 wines & spirits.",
     "verified_date": "2026-07-18",
     "confidence": "medium"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Tuesday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Poker Night",
-    "desc": "Weekly poker night, every Tuesday 7pm.",
-    "start": "19:00",
-    "end": null,
-    "category": "entertainment",
-    "source_url": "https://cornerstonebar.co.nz/event/poker-night-251/",
-    "source_quote": "7pm Every Tuesday, Texas Hold'em Poker, all welcome",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Tuesday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "BBQ Rib Special",
-    "desc": "BBQ Rib Special $24, every Tuesday 7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. No mention of a Tuesday BBQ rib special anywhere on the current website (What's On, events calendar, S]",
-    "start": "19:00",
-    "end": null,
-    "category": "food",
-    "source_url": "https://www.facebook.com/cornerstonetauranga/",
-    "source_quote": "BBQ Rib Special — $24 #PokerNight #Cornerstone #TheStrand #Tauranga",
-    "verified_date": "2026-07-18",
-    "confidence": "medium"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Friday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Burger and a Beer",
-    "desc": "$17.50 Burger and a Beer (not available public holidays).",
-    "start": null,
-    "end": null,
-    "category": "food",
-    "source_url": "https://cornerstonebar.co.nz/whats-on/",
-    "source_quote": "Friday Special- NOT available Public Holidays $17.50 Burger and a Beer - t's & c's",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
   },
   {
     "venue": "Miss Gee's Bar & Restaurant",
@@ -375,7 +321,7 @@
     "category": "happyhour",
     "source_url": "https://www.missgees.co.nz/",
     "source_quote": "*NEW* HAPPY HOURS: 4PM - 6PM  EATS Handcut Fries + Aioli - $9  Olives - $9  Calamari - $15  $9 DRINKS ON TAP: Heineken 350ml",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -393,7 +339,7 @@
     "category": "food",
     "source_url": "https://tauranga.cbk.nz/cbk-tauranga-bottomless-brunch/",
     "source_quote": "THE PRICE $69 per head THE TIMES Friday, Saturday & Sunday: 11am and 2.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -411,7 +357,7 @@
     "category": "food",
     "source_url": "https://tauranga.cbk.nz/cbk-tauranga-bottomless-brunch/",
     "source_quote": "THE PRICE $69 per head THE TIMES Friday, Saturday & Sunday: 11am and 2.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -429,7 +375,7 @@
     "category": "food",
     "source_url": "https://tauranga.cbk.nz/cbk-tauranga-bottomless-brunch/",
     "source_quote": "THE PRICE $69 per head THE TIMES Friday, Saturday & Sunday: 11am and 2.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -459,7 +405,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm.",
     "start": "17:00",
     "end": "19:00",
     "category": "happyhour",
@@ -477,7 +423,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm.",
     "start": "17:00",
     "end": "19:00",
     "category": "happyhour",
@@ -495,7 +441,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm.",
     "start": "17:00",
     "end": "19:00",
     "category": "happyhour",
@@ -513,7 +459,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm.",
     "start": "17:00",
     "end": "19:00",
     "category": "happyhour",
@@ -531,7 +477,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm.",
     "start": "17:00",
     "end": "19:00",
     "category": "happyhour",
@@ -549,7 +495,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "House beer pint $7, house beer jug $15, house wine glass $8, 5-7pm.",
     "start": "17:00",
     "end": "19:00",
     "category": "happyhour",
@@ -567,7 +513,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Sunday Roast",
-    "desc": "Lamb roast, mash, veges and jus, $17, all day until gone. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Rusty's has no website. Its Facebook page renders no readable post text through the browser tool (sear]",
+    "desc": "Lamb roast, mash, veges and jus, $17, all day until gone.",
     "start": null,
     "end": null,
     "category": "food",
@@ -591,7 +537,7 @@
     "category": "food",
     "source_url": "https://www.florencebistro.co.nz/whats-on",
     "source_quote": "pasta night $21 Pasta EVERY WEDNESDAY 5PM TILL LATE",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -609,7 +555,7 @@
     "category": "food",
     "source_url": "https://www.eastoceanchinese.co.nz/menu",
     "source_quote": "SPECIAL MEAL Beef with Vegetables in Black Bean Sauce $14.90 ... Sweet & Sour Chicken $14.90 ... Pan Fried Noodles $14.90",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -657,7 +603,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "$10 Tickets",
-    "desc": "$10 tickets all day, every week. [2026-08-14: not reconfirmed - COULD NOT VERIFY. luxecinemas.nz runs on the Flicks platform and has NO ticket-pricing page at all - checked the Taurang]",
+    "desc": "$10 tickets all day, every week.",
     "start": null,
     "end": null,
     "category": "entertainment",
@@ -675,7 +621,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "$10 Tickets",
-    "desc": "$10 tickets all day, every week. [2026-08-14: not reconfirmed - COULD NOT VERIFY. luxecinemas.nz runs on the Flicks platform and has NO ticket-pricing page at all - checked the Taurang]",
+    "desc": "$10 tickets all day, every week.",
     "start": null,
     "end": null,
     "category": "entertainment",
@@ -693,7 +639,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "$10 Tickets",
-    "desc": "$10 tickets all day, every week. [2026-08-14: not reconfirmed - COULD NOT VERIFY. luxecinemas.nz runs on the Flicks platform and has NO ticket-pricing page at all - checked the Taurang]",
+    "desc": "$10 tickets all day, every week.",
     "start": null,
     "end": null,
     "category": "entertainment",
@@ -711,7 +657,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "$10 Tickets",
-    "desc": "$10 tickets all day, every week. [2026-08-14: not reconfirmed - COULD NOT VERIFY. luxecinemas.nz runs on the Flicks platform and has NO ticket-pricing page at all - checked the Taurang]",
+    "desc": "$10 tickets all day, every week.",
     "start": null,
     "end": null,
     "category": "entertainment",
@@ -735,7 +681,7 @@
     "category": "food",
     "source_url": "https://www.agavebistro.co.nz/",
     "source_quote": "TACO TUESDAY 12pm -3pm / 5pm - 10pm $8",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -753,7 +699,7 @@
     "category": "food",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$15 Dumpling Deal ( 5 x Pork & Veg, Tiki, Triple Shroom or Prawn & Herb Dumplings + a pint of any Mount Brewing Co tap)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -771,7 +717,7 @@
     "category": "happyhour",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$9 Happy Hour 3-6pm - Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -789,7 +735,7 @@
     "category": "happyhour",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$9 Happy Hour 3-6pm - Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -807,7 +753,7 @@
     "category": "food",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$16 Burger Deal (Beef or Vegan Burger, fries and a pint of any Mount Brewing Co tap)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -819,13 +765,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 4pm-6pm.",
-    "start": "16:00",
+    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 3pm-6pm.",
+    "start": "15:00",
     "end": "18:00",
     "category": "happyhour",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
-    "source_quote": "$9 Happy Hour 4-6pm - Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
-    "verified_date": "2026-12-07",
+    "source_quote": "$9 Happy Hour 3-6pm Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -843,7 +789,7 @@
     "category": "food",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$25 Harley's Deal (An Irish Spice Bag + a pint of Harley's Irish Stout - a good chance to collect your Harley's Stamps!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -861,7 +807,7 @@
     "category": "happyhour",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$9 Happy Hour 3-6pm - Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -879,7 +825,7 @@
     "category": "happyhour",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$9 Happy Hour 3-6pm - Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -897,27 +843,8 @@
     "category": "happyhour",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$36 Happy Hour Jugs 3-6pm - Any Mount Brewing Co Beer or Cider",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
-  },
-  {
-    "venue": "The Rising Tide",
-    "suburb": "Mount Maunganui",
-    "address": "107 Newton St, Mount Maunganui",
-    "day": "Saturday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Live Music or Rugby Live and Loud",
-    "desc": "Live music or rugby screening from 6pm, Saturdays.",
-    "start": "18:00",
-    "end": null,
-    "category": "entertainment",
-    "source_url": "https://www.therisingtidemt.com/dailydeals",
-    "source_quote": "Live Music or Rugby live and loud! from 6pm",
-    "verified_date": "2026-08-14",
-    "confidence": "medium",
-    "needs_phone_check": true
   },
   {
     "venue": "The Rising Tide",
@@ -934,7 +861,7 @@
     "category": "food",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$12 Loaded Fries (fries, melted cheese, gravy & spring onions)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -952,7 +879,7 @@
     "category": "drinks",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "$15 Margaritas (Classic, Spicy, Frozen or Non Alcoholic)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -970,7 +897,7 @@
     "category": "food",
     "source_url": "https://astrolabe.co.nz/events/tight-arse-tuesday/",
     "source_quote": "Burger, chips and a cold one - all for $15. Starts from 4pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1072,7 +999,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Quiz Night",
-    "desc": "Trivia quiz night, fortnightly (every second Tuesday), from 7pm - bring your team. [2026-08-14: not reconfirmed - COULD NOT VERIFY the Tuesday / 7pm / fortnightly detail. The Pap House website has no what's-on or specials page. Its Fa]",
+    "desc": "Trivia quiz night, fortnightly (every second Tuesday), from 7pm - bring your team.",
     "start": "19:00",
     "end": null,
     "category": "entertainment",
@@ -1198,7 +1125,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Sunday Sessions",
-    "desc": "Happy hour and live music, 3pm-6pm. [2026-08-14: not reconfirmed - COULD NOT VERIFY. I read the 20 most recent Rain Bar posts (the full set exposed by their homepage Instagram feed, cover]",
+    "desc": "Happy hour and live music, 3pm-6pm.",
     "start": "15:00",
     "end": "18:00",
     "category": "entertainment",
@@ -1234,7 +1161,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Cheap as Thursdays",
-    "desc": "$15 burger and fries. T&C apply. [2026-08-14: not reconfirmed - COULD NOT VERIFY. The venue website (beachbar.co.nz) has been rebuilt around functions/events and carries no specials pa]",
+    "desc": "$15 burger and fries. T&C apply.",
     "start": null,
     "end": null,
     "category": "food",
@@ -1252,7 +1179,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Sunday Surfin' Turfin'",
-    "desc": "$60 surf n turf boards. T&C apply. [2026-08-14: not reconfirmed - COULD NOT VERIFY - same reason as Cheap as Thursdays. No specials page on the website, FB photo grid capped at 7 recent ]",
+    "desc": "$60 surf n turf boards. T&C apply.",
     "start": null,
     "end": null,
     "category": "food",
@@ -1306,7 +1233,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Lunch Special",
-    "desc": "Entree, main course and a non-alcoholic drink for $30. [2026-08-14: not reconfirmed - COULD NOT VERIFY. Their website was fully readable and lists opening hours (lunch service 12:00pm-2:30pm, which is consi]",
+    "desc": "Entree, main course and a non-alcoholic drink for $30.",
     "start": "12:00",
     "end": "14:30",
     "category": "food",
@@ -1324,7 +1251,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Dinner in the Domain street food market",
-    "desc": "Weekly street food market with live music and a bar, 5-8:30pm. Summer season only (starts Nov 3). [2026-08-14: not reconfirmed - The Facebook page is live and the bio still describes it as a weekly artisan food market at the Papamoa Pony Club, so th]",
+    "desc": "Weekly street food market with live music and a bar, 5-8:30pm. Summer season only (starts Nov 3).",
     "start": "17:00",
     "end": "20:30",
     "category": "entertainment",
@@ -1360,7 +1287,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Friday Night Burger Special",
-    "desc": "Choice of burger, fries and a soft drink for $20. [2026-08-14: not reconfirmed - COULD NOT VERIFY - do not stamp a new verified_date. Checked all three channels: (1) the Greerton store page on reburger]",
+    "desc": "Choice of burger, fries and a soft drink for $20.",
     "start": null,
     "end": null,
     "category": "food",
@@ -1378,7 +1305,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Weekend Motichur Laddoo Special",
-    "desc": "Fresh motichur laddoo just $20 per kg, offer applies on 1kg or more. [2026-08-14: not reconfirmed - COULD NOT VERIFY (Saturday record) - do not stamp a new verified_date. The venue is clearly trading and very active on I]",
+    "desc": "Fresh motichur laddoo just $20 per kg, offer applies on 1kg or more.",
     "start": null,
     "end": null,
     "category": "food",
@@ -1396,7 +1323,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Weekend Motichur Laddoo Special",
-    "desc": "Fresh motichur laddoo just $20 per kg, offer applies on 1kg or more. [2026-08-14: not reconfirmed - COULD NOT VERIFY (Saturday record) - do not stamp a new verified_date. The venue is clearly trading and very active on I]",
+    "desc": "Fresh motichur laddoo just $20 per kg, offer applies on 1kg or more.",
     "start": null,
     "end": null,
     "category": "food",
@@ -1414,7 +1341,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Hot Jalebi with Rabri",
-    "desc": "Fresh hot jalebi with rabri, just $5 per plate, every day. [2026-08-14: not reconfirmed - COULD NOT VERIFY - do not stamp a new verified_date. Same limitation as the laddoo records: the Instagram grid only expo]",
+    "desc": "Fresh hot jalebi with rabri, just $5 per plate, every day.",
     "start": "11:00",
     "end": "19:00",
     "category": "food",
@@ -1438,7 +1365,7 @@
     "category": "entertainment",
     "source_url": "https://stargroup.nz/events/gbbt-weekly-quiz",
     "source_quote": "Every Monday, starting at 7pm. ... $100 Star Points for 1st place / $75 for 2nd / $25 for 3rd. These quizzes are all hosted by Believe-it-or-not - NZ's quiz question specialists.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1450,13 +1377,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "1/2 Price Pizza & Pasta",
-    "desc": "Half price on all pizza and pasta dishes with any drink purchase (one drink required per dish to qualify); dine-in only.",
+    "desc": "Half price on all pizza and pasta dishes for Star Social members (free to join) with any drink purchase (one drink required per dish to qualify); dine-in only.",
     "start": null,
     "end": null,
     "category": "food",
     "source_url": "https://stargroup.nz/events/gbbt-1-2-price-pizza-pasta",
-    "source_quote": "Every Tuesday ... Come and enjoy 1/2 price on all pizza and pasta with any drink purchase! ... Book at Bethlehem",
-    "verified_date": "2026-12-07",
+    "source_quote": "Every Tuesday ... Come and enjoy 1/2 price on all pizza and pasta with any drink purchase! ... This is an exclusive Star Social member offer.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1474,7 +1401,7 @@
     "category": "food",
     "source_url": "https://stargroup.nz/events/gbbt-cacio-e-pepe",
     "source_quote": "Cacio e Pepe Thursdays | all day ... Just $15 for Star Social members. ... Star Social member deal. Must be a Star Social member to redeem. Available Thursdays only, all day. While stocks last.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1492,7 +1419,7 @@
     "category": "entertainment",
     "source_url": "https://stargroup.nz/events/gbbt-live-music",
     "source_quote": "Every Sunday | 3-6pm ... Join us every Sunday at Goode Brothers Bethlehem for live music, goode food, and an easy afternoon done right. ... FREE to enjoy - but table bookings recommended.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1528,7 +1455,7 @@
     "category": "food",
     "source_url": "https://www.fika.nz/",
     "source_quote": "Bottomless Lunch - $65pp. On Saturdays from 2pm-4pm we offer bottomless lunch. Drinks include Taptails (change seasonally), tap beer and house wine. During your two hour bottomless lunch you will enjoy continuous grazing from our shared plates menu ... A decadent dessert platter for the table is also included.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1546,7 +1473,7 @@
     "category": "food",
     "source_url": "https://www.greatspicetauranga.co.nz/",
     "source_quote": "Lunch Specials — Experience the perfect pairing of dishes with our Special Combo offerings! *Lunch Between 11:00AM to 2:00PM (Excluding Seafood, Goat & Tandoori) ... $11 Takeaway Combo 1 Includes Curry & Rice",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1564,7 +1491,7 @@
     "category": "entertainment",
     "source_url": "https://jackdustys.co.nz/whats-on/",
     "source_quote": "JACK DUSTY'S UKELELE PLAYERS Every Monday Evenings from 6pm-7.30pm Beginners Welcome.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1582,7 +1509,7 @@
     "category": "entertainment",
     "source_url": "https://jackdustys.co.nz/whats-on/",
     "source_quote": "JACK DUSTY'S OPEN MIC Every Wednesday All musical styles welcome 7pm start",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -1600,7 +1527,7 @@
     "category": "entertainment",
     "source_url": "https://jackdustys.co.nz/whats-on/",
     "source_quote": "you can sit back and relax while enjoying live music Saturdays from 7.30pm - 10.30pm and every Sunday from 3 - 6 pm!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1618,7 +1545,7 @@
     "category": "entertainment",
     "source_url": "https://jackdustys.co.nz/whats-on/",
     "source_quote": "live music Saturdays from 7.30pm - 10.30pm and every Sunday from 3 - 6 pm!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1636,7 +1563,7 @@
     "category": "food",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Mondays at Good Local from 4pm ... Join us for $10* kids' meals and a chance to become a pizza chef at our DIY Pizza station from 4 PM. Kids meals come with a small drink and an ice-cream cone to finish. *with an accompanying adult meal",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1654,7 +1581,7 @@
     "category": "happyhour",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Join us from 4 PM to 6 PM Monday to Friday for the $10 Holla - with $10 Pilsner, Lager, Amber, Stout, House Wine and Fries",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1672,7 +1599,7 @@
     "category": "food",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Tuesdays Gold Card $22 Lunch Special Make Tuesday golden with our Gold Card Lunch! Treat yourself to a delectable $22 lunch from 11 AM to 2 PM.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1690,7 +1617,7 @@
     "category": "happyhour",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Join us from 4 PM to 6 PM Monday to Friday for the $10 Holla - with $10 Pilsner, Lager, Amber, Stout, House Wine and Fries",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1708,7 +1635,7 @@
     "category": "happyhour",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Join us from 4 PM to 6 PM Monday to Friday for the $10 Holla - with $10 Pilsner, Lager, Amber, Stout, House Wine and Fries",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1726,7 +1653,7 @@
     "category": "food",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Local Night Thursdays Burger lovers, unite! Enjoy select mouthwatering burgers for just $23 every Thursday from 4 PM to 8 PM.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1744,7 +1671,7 @@
     "category": "happyhour",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Join us from 4 PM to 6 PM Monday to Friday for the $10 Holla - with $10 Pilsner, Lager, Amber, Stout, House Wine and Fries",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1762,7 +1689,7 @@
     "category": "happyhour",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Join us from 4 PM to 6 PM Monday to Friday for the $10 Holla - with $10 Pilsner, Lager, Amber, Stout, House Wine and Fries",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1780,7 +1707,7 @@
     "category": "food",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "$22 Fish n Chip Sunday Nights ... Fresh Beer Battered Market Fish served with a sea of golden fries, zesty lemon and mouthwatering tartare ... Available 4-8PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -1792,7 +1719,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer and wine at happy hour prices. [2026-08-14: not reconfirmed - Monday record. COULD NOT RECONFIRM the recorded specifics. The Mill House website (themillhousetga.co.nz - Welcome / Abo]",
+    "desc": "House beer and wine at happy hour prices.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -1810,7 +1737,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer and wine at happy hour prices. [2026-08-14: not reconfirmed - Monday record. COULD NOT RECONFIRM the recorded specifics. The Mill House website (themillhousetga.co.nz - Welcome / Abo]",
+    "desc": "House beer and wine at happy hour prices.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -1828,7 +1755,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer and wine at happy hour prices. [2026-08-14: not reconfirmed - Monday record. COULD NOT RECONFIRM the recorded specifics. The Mill House website (themillhousetga.co.nz - Welcome / Abo]",
+    "desc": "House beer and wine at happy hour prices.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -1846,7 +1773,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer and wine at happy hour prices. [2026-08-14: not reconfirmed - Monday record. COULD NOT RECONFIRM the recorded specifics. The Mill House website (themillhousetga.co.nz - Welcome / Abo]",
+    "desc": "House beer and wine at happy hour prices.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -1864,7 +1791,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "House beer and wine at happy hour prices. [2026-08-14: not reconfirmed - Monday record. COULD NOT RECONFIRM the recorded specifics. The Mill House website (themillhousetga.co.nz - Welcome / Abo]",
+    "desc": "House beer and wine at happy hour prices.",
     "start": "16:00",
     "end": "18:00",
     "category": "happyhour",
@@ -2188,7 +2115,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Sunday Roast",
-    "desc": "Sunday roast, a different roast each week, $30, available midday until 9pm or until sold out. [2026-08-14: not reconfirmed - Circumstantial evidence specials still rotate weekly (Google snippet: 'This week's food specials are flying out at The P]",
+    "desc": "Sunday roast, a different roast each week, $30, available midday until 9pm or until sold out.",
     "start": "12:00",
     "end": "21:00",
     "category": "food",
@@ -2206,7 +2133,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Takeaway 10% Off",
-    "desc": "Standing 10% discount on takeaway orders, available across Alma's Wednesday-Sunday trading days. [2026-08-14: not reconfirmed - Confirmed from the live Instagram bio, read today. NOT on the website (almaeatery.nz homepage makes no mention of it and]",
+    "desc": "Standing 10% discount on takeaway orders, available across Alma's Wednesday-Sunday trading days.",
     "start": null,
     "end": null,
     "category": "discount",
@@ -2356,7 +2283,7 @@
     "category": "discount",
     "source_url": "https://omokoroaboatclub.co.nz/menus/dinner-menu/",
     "source_quote": "Omokoroa Boat Club members receive a 10% discount off the advertised price. - Members only price available to OBC Members Only. - Membership card must be shown at the time of payment.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2374,7 +2301,7 @@
     "category": "discount",
     "source_url": "https://www.eventcinemas.co.nz/Promotions",
     "source_quote": "Cinebuzz Half Price Tuesday",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2392,25 +2319,7 @@
     "category": "discount",
     "source_url": "https://www.eventcinemas.co.nz/Promotions",
     "source_quote": "Cinebuzz Student Mondays",
-    "verified_date": "2026-12-07",
-    "confidence": "high"
-  },
-  {
-    "venue": "Event Cinemas Tauranga Central",
-    "suburb": "Tauranga CBD",
-    "address": "45 Elizabeth Street, Tauranga 3110",
-    "day": "Monday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Cinebuzz Student Mondays",
-    "desc": "Half-price student tickets every Monday for Cinebuzz members with a current student ID. Not valid on public holidays; the promo code must be applied to your Cinebuzz profile in advance.",
-    "start": null,
-    "end": null,
-    "category": "discount",
-    "source_url": "https://www.eventcinemas.co.nz/Promotions",
-    "source_quote": "Student Mondays",
-    "verified_date": "2026-08-14",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2446,7 +2355,7 @@
     "category": "food",
     "source_url": "https://www.bethlehem.co.nz/goode-brothers-italian-feast/",
     "source_quote": "Saturday's and Sundays, settle in and do lunch the Italian way at Goode Brothers with their Italian Feast Long Lunch ... $49 per person ... Seatings available from 12pm Sat & Sun",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2464,7 +2373,7 @@
     "category": "activity",
     "source_url": "https://stargroup.nz/events/gbbt-kids-craft-sundays",
     "source_quote": "Second Sunday of every month | 2-5 pm ... Bring the little ones to our FREE craft session on the second Sunday of every month ... Free for Children of dining customers only. Parents or caregivers must remain in the venue at all times.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2482,7 +2391,7 @@
     "category": "activity",
     "source_url": "https://stargroup.nz/events/gbbt-adults-craft-night",
     "source_quote": "Last Wednesday of the month | From 6pm | Starting 24 June ... Your $55 ticket includes all materials, expert guidance, and tasty nibbles ... 26 August - Intro to Kinusaiga (Japanese textured fabric art) ... Ticketed event - $55 per person. ... R18 event.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-01-27"
   },
@@ -2521,7 +2430,7 @@
     "source_url": "https://stargroup.nz/events/gbbt-pasta-school",
     "source_quote": "First and last Tuesday of every month ... Tickets are $65 p/p and include: - Drink on arrival ... - Pasta class, and fresh pasta to take home - Negroni masterclass, including one cocktail each - Shared pasta dinner - Take home recipe cards and a rolling pin",
     "verified_date": "2026-12-07",
-    "confidence": "high"
+    "confidence": "medium"
   },
   {
     "venue": "Bethlehem Town Centre",
@@ -2538,7 +2447,7 @@
     "category": "activity",
     "source_url": "https://www.bethlehem.co.nz/shifters-hot-rod-club/",
     "source_quote": "Starting Sunday 25 January 2026, the Shifters will host a relaxed, family-friendly car meet on the last Sunday of every month, running from 9am to 11am. ... Last Sunday of every month / 9am-11am / Hot rods, classics, muscle cars & enthusiasts welcome / Family-friendly event",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2556,7 +2465,7 @@
     "category": "activity",
     "source_url": "https://www.bayvenues.co.nz/what-s-on/wellbeing-market",
     "source_quote": "Join us on the 3rd Saturday of each month from February to November 2026 at Bethlehem Hall, Tauranga. 10:00 - 15:00. Doors open 10:00. ... Price: Free Entry ... Address: 239A State Highway 2, Bethlehem",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-02-01"
   },
@@ -2575,7 +2484,7 @@
     "category": "activity",
     "source_url": "https://www.bayvenues.co.nz/what-s-on/bethlehem-indoor-bowling-club",
     "source_quote": "Turn up on a Monday night and try it out with no obligation as your first three nights are free. ... When: Mondays 7.00pm - 10.00pm (Feb to Oct) ... Price: Annual Membership: $32.00",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-02-01"
   },
@@ -2594,7 +2503,7 @@
     "category": "food",
     "source_url": "https://greertonsocialclub.co.nz/wp-content/uploads/2025/10/GSC-Social-Weekly-Deals-Monday.png",
     "source_quote": "MON MATES RATE CRAFT BEER + CRAFT BURGER & FRIES $25",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2630,7 +2539,7 @@
     "category": "food",
     "source_url": "https://greertonsocialclub.co.nz/wp-content/uploads/2025/10/GSC-Social-Weekly-Deals-Wednesday.png",
     "source_quote": "WED SOCIAL RIBS $40 FULL RACK $25 HALF RACK ALL DAY",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2648,7 +2557,7 @@
     "category": "entertainment",
     "source_url": "https://greertonsocialclub.co.nz/wp-content/uploads/2025/10/GSC-Social-Weekly-Deals-Wednesday.png",
     "source_quote": "WED QUIZZ 6PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2666,7 +2575,7 @@
     "category": "food",
     "source_url": "https://greertonsocialclub.co.nz/wp-content/uploads/2025/10/GSC-Social-Weekly-Deals-Thursday.png",
     "source_quote": "THU FREE DESSERT WITH ANY MAIN",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2684,7 +2593,7 @@
     "category": "entertainment",
     "source_url": "https://greertonsocialclub.co.nz/wp-content/uploads/2025/10/GSC-Social-Weekly-Deals-Thursday.png",
     "source_quote": "THU OPEN MIC 6PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2720,7 +2629,7 @@
     "category": "food",
     "source_url": "https://greertonsocialclub.co.nz/wp-content/uploads/2025/10/GSC-Social-Weekly-Deals-Saturday.png",
     "source_quote": "SAT FAMILY DAY OUT FREE KIDS MEAL W ANY ADULT MAIN",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2768,7 +2677,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2786,7 +2695,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2804,7 +2713,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2822,7 +2731,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2840,7 +2749,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2858,7 +2767,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2876,7 +2785,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Social Hour",
-    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer. NOT DIRECTLY VERIFIED - see note in summary.",
+    "desc": "Social Hour / happy hour every day 3pm-6pm, including $7 house beer.",
     "start": "15:00",
     "end": "18:00",
     "category": "drinks",
@@ -2930,7 +2839,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Monday $5 Cheese Rolls",
-    "desc": "Monday special - $5 cheese rolls. NOT DIRECTLY VERIFIED on the venue's page - see note in summary.",
+    "desc": "Monday special - $5 cheese rolls.",
     "start": null,
     "end": null,
     "category": "food",
@@ -2954,7 +2863,7 @@
     "category": "food",
     "source_url": "https://jackdustys.co.nz/specials/",
     "source_quote": "Tuesday Steak Night Juicy sirloin steak cooked to your liking with fries and Salad $25",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2972,7 +2881,7 @@
     "category": "food",
     "source_url": "https://jackdustys.co.nz/specials/",
     "source_quote": "Thursday Burger, Fries and a cold beer for $25",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -2990,7 +2899,7 @@
     "category": "food",
     "source_url": "https://jackdustys.co.nz/specials/",
     "source_quote": "Sunday Sunday Roast $25 With all the trimmings",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3008,7 +2917,7 @@
     "category": "food",
     "source_url": "https://www.houseofindia.co.nz/",
     "source_quote": "DINNER SPECIAL - ANY CHICKEN, LAMB OR BEEF WITH RICE, NAAN AND CAN OF DRINK $22, ORDER ONLINE NOW",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3134,7 +3043,7 @@
     "category": "drinks",
     "source_url": "https://astrolabe.co.nz/events/happy-handle-club/",
     "source_quote": "Clock off and roll into the Astro Happy Handle Club - Monday to Friday from 3pm to 6pm! Sip on fine as wines and tap beers at unbeatable prices (select range).",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -3152,7 +3061,7 @@
     "category": "drinks",
     "source_url": "https://astrolabe.co.nz/events/happy-handle-club/",
     "source_quote": "Clock off and roll into the Astro Happy Handle Club - Monday to Friday from 3pm to 6pm!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -3170,7 +3079,7 @@
     "category": "drinks",
     "source_url": "https://astrolabe.co.nz/events/happy-handle-club/",
     "source_quote": "Clock off and roll into the Astro Happy Handle Club - Monday to Friday from 3pm to 6pm!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -3188,7 +3097,7 @@
     "category": "drinks",
     "source_url": "https://astrolabe.co.nz/events/happy-handle-club/",
     "source_quote": "Clock off and roll into the Astro Happy Handle Club - Monday to Friday from 3pm to 6pm!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -3206,7 +3115,7 @@
     "category": "drinks",
     "source_url": "https://astrolabe.co.nz/events/happy-handle-club/",
     "source_quote": "Clock off and roll into the Astro Happy Handle Club - Monday to Friday from 3pm to 6pm!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -3224,7 +3133,7 @@
     "category": "entertainment",
     "source_url": "https://astrolabe.co.nz/events/quiz-night/",
     "source_quote": "Test your brainpower every Thursday from 7pm at our weekly quiz night. Free entry, good vibes, and plenty or prizes of for grabs.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3242,7 +3151,7 @@
     "category": "drinks",
     "source_url": "https://astrolabe.co.nz/events/cocktail-specials/",
     "source_quote": "Thursdays = cocktail time at The Lab. From 4pm, grab a sweet deal on select cocktails, kick back and enjoy the good vibes.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -3260,7 +3169,7 @@
     "category": "entertainment",
     "source_url": "https://astrolabe.co.nz/events/live-music/",
     "source_quote": "Enjoy live music every weekend from 7pm, with DJs from 9pm 'til late.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3278,27 +3187,8 @@
     "category": "entertainment",
     "source_url": "https://astrolabe.co.nz/events/live-music/",
     "source_quote": "Enjoy live music every weekend from 7pm, with DJs from 9pm 'til late.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
-  },
-  {
-    "venue": "The Rising Tide",
-    "suburb": "Mount Maunganui",
-    "address": "107 Newton St, Mount Maunganui",
-    "day": "Saturday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "$11 Mulled Wine",
-    "desc": "Mulled wine $11, available all day Saturday.",
-    "start": null,
-    "end": null,
-    "category": "drinks",
-    "source_url": "https://www.therisingtidemt.com/dailydeals",
-    "source_quote": "$11 Mulled Wine (all day)",
-    "verified_date": "2026-08-14",
-    "confidence": "medium",
-    "needs_phone_check": true
   },
   {
     "venue": "The Mount Tavern",
@@ -3315,7 +3205,7 @@
     "category": "entertainment",
     "source_url": "https://themounttavern.co.nz/",
     "source_quote": "Social Jam Night - EVERY TUESDAY 7.00PM - Immerse Yourself in the Local Music Scene with Live Jams That Bring the Perfect Vibe!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3333,7 +3223,7 @@
     "category": "entertainment",
     "source_url": "https://themounttavern.co.nz/",
     "source_quote": "Social Karaoke Night - EVERY THURSDAY 9.00PM - Step into the Spotlight or Cheer on Your Friends! It's Your Time to Shine!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3585,7 +3475,7 @@
     "category": "food",
     "source_url": "https://stargroup.nz/events/lat-winter-roast",
     "source_quote": "From 12pm every Sunday, settle in for a rotating roast paired with Cloudy Bay Pinot Noir for $50 ... Not drinking? Enjoy the roast on its own for $35. Stay awhile for live music from 4-7pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-06-01"
   },
@@ -3604,7 +3494,7 @@
     "category": "drinks",
     "source_url": "https://stargroup.nz/venues/rosies-red-hot-cantina-mount-maunganui",
     "source_quote": "MARGARITA MONDAY - SLUSHY MARG DEALS - FROM 5PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3616,13 +3506,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Taco Tuesday",
-    "desc": "$7 tacos, all day Tuesday.",
+    "desc": "$7 tacos all day Tuesday for Star Social members (free to join).",
     "start": null,
     "end": null,
     "category": "food",
     "source_url": "https://stargroup.nz/venues/rosies-red-hot-cantina-mount-maunganui",
-    "source_quote": "TACO TUESDAY - $7 TACOS | ALL DAY",
-    "verified_date": "2026-12-07",
+    "source_quote": "Taco Tuesday $7 tacos all day for Star Social members.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3640,7 +3530,7 @@
     "category": "food",
     "source_url": "https://stargroup.nz/venues/rosies-red-hot-cantina-mount-maunganui",
     "source_quote": "Wings Wednesday 99c wings all day for Star Social members, with any Red Hot OG, burg or salad.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3658,7 +3548,7 @@
     "category": "food",
     "source_url": "https://stargroup.nz/venues/rosies-red-hot-cantina-mount-maunganui",
     "source_quote": "Thank F*%k For Thursday $25 California Love burger & Rosie's Lager, all day for Star Social members.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3676,7 +3566,7 @@
     "category": "entertainment",
     "source_url": "https://stargroup.nz/menu/rosies-red-hot-cantina-mt-maunganui",
     "source_quote": "FRIYAY! DJ 'TIL LATE $12 VODKA & RED BULL $12 JAGER BOMB",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3827,8 +3717,8 @@
     "category": "food",
     "source_url": "https://stargroup.nz/venues/rosies-red-hot-cantina-mount-maunganui",
     "source_quote": "Rosie's Bottomless Brunch - Every Saturday, 11:30am",
-    "verified_date": "2026-12-07",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Master Kong The Mount",
@@ -3845,7 +3735,7 @@
     "category": "food",
     "source_url": "https://stargroup.nz/events/mk-kong-club",
     "source_quote": "For $49 per person for 90 minutes, you'll get a set menu packed with Master Kong favourites and plenty to share ... Want to turn lunch into a long one? Add drinks for just $20 per person ... Saturdays at 2pm for 90 minutes.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3863,7 +3753,7 @@
     "category": "discount",
     "source_url": "https://www.bombaybrasserie.co.nz/",
     "source_quote": "Special for Senior Citizens - 10% discount for all Senior Citizens. Just book a table.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3881,7 +3771,7 @@
     "category": "food",
     "source_url": "https://www.kwangchowrestaurant.co.nz/events",
     "source_quote": "Everyday Lunch Buffet Adult / 13 years and over $32.00 ... Senior (65 years and over) $29.00 ... Children (1 - 12 years) $2.30 per year of age",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3899,7 +3789,7 @@
     "category": "food",
     "source_url": "https://www.kwangchowrestaurant.co.nz/events",
     "source_quote": "Everyday Dinner Buffet Adult / 13 years and over $43.00 ... Senior (65 years and over) $39.00 ... Children (1 - 12 years) $3.00 per year of age",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3917,7 +3807,7 @@
     "category": "drinks",
     "source_url": "https://saltwaterseafood.co.nz/happy-hour/",
     "source_quote": "HAPPY HOUR Thursday - Monday 4pm - 6pm (Closed Tuesday-Wednesday)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3935,7 +3825,7 @@
     "category": "drinks",
     "source_url": "https://saltwaterseafood.co.nz/happy-hour/",
     "source_quote": "HAPPY HOUR Thursday - Monday 4pm - 6pm (Closed Tuesday-Wednesday)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3953,7 +3843,7 @@
     "category": "drinks",
     "source_url": "https://saltwaterseafood.co.nz/happy-hour/",
     "source_quote": "HAPPY HOUR Thursday - Monday 4pm - 6pm (Closed Tuesday-Wednesday)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3971,7 +3861,7 @@
     "category": "drinks",
     "source_url": "https://saltwaterseafood.co.nz/happy-hour/",
     "source_quote": "HAPPY HOUR Thursday - Monday 4pm - 6pm (Closed Tuesday-Wednesday)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -3989,7 +3879,7 @@
     "category": "drinks",
     "source_url": "https://saltwaterseafood.co.nz/happy-hour/",
     "source_quote": "HAPPY HOUR Thursday - Monday 4pm - 6pm (Closed Tuesday-Wednesday)",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4007,7 +3897,7 @@
     "category": "food",
     "source_url": "https://thepizzalibrary.co.nz/",
     "source_quote": "9” PIZZA ONLY FOR $10.00 Personal Traditional & Vegetarian Pizzas for just $10 | Excludes Gourmet – Some Terms & Conditions apply.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4025,7 +3915,7 @@
     "category": "food",
     "source_url": "https://thepizzalibrary.co.nz/",
     "source_quote": "Any 3 x 9″ Inch Personal Traditional or Vegetarian Pizzas for just $50 SAVE UP TO $7",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4043,7 +3933,7 @@
     "category": "food",
     "source_url": "https://thepizzalibrary.co.nz/",
     "source_quote": "Any 2 Traditional or Vegetarian Regular sized pizzas (12″ inch) & a serving of Pig Tails from $50! SAVE UP TO $7",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4061,7 +3951,7 @@
     "category": "food",
     "source_url": "https://thepizzalibrary.co.nz/",
     "source_quote": "Any 2 Traditional or Vegetarian 16″ inch sized pizzas plus Garlic Bread from $75. SAVE UP TO $16",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4079,7 +3969,7 @@
     "category": "entertainment",
     "source_url": "https://thepizzalibrary.co.nz/",
     "source_quote": "BINGO Every other Wednesday at the Mount. 7pm start. Big cash prizes.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4115,7 +4005,7 @@
     "category": "food",
     "source_url": "https://brewco.nz/mount-maunganui-bar/",
     "source_quote": "HOME OF THE $10 CHEESEBURGER",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4133,7 +4023,7 @@
     "category": "drinks",
     "source_url": "https://clubmount.co.nz/",
     "source_quote": "Members' Happy Hours - Wed 2:30-3:30 & 5-6pm . Thu 5-6pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4151,7 +4041,7 @@
     "category": "drinks",
     "source_url": "https://clubmount.co.nz/",
     "source_quote": "Members' Happy Hours - Wed 2:30-3:30 & 5-6pm . Thu 5-6pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4169,7 +4059,7 @@
     "category": "entertainment",
     "source_url": "https://clubmount.co.nz/",
     "source_quote": "Quiz Night - 6:30pm start . register with our friendly staff - THURSDAYS",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4289,31 +4179,31 @@
     "month_day": null,
     "type": "weekly",
     "title": "Captain's Hour",
-    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 3-6pm. Closed Mondays.",
-    "start": "3pm",
-    "end": "6pm",
+    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 2-5pm.",
+    "start": "14:00",
+    "end": "17:00",
     "category": "food",
     "source_url": "https://sailormount.nz/menu/",
-    "source_quote": "CAPTAIN’S HOUR MENU 3-6PM FOOD Oysters -natural, pink peppercorn dressing 7 Parmesan churros, romesco 13 Hummus, flatbread, dukkah, pomegranate, mint 15 Buttermilk fried chicken, nduja butter, pickled celery 19 DRINK Peroni 12 Prosecco 12 Millenhall Dark & Stormy 12 House Sauvignon/Rose 12 House Pinot Noir 12",
-    "verified_date": "2026-12-08",
+    "source_quote": "CAPTAIN'S HOUR MENU 2-5PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
     "venue": "Solera",
     "suburb": "Mount Maunganui",
     "address": "165 Maunganui Rd, Mount Maunganui",
-    "day": null,
+    "day": "Friday",
     "date": null,
     "month_day": null,
     "type": "weekly",
     "title": "Early Bird Dining",
-    "desc": "Four-course, nine-dish early bird menu including a glass of wine on arrival. Reserve between 5-5.45pm for a 90-minute sitting, $75pp. Available on all nights Solera is open (Wed-Sun in August, Tue-Sun from September).",
+    "desc": "Four-course, nine-dish early bird menu with a glass of wine, beer or non-alcoholic drink on arrival. Reserve between 5pm and 5.30pm for a 90-minute sitting, $85pp. Fridays and Saturdays.",
     "start": "5pm",
-    "end": "5:45pm (seating)",
+    "end": "17:30",
     "category": "food",
     "source_url": "https://www.solera.nz/menu",
-    "source_quote": "Join us at Solera before 6pm* for a four course menu featuring nine dishes, including a glass of wine on arrival. Reserve a table between 5pm and 5.45pm to experience this 90-minute dining option. $75 per person.",
-    "verified_date": "2026-08-14",
+    "source_quote": "Join us earlier in the evening on Friday & Saturday for a four course menu featuring nine dishes, including a glass of wine, beer or non-alcoholic on arrival. Reserve a table between 5pm and 5.30pm ... $85 per person.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4368,7 +4258,7 @@
     "category": "entertainment",
     "source_url": "https://clubmount.co.nz/whats-on/",
     "source_quote": "Wednesday Meat raffles From 4.30pm; Meat Raffles 2 draws · 50 tickets · $2 per ticket · from late afternoon WED, FRI & SAT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4386,7 +4276,7 @@
     "category": "entertainment",
     "source_url": "https://clubmount.co.nz/whats-on/",
     "source_quote": "Friday Meat raffles From 4.30pm; Meat Raffles 2 draws · 50 tickets · $2 per ticket · from late afternoon WED, FRI & SAT",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4404,7 +4294,7 @@
     "category": "entertainment",
     "source_url": "https://clubmount.co.nz/whats-on/",
     "source_quote": "Saturday Meat raffles on selected Saturdays Afternoon",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -4416,7 +4306,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Sunday Happy Hour",
-    "desc": "Happy Hour drink pricing 3pm-5pm every Sunday, ahead of their Sunday Roast from 3:30pm. Confirmed recurring across multiple own-channel posts spanning many months (2025-08, 2026-06, 2026-07) but no specific dollar figure was located in the accessible caption text - recommend a follow-up check of the actual price before treating this as fully verified.",
+    "desc": "Happy hour drink prices 3pm to 5pm every Sunday, ahead of the Sunday roast from 3:30pm.",
     "start": "15:00",
     "end": "17:00",
     "category": "drinks",
@@ -4440,7 +4330,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines. $7 Export Ultra, Monteith's Golden & Tui. $7 150ml Kim Crawford wines. $11 all other tap beers and apple cider.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4458,7 +4348,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4476,7 +4366,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4494,7 +4384,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4512,7 +4402,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4530,7 +4420,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4548,7 +4438,7 @@
     "category": "drinks",
     "source_url": "https://www.villagegreen.net.nz/whats-on/happy-hour-at-the-green/",
     "source_quote": "Join us everyday from 3.30PM-5.30PM for $7 beers and $7 wines.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4566,7 +4456,7 @@
     "category": "food",
     "source_url": "https://www.villagegreen.net.nz/whats-on/two-for-one-pizza/",
     "source_quote": "two pizzas for the price of one, available every Monday from 5pm ... Dine-in only (no takeaway) - Pizza available from 5pm - Not available on public holidays - Not valid with any vouchers or loyalty offers",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4584,7 +4474,7 @@
     "category": "food",
     "source_url": "https://www.villagegreen.net.nz/whats-on/tuesday-gold-card-specials/",
     "source_quote": "Every Tuesday, Gold Card holders can enjoy selected menu items for just $25-$30, each served with your choice of a small house wine or a bottle of beer.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4602,7 +4492,7 @@
     "category": "entertainment",
     "source_url": "https://www.villagegreen.net.nz/whats-on/locals-night/",
     "source_quote": "Every Thursday, we celebrate our local legends with the chance to win our growing Locals Cash Draw ... Draw times: - 6:00pm - 6:30pm ... the pot rolls over and grows by $100 each week",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4620,7 +4510,7 @@
     "category": "discount",
     "source_url": "https://www.villagegreen.net.nz/whats-on/classic-car-sunday/",
     "source_quote": "Got a classic car? Cruise in on a Sunday and we'll shout you a pizza - it's our way of celebrating a bit of vintage flair ... from 1979 and earlier",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4794,13 +4684,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Happy hour at the club bar, Thursdays and Saturdays 5:00pm-6:00pm.",
+    "desc": "Happy hour at the club bar, Thursday to Sunday 5:00pm-6:00pm.",
     "start": "5pm",
     "end": "6pm",
     "category": "drinks",
     "source_url": "https://omokoroaboatclub.co.nz/upcoming-events/",
-    "source_quote": "HAPPY HOUR - THURSDAY & SATURDAY - 5:00-6:00PM (club-branded graphic under the SPECIAL OFFERS heading on the club's live Upcoming Events page)",
-    "verified_date": "2026-12-08",
+    "source_quote": "HAPPY HOUR AVAILABLE THURSDAY - SUNDAY 5PM - 6PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -4812,13 +4702,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Happy Hour",
-    "desc": "Happy hour at the club bar, Thursdays and Saturdays 5:00pm-6:00pm.",
+    "desc": "Happy hour at the club bar, Thursday to Sunday 5:00pm-6:00pm.",
     "start": "5pm",
     "end": "6pm",
     "category": "drinks",
     "source_url": "https://omokoroaboatclub.co.nz/upcoming-events/",
-    "source_quote": "HAPPY HOUR - THURSDAY & SATURDAY - 5:00-6:00PM (club-branded graphic under the SPECIAL OFFERS heading on the club's live Upcoming Events page)",
-    "verified_date": "2026-12-08",
+    "source_quote": "HAPPY HOUR AVAILABLE THURSDAY - SUNDAY 5PM - 6PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5071,7 +4961,7 @@
     "category": "food",
     "source_url": "https://www.luxecinemas.nz/papamoa/date-night",
     "source_quote": "For just $100, enjoy a romantic evening that includes the following: Two delectable main meals and two refreshing drinks at Grill & Green; Two standard movie tickets and two more drinks at Luxe Cinemas. This special offer is available Tuesday - Thursday, making it the perfect midweek treat.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5089,7 +4979,7 @@
     "category": "food",
     "source_url": "https://www.luxecinemas.nz/papamoa/date-night",
     "source_quote": "This special offer is available Tuesday - Thursday, making it the perfect midweek treat.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5107,7 +4997,7 @@
     "category": "food",
     "source_url": "https://www.luxecinemas.nz/papamoa/date-night",
     "source_quote": "This special offer is available Tuesday - Thursday, making it the perfect midweek treat.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5125,7 +5015,7 @@
     "category": "food",
     "source_url": "https://www.mumbaimasalapapamoa.co.nz/",
     "source_quote": "Choose The Spiciness $16 All Day Half Butter Chicken Half Rice Plain Naan Can Drink",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5143,7 +5033,7 @@
     "category": "food",
     "source_url": "https://www.mumbaimasalapapamoa.co.nz/",
     "source_quote": "$24 Dinner Combo Butter Chicken Rice Naan Can Drink",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5161,7 +5051,7 @@
     "category": "food",
     "source_url": "https://www.mumbaimasalapapamoa.co.nz/",
     "source_quote": "$67 Family Combo Takeaway Only Butter Chicken Lamb Roganjosh Navratan Korma 3 Naan 3 Rice 1 Onion Bhaji 1.5L Soft Drink",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5179,7 +5069,7 @@
     "category": "food",
     "source_url": "https://www.mumbaimasalapapamoa.co.nz/",
     "source_quote": "$55 Dinner Special Entree: 1 Samosa, Chicken Tikka, Seekh Kebab, Onion Bhaji Any 2 Main Curries (Excluding Seafood and Tandoori) 1 X Plain Naan 1 X Garlic Naan",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5191,7 +5081,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Handle Club Member Draw + Daily Happy Hour",
-    "desc": "Handle Club membership is $50/year (runs 1 Sept-31 Aug). Members get a weekly cash/prize draw every Saturday at 7pm (must be present to win) plus daily happy hour 4-6pm with special member drink deals every Saturday. Starts 1 September 2026 per the venue's own reply to a follower's question.",
+    "desc": "Handle Club membership is $50 a year (1 September to 31 August). Members get a weekly cash or prize draw every Saturday at 7pm (you have to be there to win), plus daily happy hour 4-6pm and member drink deals every Saturday.",
     "start": "19:00",
     "end": null,
     "category": "drinks",
@@ -5210,13 +5100,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Friday Night Wood-Fired Pizza & Happy Hour",
-    "desc": "Open Saturday-Thursday 8am-2pm, but on Fridays Pearl Kitchen extends into the evening until 8pm with wood-fired pizzas, tapas and larger plates, and happy hour beginning at 2pm. Exact happy hour pricing not published online - phone to confirm before treating as high confidence.",
+    "desc": "Open Saturday to Thursday 8am-2pm, but on Fridays Pearl Kitchen stays open until 8pm with wood-fired pizzas, tapas and larger plates, and happy hour starts at 2pm. Happy hour prices aren't online.",
     "start": "14:00",
     "end": "20:00",
     "category": "food",
     "source_url": "https://www.pearlkitchen.co.nz/",
     "source_quote": "We're your local spot in Papamoa for great coffee, relaxed brunches and long, unhurried lunches - open Saturday to Thursday, 8am till 2pm. On Fridays we extend into the evening until 8pm, offering wood-fired pizzas, tapas and larger plates, with happy hour beginning at 2pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5234,7 +5124,7 @@
     "category": "food",
     "source_url": "https://greatspice.co.nz/combo-deals",
     "source_quote": "$20 Lunch - Dine In Combo 1 Curry Rice Plain Naan",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5270,7 +5160,7 @@
     "category": "food",
     "source_url": "https://greatspice.co.nz/",
     "source_quote": "Lunch Dine-In Combo 3 $25 *Minimum 2 person Curry Rice Plain Naan Papadom Mix Entrees of Chicken Tikka & Onion Bhaji Glass of House Wine or Glass of Beer",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5282,7 +5172,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Any Meal + Wine or Beer for $25",
-    "desc": "Any meal from the menu plus a glass of wine or a bottle of beer for $25. Cafe hours 7.30am-2.30pm for lunch and breakfast, 5pm-8pm for dinner. Posted as a Featured (pinned) post on the venue's own Facebook page, but no specific date was visible on the post itself - phone check recommended before treating as fully current.",
+    "desc": "Any meal from the menu plus a glass of wine or a bottle of beer for $25. Cafe hours 7.30am-2.30pm for lunch and breakfast, 5pm-8pm for dinner.",
     "start": null,
     "end": null,
     "category": "food",
@@ -5342,7 +5232,7 @@
     "category": "entertainment",
     "source_url": "https://www.taurikopub.co.nz/quiz-night",
     "source_quote": "Join us every Tuesday at 7pm for an evening filled with brain-teasing questions, friendly competition, and loads of fun ... there are fantastic prizes up for grabs!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5360,7 +5250,7 @@
     "category": "drinks",
     "source_url": "https://www.taurikopub.co.nz/bottomless-lunch",
     "source_quote": "2hr package, every Saturday, $65 per person. R18, minimum of 4 participants. Bookings from 12 pm till 3 pm, Bottomless starts at booked time.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5378,152 +5268,9 @@
     "category": "activity",
     "source_url": "https://www.taurangacrossing.co.nz/events/crossing-cubs/",
     "source_quote": "Hosted in the Playpark from 10:00 AM to 10:45 AM, this free event promises a delightful start to your week for you and your little ones! ... When: Every Monday, 10:00 AM - 10:45 AM",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Wednesday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Quiz Night",
-    "desc": "Quiz night every Wednesday from 7.30pm. Free to enter, all welcome. Phone the bar on 07-928 1120 to register your team.",
-    "start": "7.30pm",
-    "end": null,
-    "category": "entertainment",
-    "source_url": "https://cornerstonebar.co.nz/event/quiz-night-229/",
-    "source_quote": "7.30pm every Wednesday. Free to enter, all welcome  Please phone the bar to register your team 9281120",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Thursday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Karaoke",
-    "desc": "Karaoke every Thursday from 8pm, all welcome.",
-    "start": "8pm",
-    "end": null,
-    "category": "entertainment",
-    "source_url": "https://cornerstonebar.co.nz/event/karaoke-185/",
-    "source_quote": "8pm Every Thursday & Sunday,all welcome",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Sunday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Karaoke",
-    "desc": "Karaoke every Sunday from 8pm, all welcome.",
-    "start": "8pm",
-    "end": null,
-    "category": "entertainment",
-    "source_url": "https://cornerstonebar.co.nz/event/karaoke-186/",
-    "source_quote": "8pm Every Sunday & Thursday, all welcome",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Friday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Happy Hour",
-    "desc": "Friday happy hour 4-7pm: $7 Export, Speights and Waikato, $7.50 all house wine, plus a free hot platter for groups of 4 or more with a drink purchase.",
-    "start": "4pm",
-    "end": "7pm",
-    "category": "drinks",
-    "source_url": "https://cornerstonebar.co.nz/event/happy-hours-4-7pm/",
-    "source_quote": "Happy Hours 4-7pm. $7: Export, Speights & Waikato  $7.50: all house wine  FREE Hot Platter for groups of 4 or more, with drink purchase",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Saturday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Live Bands",
-    "desc": "Live bands every Saturday, 9.30pm till 2am.",
-    "start": "9.30pm",
-    "end": "2am",
-    "category": "entertainment",
-    "source_url": "https://cornerstonebar.co.nz/event/live-music-325/",
-    "source_quote": "9.30pm - 2am - Live Bands every Saturday",
-    "verified_date": "2026-08-14",
-    "confidence": "high"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Saturday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "$10 Cocktails",
-    "desc": "$10 cocktails all weekend, every Saturday and Sunday.",
-    "start": null,
-    "end": null,
-    "category": "drinks",
-    "source_url": "https://www.instagram.com/cornerstonetauranga/p/DV2dAu3kveA/",
-    "source_quote": "$10 Cocktails... all weekend. Yes, really. Some of the best cocktail prices in Tauranga, served up every Saturday & Sunday at Cornerstone.",
-    "verified_date": "2026-08-14",
-    "confidence": "medium"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Sunday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "$10 Cocktails",
-    "desc": "$10 cocktails all weekend, every Saturday and Sunday.",
-    "start": null,
-    "end": null,
-    "category": "drinks",
-    "source_url": "https://www.instagram.com/cornerstonetauranga/p/DV2dAu3kveA/",
-    "source_quote": "$10 Cocktails... all weekend. Yes, really. Some of the best cocktail prices in Tauranga, served up every Saturday & Sunday at Cornerstone.",
-    "verified_date": "2026-08-14",
-    "confidence": "medium"
-  },
-  {
-    "venue": "Cornerstone Bar & Eatery Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 The Strand, Tauranga",
-    "day": "Saturday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Fish & Chips + Drink",
-    "desc": "Fish and chips with a drink for $22 - fresh snapper hand-battered, with crunchy fries, salad and tartar sauce. Available all day Saturday.",
-    "start": null,
-    "end": null,
-    "category": "food",
-    "source_url": "https://www.instagram.com/cornerstonetauranga/p/DV2PF3YkkXv/",
-    "source_quote": "Fish & Chips + a drink for $22 ... Made with fresh snapper, hand-battered until golden, served with crunchy fries, salad and tartar sauce. Available all day Saturday at Cornerstone.",
-    "verified_date": "2026-08-14",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-02-15"
   },
   {
     "venue": "Picnicka Bar & Grill",
@@ -5612,7 +5359,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5630,7 +5377,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5648,7 +5395,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5666,7 +5413,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5684,7 +5431,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5702,7 +5449,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5720,7 +5467,7 @@
     "category": "drinks",
     "source_url": "https://www.picnicka.com/our-menu/",
     "source_quote": "Happy hour  Mon to Sun 2.30pm - 5.30pm",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5756,7 +5503,7 @@
     "category": "entertainment",
     "source_url": "https://www.thehophouse.co.nz/events--promotions.html",
     "source_quote": "QUIZ NIGHT THURSDAY 7PM. Grab a team, book a table and come and have some fun. We ask for non-perishable food items for our local food bank collection",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5774,7 +5521,7 @@
     "category": "food",
     "source_url": "https://www.thehophouse.co.nz/events--promotions.html",
     "source_quote": "Sunday $20 Gourmet Roast from 12pm until sold out.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5792,7 +5539,7 @@
     "category": "drinks",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "HAPPY HOUR EVERY DAY - $10 SLUSHY MARGS & $9 EXPORT ULTRAS - 4:30 TO 5:30PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5810,7 +5557,7 @@
     "category": "drinks",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "HAPPY HOUR EVERY DAY - $10 SLUSHY MARGS & $9 EXPORT ULTRAS - 4:30 TO 5:30PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5828,7 +5575,7 @@
     "category": "drinks",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "HAPPY HOUR EVERY DAY - $10 SLUSHY MARGS & $9 EXPORT ULTRAS - 4:30 TO 5:30PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5846,7 +5593,7 @@
     "category": "drinks",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "HAPPY HOUR EVERY DAY - $10 SLUSHY MARGS & $9 EXPORT ULTRAS - 4:30 TO 5:30PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5864,7 +5611,7 @@
     "category": "drinks",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "HAPPY HOUR EVERY DAY - $10 SLUSHY MARGS & $9 EXPORT ULTRAS - 4:30 TO 5:30PM",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5882,25 +5629,7 @@
     "category": "drinks",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "HAPPY HOUR EVERY DAY - $10 SLUSHY MARGS & $9 EXPORT ULTRAS - 4:30 TO 5:30PM",
-    "verified_date": "2026-12-07",
-    "confidence": "high"
-  },
-  {
-    "venue": "The Barrio Brothers Tauranga",
-    "suburb": "Tauranga CBD",
-    "address": "107 Grey St, Tauranga",
-    "day": "Tuesday",
-    "date": null,
-    "month_day": null,
-    "type": "weekly",
-    "title": "Bevvies & Burritos",
-    "desc": "Any burrito and a house drink for $32, every Tuesday.",
-    "start": "4.30pm",
-    "end": null,
-    "category": "food",
-    "source_url": "https://barriobrothers.co.nz/",
-    "source_quote": "TUESDAY BEVVIES & BURRITOS Any burrito and a house drink for $32.",
-    "verified_date": "2026-08-14",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5918,7 +5647,7 @@
     "category": "food",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "WEDNESDAY HOOK A BROTHER UP 50% off selected mains. Just be seated before 6:30pm.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5936,7 +5665,7 @@
     "category": "food",
     "source_url": "https://barriobrothers.co.nz/",
     "source_quote": "SUNDAY NINO NIGHT Kids eat for $8 and sangria jugs are just $10.",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5948,13 +5677,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Live Music",
-    "desc": "Live music every Sunday 4-7pm. NOTE: the venue's own page says this runs 'from October' - set active_from 2026-10-01 so it does not surface early.",
+    "desc": "Live music every Sunday, 4-7pm.",
     "start": "4pm",
     "end": "7pm",
     "category": "entertainment",
-    "source_url": "https://www.thephoenixtauranga.co.nz/whats-on-at-the-phoenix/live-music/",
-    "source_quote": "LIVE MUSIC  SUNDAY 4 - 7pm FROM OCTOBER",
-    "verified_date": "2026-08-14",
+    "source_url": "https://www.thephoenixtauranga.co.nz/live-music/",
+    "source_quote": "Sunday 4:00PM - 7:00PM (listed to 27 December); JANUARY 2027 TO BE ADVISED",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -5972,7 +5701,7 @@
     "category": "food",
     "source_url": "https://www.worldsend.co.nz/",
     "source_quote": "WHAT'S ON AT WORLDS END FRIDAY - Rib Night 6:00pm - 8:00pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -5990,7 +5719,7 @@
     "category": "food",
     "source_url": "https://www.worldsend.co.nz/",
     "source_quote": "SUNDAY - Roast for only $19.90! 5:00pm - 8:00pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6008,7 +5737,7 @@
     "category": "entertainment",
     "source_url": "https://www.worldsend.co.nz/",
     "source_quote": "TUESDAY - Quiz Night 7:00pm - 9:00pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6026,7 +5755,7 @@
     "category": "entertainment",
     "source_url": "https://www.worldsend.co.nz/",
     "source_quote": "WEDNESDAY - Texas Poker & Steak Night 7:00pm - 9:00pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6044,7 +5773,7 @@
     "category": "entertainment",
     "source_url": "https://www.worldsend.co.nz/",
     "source_quote": "THURSDAY - Live Music 6:30pm - 9:30pm",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6062,7 +5791,7 @@
     "category": "activity",
     "source_url": "https://taurangafarmersmarket.co.nz/",
     "source_quote": "SHOP LOCAL, SUPPORT LOCAL - SHOP THE FARMERS MARKET FIRST! Saturdays, 7:45am - 12pm @ Tauranga Primary School.",
-    "verified_date": "2026-08-14",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6206,7 +5935,7 @@
     "category": "activity",
     "source_url": "https://welcomebay.org.nz/services/",
     "source_quote": "Advocacy - Free Public Advocacy Clinic 12pm-1.30pm every Thursday",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6224,7 +5953,7 @@
     "category": "activity",
     "source_url": "https://welcomebay.org.nz/",
     "source_quote": "the Centre provides an info site and support referral centre, budget and advisory services, food referrals and support, free clothing Wednesday, yoga, table tennis and fitness classes",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -6242,7 +5971,7 @@
     "category": "discount",
     "source_url": "https://www.uppercrust.co.nz",
     "source_quote": "When you come in to buy one of our famous pies, don't forget to pick up a pie buys card. When you buy 11 pies, you get one free!",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6254,13 +5983,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Wā Pēpi baby rhymetime",
-    "desc": "Free weekly gentle session with nursery rhymes, board books and waiata for babies/toddlers. Marked RECURRING on the official library events calendar.",
+    "desc": "Free weekly gentle session with nursery rhymes, board books and waiata for babies/toddlers. Runs in school term time.",
     "start": "10:00am",
     "end": "10:30am",
     "category": "activity",
-    "source_url": "https://libraries.westernbay.govt.nz/whats-on/programming",
+    "source_url": "https://libraries.westernbay.govt.nz/",
     "source_quote": "10:00 AM WEDNESDAY 19 AUGUST 2026 - RECURRING / Wā Pēpi - Te Puke Library / A gentle session with nursery rhymes, board books and waiata.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-02-01"
   },
@@ -6273,13 +6002,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Words & Waiata preschooler storytime",
-    "desc": "Free weekly interactive story time for preschoolers with stories, rhymes, songs and movement. Marked RECURRING on the official library events calendar.",
+    "desc": "Free weekly interactive story time for preschoolers with stories, rhymes, songs and movement. Runs in school term time.",
     "start": "10:00am",
     "end": "10:30am",
     "category": "activity",
-    "source_url": "https://libraries.westernbay.govt.nz/whats-on/programming",
+    "source_url": "https://libraries.westernbay.govt.nz/",
     "source_quote": "10:00 AM THURSDAY 20 AUGUST 2026 - RECURRING / Words & Waiata - Te Puke Library / An interactive story time for preschoolers with stories, rhymes, songs and movement.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high",
     "active_from": "2027-02-01"
   },
@@ -6296,10 +6025,11 @@
     "start": "1:00pm",
     "end": "3:00pm",
     "category": "activity",
-    "source_url": "https://libraries.westernbay.govt.nz/whats-on/programming",
+    "source_url": "https://libraries.westernbay.govt.nz/",
     "source_quote": "CAB Clinic is available in the library between 1pm - 3pm every Tuesday.",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-12"
   },
   {
     "venue": "Te Puke Library",
@@ -6314,9 +6044,9 @@
     "start": "10:30am",
     "end": "12:30pm",
     "category": "activity",
-    "source_url": "https://libraries.westernbay.govt.nz/whats-on/programming",
+    "source_url": "https://libraries.westernbay.govt.nz/",
     "source_quote": "JP Clinic held in the library every Thursday morning 10:30am - 12:30pm. A numbering system is used, please ask our friendly front counter staff for one.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6332,10 +6062,11 @@
     "start": "10:30am",
     "end": null,
     "category": "activity",
-    "source_url": "https://libraries.westernbay.govt.nz/whats-on/programming",
+    "source_url": "https://libraries.westernbay.govt.nz/",
     "source_quote": "10:30 AM FRIDAY 21 AUGUST 2026 - RECURRING / Knit & Natter - Te Puke Library",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "verified_date": "2026-12-29",
+    "confidence": "high",
+    "active_from": "2027-01-15"
   },
   {
     "venue": "Poppies Restaurant and Catering",
@@ -6346,7 +6077,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Friday Night Karaoke",
-    "desc": "Karaoke night at Citizens RSA Te Puke (Poppies), hosted by Annie G (and other hosts on some weeks). Free entry, sing-along. Confirmed running on Friday nights repeatedly across at least May, June, July, Aug and Nov posts over the past year via the venue's own Facebook and third-party karaoke listing pages - a near-weekly Friday fixture, though not every single Friday has a post confirming it, so kept at high confidence on the day/time pattern rather than claiming literally every week.",
+    "desc": "Karaoke night at Citizens RSA Te Puke (Poppies), hosted by Annie G, with other hosts some weeks. Free entry, sing along. Runs most Fridays.",
     "start": "7:00pm",
     "end": null,
     "category": "entertainment",
@@ -6370,7 +6101,7 @@
     "category": "food",
     "source_url": "https://tepuke.pizzabros.co.nz/",
     "source_quote": "COMBO DEAL / Triple Treat $59.99 / 3 pizza + 1 sides + 1 Drinks / get Any 3 Large Pizzas with Garlic Bread or Chips and 1.5L Drink",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6388,7 +6119,7 @@
     "category": "food",
     "source_url": "https://tepuke.pizzabros.co.nz/",
     "source_quote": "COMBO DEAL / Double Treat $43.99 / 2 pizza + 1 sides + 1 Drinks / Get Any 2 Large Pizzas with Garlic Bread or Chips and 1.5L Drink",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6406,7 +6137,7 @@
     "category": "food",
     "source_url": "https://tepuke.pizzabros.co.nz/",
     "source_quote": "COMBO DEAL / Gourmet Burger Combo $17.00 / 1 Gourmet Burger + 1 Drinks / Get Any Gormet Burger with 330ml drink can",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6424,7 +6155,7 @@
     "category": "food",
     "source_url": "https://tepuke.pizzabros.co.nz/",
     "source_quote": "COMBO DEAL / Family Combo $29.99 / 2 Loaded Range + 1 sides + 1 Drinks / Get Any 2 Large Loaded Range Pizzas with Garlic Bread or Chips and 1.5L Drink",
-    "verified_date": "2026-12-07",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6442,7 +6173,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6460,7 +6191,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6478,7 +6209,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6496,7 +6227,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6514,7 +6245,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6544,14 +6275,14 @@
     "date": null,
     "month_day": null,
     "type": "weekly",
-    "title": "20% Off All Cocktails, $10 Wine & $10 Sides",
-    "desc": "20% off every cocktail, house wine by the glass $10 and all sides $10.",
+    "title": "Thirsty Thursday: Members 20% Off",
+    "desc": "Laneway Club members get 20% off on Thursdays. The club was still listed as coming soon on 29 December.",
     "start": null,
     "end": null,
-    "category": "drinks",
-    "source_url": "https://hidethirstandhunger.nz/#specials",
-    "source_quote": "WEEKLY SPECIALS THURSDAY. ALL COCKTAILS -20%. WINE BY GLASS $10. ALL SIDES $10",
-    "verified_date": "2026-08-14",
+    "category": "discount",
+    "source_url": "https://hidethirstandhunger.nz/",
+    "source_quote": "Thirsty Thursday Members 20% off",
+    "verified_date": "2026-12-29",
     "confidence": "medium",
     "needs_phone_check": true
   },
@@ -6589,7 +6320,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6601,13 +6332,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "The Bottomless Lunch",
-    "desc": "$79 per person for the chef's selection lunch menu plus a flow of signature lunch beverages. Runs Friday to Sunday, when the venue opens at midday. Sitting length is not published; the Saturday specials tile calls it 'brunch / lunch, flexible times'.",
+    "desc": "$79 per person for the chef's selection lunch menu plus a flow of signature lunch beverages. Two hour sitting, Friday to Sunday, flexible times from 12pm.",
     "start": "12:00",
     "end": null,
     "category": "food",
-    "source_url": "https://hidethirstandhunger.nz/events/",
-    "source_quote": "THE BOTTOMLESS LUNCH. EVERY FRIDAY SATURDAY & SUNDAY. $79 per person. Includes our chef's selection lunch menu and a flow of our signature lunch beverages!",
-    "verified_date": "2026-12-07",
+    "source_url": "https://hidethirstandhunger.nz/bottomless-lunch/",
+    "source_quote": "Two hours at Hide: bubbles, spritzes, house wine and tap beer, with a shared lunch from the kitchen. $79 per person, Friday to Sunday, flexible sitting times from 12pm onwards.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6625,7 +6356,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6637,13 +6368,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "The Bottomless Lunch",
-    "desc": "$79 per person for the chef's selection lunch menu plus a flow of signature lunch beverages. Runs Friday to Sunday, when the venue opens at midday. Sitting length is not published; the Saturday specials tile calls it 'brunch / lunch, flexible times'.",
+    "desc": "$79 per person for the chef's selection lunch menu plus a flow of signature lunch beverages. Two hour sitting, Friday to Sunday, flexible times from 12pm.",
     "start": "12:00",
     "end": null,
     "category": "food",
-    "source_url": "https://hidethirstandhunger.nz/events/",
-    "source_quote": "THE BOTTOMLESS LUNCH. EVERY FRIDAY SATURDAY & SUNDAY. $79 per person. Includes our chef's selection lunch menu and a flow of our signature lunch beverages!",
-    "verified_date": "2026-12-07",
+    "source_url": "https://hidethirstandhunger.nz/bottomless-lunch/",
+    "source_quote": "Two hours at Hide: bubbles, spritzes, house wine and tap beer, with a shared lunch from the kitchen. $79 per person, Friday to Sunday, flexible sitting times from 12pm onwards.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6655,14 +6386,14 @@
     "month_day": null,
     "type": "weekly",
     "title": "$15 Margaritas & Pints From $10",
-    "desc": "Margaritas $15 on Sundays, plus the Sunday Happy Pour: pints from $10 all day.",
+    "desc": "Margaritas $15 on Sundays for Laneway Club members, plus the Sunday Happy Pour: pints from $10 all day.",
     "start": null,
     "end": null,
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/",
-    "source_quote": "Sunday margaritas $15 ... Sunday Happy Pour pints all day, from 10",
-    "verified_date": "2026-12-08",
-    "confidence": "high"
+    "source_quote": "Sunday margaritas Members $15 ... Sunday Happy Pour pints all day, from 10",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
   },
   {
     "venue": "Hide Thirst And Hunger",
@@ -6692,13 +6423,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "The Bottomless Lunch",
-    "desc": "$79 per person for the chef's selection lunch menu plus a flow of signature lunch beverages. Runs Friday to Sunday, when the venue opens at midday. Sitting length is not published; the Saturday specials tile calls it 'brunch / lunch, flexible times'.",
+    "desc": "$79 per person for the chef's selection lunch menu plus a flow of signature lunch beverages. Two hour sitting, Friday to Sunday, flexible times from 12pm.",
     "start": "12:00",
     "end": null,
     "category": "food",
-    "source_url": "https://hidethirstandhunger.nz/events/",
-    "source_quote": "THE BOTTOMLESS LUNCH. EVERY FRIDAY SATURDAY & SUNDAY. $79 per person. Includes our chef's selection lunch menu and a flow of our signature lunch beverages!",
-    "verified_date": "2026-12-07",
+    "source_url": "https://hidethirstandhunger.nz/bottomless-lunch/",
+    "source_quote": "Two hours at Hide: bubbles, spritzes, house wine and tap beer, with a shared lunch from the kitchen. $79 per person, Friday to Sunday, flexible sitting times from 12pm onwards.",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6716,7 +6447,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6734,7 +6465,7 @@
     "category": "happyhour",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "HAPPY HOUR Every day 3–6pm COCKTAILS Espresso Martini 15 Aperol Spritz 15 Sarti Spritz 15 BEER & CIDER Monteith’s Golden Lager 10 Monteith’s Apple Cider 10 Speight’s Summit Ultra 11 WINE 150ml ... 10 HUNGER Oysters ... 6 ea Ranch Fries ... 10 Flat Bread ... 12 Calamari ... 15 Buttermilk Fried Chicken ... 18",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6752,7 +6483,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -6770,7 +6501,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -6788,7 +6519,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -6806,7 +6537,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -6824,7 +6555,7 @@
     "category": "drinks",
     "source_url": "https://hidethirstandhunger.nz/our-menu/",
     "source_quote": "ESPRESSO MARTINIS $15 AFTER 10PM ... Late night Espresso Martini after 10pm, 15",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "medium"
   },
   {
@@ -6836,13 +6567,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Captain's Hour",
-    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 3-6pm. Closed Mondays.",
-    "start": "15:00",
-    "end": "18:00",
+    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 2-5pm.",
+    "start": "14:00",
+    "end": "17:00",
     "category": "food",
     "source_url": "https://sailormount.nz/menu/",
-    "source_quote": "CAPTAIN’S HOUR MENU 3-6PM FOOD Oysters -natural, pink peppercorn dressing 7 Parmesan churros, romesco 13 Hummus, flatbread, dukkah, pomegranate, mint 15 Buttermilk fried chicken, nduja butter, pickled celery 19 DRINK Peroni 12 Prosecco 12 Millenhall Dark & Stormy 12 House Sauvignon/Rose 12 House Pinot Noir 12",
-    "verified_date": "2026-12-08",
+    "source_quote": "CAPTAIN'S HOUR MENU 2-5PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6854,13 +6585,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Captain's Hour",
-    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 3-6pm. Closed Mondays.",
-    "start": "15:00",
-    "end": "18:00",
+    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 2-5pm.",
+    "start": "14:00",
+    "end": "17:00",
     "category": "food",
     "source_url": "https://sailormount.nz/menu/",
-    "source_quote": "CAPTAIN’S HOUR MENU 3-6PM FOOD Oysters -natural, pink peppercorn dressing 7 Parmesan churros, romesco 13 Hummus, flatbread, dukkah, pomegranate, mint 15 Buttermilk fried chicken, nduja butter, pickled celery 19 DRINK Peroni 12 Prosecco 12 Millenhall Dark & Stormy 12 House Sauvignon/Rose 12 House Pinot Noir 12",
-    "verified_date": "2026-12-08",
+    "source_quote": "CAPTAIN'S HOUR MENU 2-5PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6872,13 +6603,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Captain's Hour",
-    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 3-6pm. Closed Mondays.",
-    "start": "15:00",
-    "end": "18:00",
+    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 2-5pm.",
+    "start": "14:00",
+    "end": "17:00",
     "category": "food",
     "source_url": "https://sailormount.nz/menu/",
-    "source_quote": "CAPTAIN’S HOUR MENU 3-6PM FOOD Oysters -natural, pink peppercorn dressing 7 Parmesan churros, romesco 13 Hummus, flatbread, dukkah, pomegranate, mint 15 Buttermilk fried chicken, nduja butter, pickled celery 19 DRINK Peroni 12 Prosecco 12 Millenhall Dark & Stormy 12 House Sauvignon/Rose 12 House Pinot Noir 12",
-    "verified_date": "2026-12-08",
+    "source_quote": "CAPTAIN'S HOUR MENU 2-5PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6890,13 +6621,13 @@
     "month_day": null,
     "type": "weekly",
     "title": "Captain's Hour",
-    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 3-6pm. Closed Mondays.",
-    "start": "15:00",
-    "end": "18:00",
+    "desc": "Discounted food menu (oysters $7, parmesan churros $13, hummus & flatbread $15, buttermilk fried chicken $19) plus $12 house drinks (Peroni, prosecco, Millenhall Dark & Stormy, house wines), 2-5pm.",
+    "start": "14:00",
+    "end": "17:00",
     "category": "food",
     "source_url": "https://sailormount.nz/menu/",
-    "source_quote": "CAPTAIN’S HOUR MENU 3-6PM FOOD Oysters -natural, pink peppercorn dressing 7 Parmesan churros, romesco 13 Hummus, flatbread, dukkah, pomegranate, mint 15 Buttermilk fried chicken, nduja butter, pickled celery 19 DRINK Peroni 12 Prosecco 12 Millenhall Dark & Stormy 12 House Sauvignon/Rose 12 House Pinot Noir 12",
-    "verified_date": "2026-12-08",
+    "source_quote": "CAPTAIN'S HOUR MENU 2-5PM",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6914,7 +6645,7 @@
     "category": "food",
     "source_url": "https://sailormount.nz/events/",
     "source_quote": "BOTTOMLESS LUNCH $89 pp SATURDAYS 12PM-2PM What’s Flowing Mimosas Lilet Spritz Miru Miru Brut Chapoutier Rose Carona Shared Plates ...",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6932,7 +6663,7 @@
     "category": "drinks",
     "source_url": "https://stargroup.nz/menu/rosies-red-hot-cantina-mt-maunganui",
     "source_quote": "STAR SOCIAL MEMBER DEALS ... SUNDAYS $25 SANGRIA JUGS ALL DAY",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6950,7 +6681,7 @@
     "category": "food",
     "source_url": "https://www.villagegreen.net.nz/whats-on/fridays-burger-beer/",
     "source_quote": "Fridays — Burger & Beer Finish the week with a burger and a beer for $25, all day Friday. ... $25 burger + drink Drink choice: Golden, Export, Tui, 150ml wine, or non-alcoholic Available all day Friday Dine-in only Not available on public holidays",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6968,7 +6699,7 @@
     "category": "food",
     "source_url": "https://www.villagegreen.net.nz/whats-on/saturdays-kids-eat-free/",
     "source_quote": "Saturdays — Kids Eat Free ... For every main, stonegrill or burger you buy, one child aged 12 and under eats free. ... One free kids' meal per main, stonegrill or burger purchased Kids 12 and under Available all day Saturday Dine-in only",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -6986,7 +6717,7 @@
     "category": "food",
     "source_url": "https://greatspice.co.nz/combo-deals",
     "source_quote": "$14 Lunch Takeaway Combo 1 *Veg, Chicken or Beef Curry Curry Rice Plain Naan Upgrade to Soft Drink $2 or Garlic Naan $1 Order Online",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7004,8 +6735,8 @@
     "category": "drinks",
     "source_url": "https://omokoroaboatclub.co.nz/upcoming-events/",
     "source_quote": "HAPPY HOUR AVAILABLE THURSDAY - SUNDAY 5PM - 6PM (club poster under SPECIAL OFFERS, file uploaded 6 Nov 2026)",
-    "verified_date": "2026-12-08",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Omokoroa Boat Club Inc",
@@ -7022,8 +6753,8 @@
     "category": "drinks",
     "source_url": "https://omokoroaboatclub.co.nz/upcoming-events/",
     "source_quote": "HAPPY HOUR AVAILABLE THURSDAY - SUNDAY 5PM - 6PM (club poster under SPECIAL OFFERS, file uploaded 6 Nov 2026)",
-    "verified_date": "2026-12-08",
-    "confidence": "medium"
+    "verified_date": "2026-12-29",
+    "confidence": "high"
   },
   {
     "venue": "Florence Bistro",
@@ -7040,7 +6771,7 @@
     "category": "drinks",
     "source_url": "https://www.florencebistro.co.nz/whats-on",
     "source_quote": "aperitivo hour $10 Tap Beer & Wine Snacks Menu WEDNESDAY - FRIDAY 3.30 - 5.30PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7058,7 +6789,7 @@
     "category": "drinks",
     "source_url": "https://www.florencebistro.co.nz/whats-on",
     "source_quote": "aperitivo hour $10 Tap Beer & Wine Snacks Menu WEDNESDAY - FRIDAY 3.30 - 5.30PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7076,7 +6807,7 @@
     "category": "drinks",
     "source_url": "https://www.florencebistro.co.nz/whats-on",
     "source_quote": "aperitivo hour $10 Tap Beer & Wine Snacks Menu WEDNESDAY - FRIDAY 3.30 - 5.30PM",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7094,7 +6825,7 @@
     "category": "food",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Wednesdays 2 Small Plates for $40 AND $10 Margarita's ... Join us from 4-8pm for two small plates for $40 as well as $10 Margaritas.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7112,7 +6843,7 @@
     "category": "food",
     "source_url": "https://goodlocal.co.nz/weekly-rituals/",
     "source_quote": "Along with $20 select pizza's available for dine-in and take-away from 4 PM.",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7130,7 +6861,7 @@
     "category": "drinks",
     "source_url": "https://www.therisingtidemt.com/dailydeals",
     "source_quote": "Saturday $14 Summer Spritz (Aperol, Sarti or Hugo) ... NEW SPRITZ! $14 every Saturday this summer! Choose from Sarti, Hugo or Aperol",
-    "verified_date": "2026-12-08",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7148,7 +6879,7 @@
     "category": "food",
     "source_url": "https://chickenfryday.co.nz/shop/chicken/fried-chi-bob-lunch-special/",
     "source_quote": "Chi-Bob (Lunch Special) $17.50 One Of The Popular Lunch Special, Coming Chicken, Rice & Salad In A Bowl (Available 11am - 3pm On Mon To Friday Only)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7166,7 +6897,7 @@
     "category": "food",
     "source_url": "https://chickenfryday.co.nz/shop/chicken/fried-chi-bob-lunch-special/",
     "source_quote": "Chi-Bob (Lunch Special) $17.50 One Of The Popular Lunch Special, Coming Chicken, Rice & Salad In A Bowl (Available 11am - 3pm On Mon To Friday Only)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7184,7 +6915,7 @@
     "category": "food",
     "source_url": "https://chickenfryday.co.nz/shop/chicken/fried-chi-bob-lunch-special/",
     "source_quote": "Chi-Bob (Lunch Special) $17.50 One Of The Popular Lunch Special, Coming Chicken, Rice & Salad In A Bowl (Available 11am - 3pm On Mon To Friday Only)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   },
   {
@@ -7202,7 +6933,637 @@
     "category": "food",
     "source_url": "https://chickenfryday.co.nz/shop/chicken/fried-chi-bob-lunch-special/",
     "source_quote": "Chi-Bob (Lunch Special) $17.50 One Of The Popular Lunch Special, Coming Chicken, Rice & Salad In A Bowl (Available 11am - 3pm On Mon To Friday Only)",
-    "verified_date": "2026-12-11",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Latitude 37",
+    "suburb": "Mount Maunganui",
+    "address": "181 Maunganui Rd, Mount Maunganui",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Live Music",
+    "desc": "Live music Friday nights from 9.30pm till late.",
+    "start": "21:30",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://cdn.prod.website-files.com/655e7172de476a777ddbc4b9/6aa07a51399f0a9ee9d4342a_2608_LAT_BeverageMenu_A3.pdf",
+    "source_quote": "FRIDAY & SATURDAY LIVE MUSIC 9.30pm - Late",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Latitude 37",
+    "suburb": "Mount Maunganui",
+    "address": "181 Maunganui Rd, Mount Maunganui",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Live Music",
+    "desc": "Live music Saturday nights from 9.30pm till late.",
+    "start": "21:30",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://cdn.prod.website-files.com/655e7172de476a777ddbc4b9/6aa07a51399f0a9ee9d4342a_2608_LAT_BeverageMenu_A3.pdf",
+    "source_quote": "FRIDAY & SATURDAY LIVE MUSIC 9.30pm - Late",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Latitude 37",
+    "suburb": "Mount Maunganui",
+    "address": "181 Maunganui Rd, Mount Maunganui",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Live Music",
+    "desc": "Live music Sundays from 4pm to 7pm.",
+    "start": "16:00",
+    "end": "19:00",
+    "category": "entertainment",
+    "source_url": "https://cdn.prod.website-files.com/655e7172de476a777ddbc4b9/6aa07a51399f0a9ee9d4342a_2608_LAT_BeverageMenu_A3.pdf",
+    "source_quote": "SUNDAY LIVE MUSIC From 4 - 7pm",
+    "verified_date": "2026-12-29",
+    "confidence": "medium"
+  },
+  {
+    "venue": "Village Green Bar & Kitchen",
+    "suburb": "Omokoroa",
+    "address": "97 Hamurana Rd, Omokoroa 3114",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Spin the Wheel Wednesday",
+    "desc": "Every main, burger or stonegrill ordered on a Wednesday gets a spin of the wheel. Every spin wins something for your next visit, such as a free meal, $10 off or a voucher. Dine-in only.",
+    "start": null,
+    "end": null,
+    "category": "discount",
+    "source_url": "https://www.villagegreen.net.nz/whats-on/wednesdays-spin-the-wheel/",
+    "source_quote": "Every main, burger or stonegrill you order on a Wednesday gets you a spin of the wheel. Every spin wins something for your next visit, like a free meal, $10 off or a voucher.",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Great Spice Papamoa East",
+    "suburb": "Papamoa",
+    "address": "Shop 9/4 Golden Sands Drive, Papamoa 3118",
+    "day": null,
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Garden Terrace Happy Hour",
+    "desc": "$12 cocktails, $9 mocktails, $10 house wine and $8 house beer on the Garden Terrace, 4.30-6pm daily. Spirits excluded.",
+    "start": "16:30",
+    "end": "18:00",
+    "category": "happyhour",
+    "source_url": "https://greatspice.co.nz/deals/papamoa-dining-takeaway-specials",
+    "source_quote": "HAPPY HOUR Garden Terrace 4.30pm to 6.00pm daily: Cocktails $12, Mocktails $9, House wine $10, House beer $8",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Fika Cafe & Bar",
+    "suburb": "Matua / Otumoetai",
+    "address": "47 Cherrywood Drive, Otumoetai, Tauranga 3110",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$25 Burger Night",
+    "desc": "Burger night, $25, every Wednesday.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://www.fika.nz/",
+    "source_quote": "Wednesday: $25 Burger night",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Fika Cafe & Bar",
+    "suburb": "Matua / Otumoetai",
+    "address": "47 Cherrywood Drive, Otumoetai, Tauranga 3110",
+    "day": "Tuesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Quiz Night",
+    "desc": "Quiz night every Tuesday from 6pm.",
+    "start": "18:00",
+    "end": null,
+    "category": "entertainment",
+    "source_url": "https://www.fika.nz/",
+    "source_quote": "Tuesday: Quiz Night from 6pm",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Fika Cafe & Bar",
+    "suburb": "Matua / Otumoetai",
+    "address": "47 Cherrywood Drive, Otumoetai, Tauranga 3110",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Live Music",
+    "desc": "Live music 4.30-7pm.",
+    "start": "16:30",
+    "end": "19:00",
+    "category": "entertainment",
+    "source_url": "https://www.fika.nz/",
+    "source_quote": "Friday & Saturday: Live music 4.30-7pm",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Fika Cafe & Bar",
+    "suburb": "Matua / Otumoetai",
+    "address": "47 Cherrywood Drive, Otumoetai, Tauranga 3110",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Live Music",
+    "desc": "Live music 4.30-7pm.",
+    "start": "16:30",
+    "end": "19:00",
+    "category": "entertainment",
+    "source_url": "https://www.fika.nz/",
+    "source_quote": "Friday & Saturday: Live music 4.30-7pm",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "Solera",
+    "suburb": "Mount Maunganui",
+    "address": "165 Maunganui Rd, Mount Maunganui",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Early Bird Dining",
+    "desc": "Four-course, nine-dish early bird menu with a glass of wine, beer or non-alcoholic drink on arrival. Reserve between 5pm and 5.30pm for a 90-minute sitting, $85pp. Fridays and Saturdays.",
+    "start": "17:00",
+    "end": "17:30",
+    "category": "food",
+    "source_url": "https://www.solera.nz/menu",
+    "source_quote": "Join us earlier in the evening on Friday & Saturday for a four course menu featuring nine dishes, including a glass of wine, beer or non-alcoholic on arrival. Reserve a table between 5pm and 5.30pm ... $85 per person.",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barrio Brothers Tauranga",
+    "suburb": "Tauranga CBD",
+    "address": "107 Grey St, Tauranga",
+    "day": "Tuesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Taco Tuesday",
+    "desc": "Bottomless birria tacos, $40 per person.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://barriobrothers.co.nz/",
+    "source_quote": "Taco Tuesday - Bottomless birria tacos, $40 per person.",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Monday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$21 Fish & Chips",
+    "desc": "Fish and chips for $21 on Mondays.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "MONDAY DEALS: Fish & Chips $21",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Monday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$13 Slushies",
+    "desc": "Alcoholic slushies $13 on Mondays.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "MONDAY DEALS: Alcoholic Slushies $13",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Tuesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$11 Loaded Fries",
+    "desc": "Loaded fries for $11 on Tuesdays.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "TUESDAY DEALS: Loaded Fries $11",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Tuesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$11 Tap Beers",
+    "desc": "Any tap beer $11 on Tuesdays.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "TUESDAY DEALS: Any tap beers only $11",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$23 Beer & Burger",
+    "desc": "Beer and burger deal for $23, Wednesdays from 4pm.",
+    "start": "16:00",
+    "end": null,
+    "category": "food",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "WEDNESDAY DEALS: Beer & Burger Deal only $23, 4pm onwards",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$13 Slushies",
+    "desc": "Alcoholic slushies $13 on Wednesdays.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "WEDNESDAY DEALS: Alcoholic Slushies only $13",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Thursday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$8 Tacos",
+    "desc": "Tacos $8 each on Thursdays.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "THURSDAY DEALS: Tacos only $8 (1 piece)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Thursday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$12 Cocktails and $13 Slushies",
+    "desc": "House cocktails $12 and alcoholic slushies $13 on Thursdays.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "THURSDAY DEALS: House cocktails only $12, Alcoholic slushies only $13",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Free Hot Snacks for Tables",
+    "desc": "Book a table of four or five or more and get hot snacks free.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "FRIDAY DEALS: Book a table 4 or 5 people or above get hot snacks on us",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$12 Cocktails and $13 Slushies",
+    "desc": "House cocktails $12 and alcoholic slushies $13 on Fridays.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "FRIDAY DEALS: House cocktails only $12, Alcoholic slushies only $13",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Bottomless Deals from $69",
+    "desc": "Bottomless deals from $69 per person, from 2.30pm.",
+    "start": "14:30",
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "SATURDAY DEALS: Bottomless deals from $69, from 2:30pm onwards",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Bottomless Deals from $69",
+    "desc": "Bottomless deals from $69 per person, from 2.30pm.",
+    "start": "14:30",
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "SUNDAY DEALS: Bottomless deals from $69, from 2:30pm onwards",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Barn Burger & Grill",
+    "suburb": "Mount Maunganui",
+    "address": "Shop 7 & 8/169 Maunganui Rd, Mount Maunganui",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$29 Prata Fitto and $26 Steak Sandwich",
+    "desc": "Sunday specials: Prata Fitto $29 and steak sandwich $26.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://thebarnmount.co.nz/",
+    "source_quote": "SUNDAY DEALS: Prata Fitto only $29, Steak Sandwich $26",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$16 Burger Deal",
+    "desc": "Beef or vegan burger, fries and a pint of any Mount Brewing Co tap, $16.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Wednesday: $16 Burger Deal (Beef or Vegan Burger, fries and a pint of any Mount Brewing Co tap)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Wednesday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Happy Hour",
+    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 4pm-6pm.",
+    "start": "16:00",
+    "end": "18:00",
+    "category": "happyhour",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Wednesday: $9 Happy Hour 4-6pm Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Thursday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$15 Dumpling Deal",
+    "desc": "5 x Pork & Veg, Tiki, Triple Shroom or Prawn & Herb dumplings plus a pint of any Mount Brewing Co tap, $15.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Thursday: $15 Dumpling Deal (5 x Pork and Veg, Tiki, Triple Shroom or Prawn & Herb Dumplings + a pint of any Mount Brewing Co tap)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Thursday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Happy Hour",
+    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 4pm-6pm.",
+    "start": "16:00",
+    "end": "18:00",
+    "category": "happyhour",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Thursday: $9 Happy Hour 4-6pm Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Happy Hour",
+    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 4pm-6pm.",
+    "start": "16:00",
+    "end": "18:00",
+    "category": "happyhour",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Friday: $9 Happy Hour 4-6pm Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$14 Summer Spritz",
+    "desc": "Aperol, Sarti or Hugo spritz for $14 every Saturday.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Saturday: $14 Summer Spritz (Aperol, Sarti, Hugo)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Saturday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Happy Hour",
+    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 3pm-6pm.",
+    "start": "15:00",
+    "end": "18:00",
+    "category": "happyhour",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Saturday: $9 Happy Hour 3-6pm Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$12 Loaded Fries",
+    "desc": "Fries with melted cheese, gravy and spring onions, $12.",
+    "start": null,
+    "end": null,
+    "category": "food",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Sunday: $12 Loaded Fries (fries, melted cheese, gravy & spring onions)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$15 Margaritas",
+    "desc": "Classic, Spicy, Frozen or Non-Alcoholic margaritas, $15.",
+    "start": null,
+    "end": null,
+    "category": "drinks",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Sunday: $15 Margaritas (Classic, Spicy, Frozen or Non Alcoholic)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Sunday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "Happy Hour",
+    "desc": "$9 any Mount Brewing Co tap (beer, cider or premix), 3pm-6pm.",
+    "start": "15:00",
+    "end": "18:00",
+    "category": "happyhour",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Sunday: $9 Happy Hour 3-6pm Any Mount Brewing Co Tap (Beer, Cider & Premixes)",
+    "verified_date": "2026-12-29",
+    "confidence": "high"
+  },
+  {
+    "venue": "The Rising Tide Omokoroa",
+    "suburb": "Omokoroa",
+    "address": "168 Omokoroa Rd, Omokoroa 3114",
+    "day": "Friday",
+    "date": null,
+    "month_day": null,
+    "type": "weekly",
+    "title": "$36 Happy Hour Jugs",
+    "desc": "$36 jugs of any Mount Brewing Co beer or cider, 4pm-6pm.",
+    "start": "4pm",
+    "end": "6pm",
+    "category": "happyhour",
+    "source_url": "https://www.therisingtidemt.com/dailydeals",
+    "source_quote": "Omokoroa, Friday: $36 Happy Hour Jugs 4-6pm Any Mount Brewing Co Beer or Cider",
+    "verified_date": "2026-12-29",
     "confidence": "high"
   }
 ]
