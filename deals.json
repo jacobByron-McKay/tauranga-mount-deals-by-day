@@ -981,7 +981,7 @@
     "month_day": null,
     "type": "weekly",
     "title": "Locals Steak Night",
-    "desc": "Flank steak, rustic potatoes, green salad with parmesan, and a glass of Alamos Argentinian Malbec red wine for $35.",
+    "desc": "Flank steak, rustic potatoes, green salad with parmesan, and a glass of red wine for $35.",
     "start": null,
     "end": null,
     "category": "food",
@@ -4775,14 +4775,15 @@
     "month_day": null,
     "type": "weekly",
     "title": "Sunday Roast",
-    "desc": "Sunday roast available every Sunday for $28. The meat option changes weekly. Bookings recommended.",
+    "desc": "Sunday roast for $28, with the meat changing each time. Some Sundays it is a Brazilian feijoada instead. Bookings recommended.",
     "start": null,
     "end": null,
     "category": "food",
     "source_url": "https://www.instagram.com/p/DYs1QBCiRHQ/",
     "source_quote": "Sunday Roasts are available every Sunday. The meat option will change weekly. $28, bookings recommended.",
     "verified_date": "2026-08-14",
-    "confidence": "high"
+    "confidence": "medium",
+    "needs_phone_check": true
   },
   {
     "venue": "The Island",
